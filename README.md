@@ -32,6 +32,6 @@ python -m scripts.main --no-llm --dry-run
 
 - [カレンダー購読用 ICS](https://t-yokoga.github.io/cfp/data/calendar.ics) のリンク先をカレンダーアプリの URL 購読欄に貼り付ける。更新の反映時間はアプリによって異なる。
 - [会議データ](https://t-yokoga.github.io/cfp/data/conferences.json) と [収集状況](https://t-yokoga.github.io/cfp/data/status.json) は初回デプロイ後に確認できる。
-- [閲覧画面](https://t-yokoga.github.io/cfp/) は Phase 5、[管理画面](https://t-yokoga.github.io/cfp/admin/) は Phase 6 で追加する。
+- [閲覧画面](https://t-yokoga.github.io/cfp/) では締切の根拠を確認し、分野・会議名で絞り込める。[管理画面](https://t-yokoga.github.io/cfp/admin/) は Phase 6 で追加する。
 
 Pages には `web/` の内容と `data/` 全体を配置する。監視リストと上書きのメモも公開される。リポジトリが公開設定の場合、Git に保存した日程の抜粋やキャッシュも閲覧できる。
