@@ -32,6 +32,16 @@ python -m scripts.main --no-llm --dry-run
 
 - [カレンダー購読用 ICS](https://t-yokoga.github.io/cfp/data/calendar.ics) のリンク先をカレンダーアプリの URL 購読欄に貼り付ける。更新の反映時間はアプリによって異なる。
 - [会議データ](https://t-yokoga.github.io/cfp/data/conferences.json) と [収集状況](https://t-yokoga.github.io/cfp/data/status.json) は初回デプロイ後に確認できる。
-- [閲覧画面](https://t-yokoga.github.io/cfp/) では締切の根拠を確認し、分野・会議名で絞り込める。[管理画面](https://t-yokoga.github.io/cfp/admin/) は Phase 6 で追加する。
+- [閲覧画面](https://t-yokoga.github.io/cfp/) では締切の根拠を確認し、分野・会議名で絞り込める。
 
 Pages には `web/` の内容と `data/` 全体を配置する。監視リストと上書きのメモも公開される。リポジトリが公開設定の場合、Git に保存した日程の抜粋やキャッシュも閲覧できる。
+
+## 管理画面
+
+[会議管理](https://t-yokoga.github.io/cfp/admin/) で要確認項目、シリーズ、開催回を閲覧できる。編集する場合は次の手順で接続する。
+
+1. [Fine-grained personal access token を作成](https://github.com/settings/personal-access-tokens/new)し、所有者を t-yokoga、有効期限を例えば90日にする。
+2. Repository access で Only select repositories を選び、cfp だけを指定する。Repository permissions の Contents に Read and write を付与する。
+3. 管理画面の「設定」で所有者とリポジトリを確認し、トークンを入力してログインする。既定はタブ単位の sessionStorage。「この端末に記憶する」を選ぶと localStorage に保存される。同じ所有者の github.io 配下では保存領域を共有するため、専用トークンを使い、利用後は設定からログアウトする。
+
+開催回では入力した項目をまとめて「保存」する。「空にする」は自動取得値を非表示にし、「上書きを解除」は自動取得値に戻す。保存は main への1コミットになり、再収集とデプロイに数分かかる。確認済みの記録は画面に表示中の公開値に対して行うため、修正後は公開データの更新を確認してから実行する。

@@ -1,0 +1,95 @@
+import {main,el,box,panel,input,label,button,link,select,safe,nowYear} from './ui.js';
+
+export function editSeries(app, old, focusYear) {
+  const s = old || {};
+  const back = () => app.navigate(1);
+  main.replaceChildren(box(button('← シリーズ',back),el('h2',old ? s.acronym : 'シリーズを追加')));
+  const acronym = input(s.acronym), id = input(s.series_id), full = input(s.full_name);
+  id.disabled = !!old;
+  let touched = !!old;
+  id.oninput = () => { touched = true; };
+  acronym.oninput = () => {
+    if (!touched) id.value = acronym.value.trim().toLowerCase().replace(/[^a-z0-9-]/g,'');
+  };
+  const active = input(s.active ?? true,'checkbox');
+  const categories = app.enums.categories.map(c => input(s.categories?.includes(c),'checkbox'));
+  const ranks = ['','A*','A','B','C'];
+  const icore = select(ranks,s.rankings?.icore), ccf = select(ranks,s.rankings?.ccf);
+  const platform = select(app.enums.platforms,s.platform || 'generic');
+  const pattern = input(s.url_pattern), preview = box();
+  const paths = el('textarea');
+  paths.value = (s.page_candidates || ['', 'cfp/', 'dates/']).join('\n');
+  const track = input(s.track_hint), cycles = input(s.cycle_hints?.join(', '));
+  const note = el('textarea',s.note);
+  const urls = el('div');
+  function addUrl(year='', url='') {
+    const y = input(year,'number'), address = input(url,'url');
+    y.placeholder = '開催年';
+    address.placeholder = 'https://';
+    const row = box(label('年',y),label('URL',address));
+    if (app.user) row.append(button('行を削除',()=>row.remove()));
+    urls.append(row);
+    return address;
+  }
+  for (const [year,list] of Object.entries(s.urls_by_year || {})) {
+    for (const url of list) addUrl(year,url);
+  }
+  function expand(year) {
+    return pattern.value.trim().replaceAll('{year}',String(year)).replaceAll('{yy}',String(year).slice(-2));
+  }
+  pattern.oninput = () => {
+    preview.replaceChildren(...[nowYear,nowYear+1].map(year=>link(expand(year))));
+  };
+  pattern.oninput();
+  const byYear = panel('年ごとのURL',urls);
+  if (app.user) byYear.append(button('＋ URLを追加',()=>addUrl().focus()));
+  main.append(panel('基本情報',box(label('略称',acronym),label('シリーズID',id),label('監視する',active)),
+    label('正式名',full),box(...categories.map((c,i)=>label(app.enums.categories[i],c))),
+    box(label('ICORE',icore),label('CCF',ccf),label('プラットフォーム',platform))),
+    panel('取得先',label('URLパターン（{year} または {yy}）',pattern),preview,
+      label('試すパス（1行に1件、空行はトップページ）',paths)),byYear,
+    panel('抽出条件',label('トラックの手がかり',track),label('サイクルの手がかり（カンマ区切り）',cycles),label('メモ',note)));
+  if (!app.user) {
+    main.querySelectorAll('input,textarea,select').forEach(n=>n.disabled=true);
+    if (focusYear) byYear.scrollIntoView();
+    return;
+  }
+  if (focusYear) addUrl(focusYear).focus();
+  const actions = box();
+  if (old) actions.append(button('シリーズを削除',async()=>{
+    if (!confirm(s.acronym + ' を削除すると、すべての開催回が公開対象から外れます。削除しますか？')) return;
+    await app.save('watchlist.json','削除 ' + s.series_id, data=>{
+      const current = data.series.find(x=>x.series_id===s.series_id);
+      if (current?.updated_at !== s.updated_at) throw Error('シリーズが更新されています。再読み込みしてください');
+      data.series = data.series.filter(x=>x.series_id!==s.series_id);
+    },back);
+  },'danger'));
+  actions.append(button('保存',async()=>{
+    const selected = app.enums.categories.filter((_,i)=>categories[i].checked);
+    if (!/^[a-z0-9-]+$/.test(id.value) || !full.value.trim() || !acronym.value.trim() || !selected.length)
+      throw Error('略称・正式名・シリーズID（小文字英数字とハイフン）・分野を入力してください');
+    if (pattern.value.trim() && (!/\{(?:year|yy)\}/.test(pattern.value) || /[{}]/.test(expand(nowYear)) || !safe(expand(nowYear))))
+      throw Error('URLパターンには http(s) と {year} または {yy} が必要です');
+    const years = {};
+    for (const row of urls.children) {
+      const [y,url] = row.querySelectorAll('input');
+      if (!y.value && !url.value) continue;
+      if (!/^\d{4}$/.test(y.value) || !safe(url.value)) throw Error('年別URLには4桁の年と http(s) URL が必要です');
+      (years[y.value] ??= []).push(url.value.trim());
+    }
+    const hints = cycles.value.split(',').map(v=>v.trim()).filter(Boolean);
+    const item = {...s,series_id:id.value,acronym:acronym.value.trim(),full_name:full.value.trim(),
+      categories:selected,active:active.checked,rankings:{icore:icore.value||null,ccf:ccf.value||null},
+      platform:platform.value,url_pattern:pattern.value.trim()||null,page_candidates:paths.value.split('\n').map(v=>v.trim()),
+      urls_by_year:years,track_hint:track.value.trim()||null,cycle_hints:hints.length?hints:null,
+      note:note.value||null,updated_at:new Date().toISOString(),updated_by:app.user};
+    await app.save('watchlist.json',item.series_id,data=>{
+      const index = data.series.findIndex(x=>x.series_id===item.series_id);
+      if (!old && index>=0) throw Error('シリーズIDが重複しています');
+      if (old && data.series[index]?.updated_at !== s.updated_at) throw Error('ほかの編集が反映されています。再読み込みしてください');
+      if (old) data.series[index] = item;
+      else data.series.push(item);
+    },back);
+  },'primary'));
+  main.append(actions);
+}

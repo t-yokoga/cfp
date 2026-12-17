@@ -45,3 +45,30 @@ export function filterEditions(editions, filters, now) {
     return (a.next.at - b.next.at) * (a.closed ? -1 : 1);
   });
 }
+
+export function previewInstant(input, zones) {
+  const label = input.tz_label || 'AoE';
+  const zone = zones.find(z => z.label === label);
+  let clock = input.time || '23:59';
+  if (!/^(?:[01]\d|2[0-3]):[0-5]\d$|^24:00$/.test(clock)) throw Error('時刻は HH:MM で入力してください');
+  clock = ['23:59','24:00'].includes(clock) ? '23:59:59' : clock + ':00';
+  const wall = Date.parse(input.date + 'T' + clock + 'Z');
+  if (!Number.isFinite(wall)) throw Error('日付を入力してください');
+  if (zone?.iana) {
+    const fmt = new Intl.DateTimeFormat('sv-SE', {timeZone:zone.iana, dateStyle:'short', timeStyle:'medium',hourCycle:'h23'});
+    const offsetAt = ms => Date.parse(fmt.format(ms).replace(' ', 'T') + 'Z') - ms;
+    const offsets = new Set([offsetAt(wall-86400000),offsetAt(wall+86400000)]);
+    const times = [...offsets].map(offset => wall-offset).filter(ms => ms + offsetAt(ms) === wall);
+    if (times.length !== 1) throw Error('夏時間の切り替えで時刻を確定できません');
+    return times[0];
+  }
+  const match = /^(?:UTC|GMT)?([+-])(\d{1,2})(?::([0-5]\d))?$/.exec(zone?.offset || label);
+  if (!match || +match[2] > 23) throw Error('タイムゾーンを確認してください');
+  return wall - (match[1] === '+' ? 1 : -1) * (+match[2]*60 + Number(match[3] || 0))*60000;
+}
+
+export function preview(input, zones) {
+  const ms = previewInstant(input,zones);
+  const at = hours => new Date(ms + hours*3600000).toISOString().slice(0,19).replace('T',' ');
+  return at(9) + ' JST  /  ' + at(-12) + ' AoE';
+}

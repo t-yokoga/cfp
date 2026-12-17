@@ -1,0 +1,62 @@
+.wrap { max-width:1050px }
+.bar,nav,.line,.check { display:flex; align-items:center; gap:12px; flex-wrap:wrap }
+.bar { padding:23px 0 18px }
+.brand { text-decoration:none }
+.bar b { border-left:1px solid #7791ad; padding-left:14px }
+#account { margin-left:auto; border:1px solid #6882a2; padding:6px 12px; border-radius:8px; font-size:13px; overflow-wrap:anywhere }
+nav { gap:22px }
+nav button { color:#c8d5e6; padding:12px 5px; border-bottom:3px solid transparent }
+nav button[aria-current=true] { border-color:#ff9a64; color:white; font-weight:bold }
+#stamp { font-size:12px; color:var(--muted); margin:18px 0 }
+main { padding-top:0; overflow-wrap:anywhere }
+main>h2,main>.line { margin-bottom:17px }
+.line { margin-block:10px; gap:10px }
+.line>.line { margin:0 }
+.line>.line:last-child:not(:first-child) { margin-left:auto }
+.line>b { font-size:16px }
+section,details { padding:20px; border:1px solid var(--line); border-radius:12px; background:white; margin:14px 0 }
+h3 { font-size:16px; color:var(--ink); margin-bottom:12px }
+details { padding:0; overflow:hidden }
+summary { cursor:pointer; font-weight:650; background:#e9f0fa; color:#23476e; padding:16px 20px }
+details>section,.results>.line { border:none; border-top:1px solid var(--line); border-radius:0; padding:8px 20px; margin:0 }
+.results { background:white; border:1px solid var(--line); border-radius:12px; margin-top:15px; overflow:hidden }
+.results>.line:first-child { border:0 }
+.results section { padding:0; margin:0; border:0; flex:1 1 300px }
+.results section>.line { margin:3px 0 }
+.results>.line { padding-block:14px }
+main button { border:1px solid #c9d8e9; background:white; font-weight:600; border-radius:8px; padding:9px 13px; color:var(--blue); font-size:13px }
+main button:hover { background:#eef6ff }
+main .primary { margin:0 0 0 auto; padding:11px 19px }
+main .primary:hover { background:#10458e }
+main .danger,.error { color:#a63122 }
+button:disabled { cursor:wait; opacity:.55 }
+label { display:block; font-size:13px; color:#485c77; margin-block:9px; flex:1 1 125px; min-width:0 }
+label:has(input[type=url]) { flex:4 1 240px }
+.check { flex:none; display:flex; gap:6px; min-height:32px; margin:0 }
+input,textarea,select { border:1px solid #c7d3e1; padding:10px 11px; width:100%; border-radius:7px; background:white; font-size:16px; min-height:43px; color:var(--ink); display:block; margin-top:5px; appearance:auto }
+input[type=checkbox] { margin:0; padding:0; width:18px; height:18px; min-height:0; accent-color:var(--blue) }
+input:disabled,textarea:disabled,select:disabled { background:#f3f6fa; opacity:1; color:#49596e }
+textarea { min-height:83px; font-family:inherit; resize:vertical }
+#message:not([hidden]) { padding:12px 16px; border-radius:8px; margin-bottom:15px; position:fixed; bottom:8px; left:50%; transform:translateX(-50%); background:#0f5c4d; color:white; z-index:2; width:max-content; max-width:90%; pointer-events:none }
+#message.error:not([hidden]) { background:#912d20 }
+.hint { color:#8a4904; font-size:13px; margin:4px 0 }
+.compare { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr)); gap:10px; margin:12px 0 }
+.compare section { margin:0; background:#f5f8fc; border:0; padding:14px; font-size:13px }
+.compare h3 { color:var(--muted); font-size:12px; margin-bottom:5px }
+blockquote { margin:6px 0; padding:4px 0; overflow-wrap:anywhere }
+.add,.remove { padding:6px; white-space:pre-wrap; font:13px/1.5 monospace }
+.add { background:#e3f8ee; color:#115438 }
+.remove { background:#ffeded; color:#932426; text-decoration:line-through }
+@media(max-width:620px){
+  .bar { gap:7px; padding:15px 0 6px }
+  .bar b { font-size:12px; padding-left:8px }
+  nav { justify-content:space-between; gap:0 }
+  #account { font-size:11px; padding:6px }
+  details>section,.results>.line,section { padding:12px }
+  .line>.line:last-child:not(:first-child) { margin-left:0 }
+  .line { gap:7px }
+  main button { padding:10px }
+  label { flex-basis:115px }
+}
+
+pre { white-space:pre-wrap; max-height:320px; overflow:auto; font:13px/1.6 monospace }
