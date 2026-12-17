@@ -1,0 +1,166 @@
+Important Dates
+When | Track | What
+Sat 17 Jan 2026 | WITS | Workshop
+Sat 17 Jan 2026 | RocqPL | RocqPL Workshop
+Mon 12 - Tue 13 Jan 2026 | PADL | Symposium
+Tue 13 Jan 2026 | PEPM | Workshop
+Tue 13 Jan 2026 | PLMW @ POPL | Workshop
+Tue 13 Jan 2026 | RTFM | Workshop
+Mon 12 Jan 2026 | PLanQC | Workshop
+Sun 11 Jan 2026 | Dafny | Workshop
+Sun 11 Jan 2026 | LAFI | Workshop Date
+Sun 11 Jan 2026 | PriSC | PriSC workshop
+Mon 8 Dec 2025 | Student Research Competition | Final Acceptance Decisions
+Thu 4 Dec 2025 | Student Research Competition | Revisions Due
+Mon 1 Dec 2025 | POPL | Camera ready deadline
+Mon 1 Dec 2025 | WITS | Notification
+Mon 1 Dec 2025 | Student Research Competition | Conditional Acceptance Decisions
+Fri 28 Nov 2025 | RocqPL | Notification
+Fri 28 Nov 2025 | PEPM | Author Notification
+Fri 28 Nov 2025 | PLanQC | Notification deadline
+Thu 27 Nov 2025 | LAFI | Notification to Authors
+Thu 20 Nov 2025 | VMCAI | Camera Ready
+Thu 20 Nov 2025 | TPSA | Presenter Notification
+Thu 20 Nov 2025 | PADL | Final version
+Mon 17 Nov 2025 | Artifact Evaluation | Final Artifact Review Deadline
+Thu 13 Nov 2025 | PADL | Notification to authors
+Wed 12 Nov 2025 | Dafny | Notification
+Mon 10 Nov 2025 | PLMW @ POPL | Scholarship application deadline
+Thu 6 Nov 2025 | WITS | Submission Deadline
+Thu 6 Nov 2025 | POPL | Final acceptance notification
+Thu 6 Nov 2025 | VMCAI | Notification
+Sun 2 Nov 2025 | PriSC | Submission Deadline
+Fri 31 Oct 2025 | RocqPL | Submission Deadline
+Fri 31 Oct 2025 | PLanQC | Submission deadline
+Fri 31 Oct 2025 | TPSA | Submission Deadline
+Thu 30 Oct 2025 | LAFI | Submission Deadline
+Thu 30 Oct 2025 | Student Research Competition | Submission Deadline
+Fri 24 Oct 2025 | PEPM | Submission Deadline
+Wed 22 Oct 2025 | Dafny | Submission
+Sun 19 Oct 2025 | PADL | Paper submission
+Fri 10 Oct 2025 | PADL | Abstract submission
+Thu 2 Oct 2025 | POPL | Conditional Accept Decisions Announced
+Mon 22 Sep 2025 | VMCAI | Artifact Submission Deadline
+Wed 17 Sep 2025 | VMCAI | Artifact Registration Deadline
+Mon 15 Sep 2025 | VMCAI | Paper Submission Deadline (Extended!)
+Thu 11 Sep 2025 | POPL | End of author response period
+Mon 8 Sep 2025 | POPL | Beginning of author response period
+Fri 1 Aug 2025 | Workshops and Co-located Events | Notification
+Fri 25 Jul 2025 | Workshops and Co-located Events | Submission Deadline
+Thu 10 Jul 2025 | POPL | Paper submission deadline
+x Thu 17 Dec 05:46
+Sun 11 - Sat 17 January 2026 Rennes, France
+Toggle navigation
+Venue: le Couvent des Jacobins
+Supporting POPL
+Registration
+Requesting a Visa
+Code of Conduct
+Accommodation
+Information for Presenters
+Information for Session Chairs
+Information for Attendees
+POPL Live Streams
+POPL Program
+Your Program
+Sun 11 Jan
+Mon 12 Jan
+Tue 13 Jan
+Wed 14 Jan
+Thu 15 Jan
+Fri 16 Jan
+Sat 17 Jan
+POPL 2026
+Artifact Evaluation
+POPL
+Student Research Competition
+Student Volunteers
+Tutorials
+Workshops and Co-located Events
+Co-hosted Conferences
+CPP Certified Programs and Proofs
+VMCAI Verification, Model Checking & Abstract Interpretation
+Workshops
+Dafny Auto-Active Program Verification
+GiacoFest Roberto Giacobazzi Career Celebration
+LAFI Languages for Inference
+PEPM Partial Evaluation and Program Manipulation
+PLanQC Programming Quantum Computers
+PLMW @ POPL PL Mentoring Workshop
+PriSC Principles of Secure Compilation
+RocqPL Rocq for Programming Languages
+RTFM Read the Faculty Manual
+TPSA Theory and Practice of Static Analysis
+WITS Implementation of Type Systems
+Co-hosted Symposia
+PADL Practical Aspects of Declarative Languages
+POPL 2026 Committees
+Organizing Committee
+AV Committee
+Student Volunteers
+Track Committees
+Artifact Evaluation
+POPL
+Student Research Competition
+Contributors
+People Index
+Co-hosted Conferences
+Organizing Committee
+Program Committee
+Steering Committee
+Organizing Committee
+Steering Committee
+Program Committee
+Artifact Evaluation Committee
+Workshops
+Keynote Speaker
+Program Committee
+Program Committee Chairs
+Steering Committee Chairs
+Organizing Committee
+Organizing Committee
+Program Committee
+Steering Committee
+Organizing Committee
+Program Committee
+Program Committee
+Organizing Committee
+Organizing Committee
+Speakers
+Panelists
+Program Committee
+Steering Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Speakers
+Organizing Committee
+Program Committee
+Program Committee
+Co-hosted Symposia
+Programme Chairs
+Program Committee
+Search
+Series
+POPL 2027
+POPL 2026
+POPL 2025
+POPL 2024
+POPL 2023
+POPL 2022
+POPL 2021
+POPL 2020
+POPL 2019
+POPL 2018
+POPL 2017
+POPL 2016
+Sign in
+Sign up
+POPL 2026
+contact form
+Tracks
+Co-hosted Conferences
+Workshops
+Co-hosted Symposia
+Attending
+Sign Up

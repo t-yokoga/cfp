@@ -48,7 +48,7 @@ Mon 8 Sep 2025 | POPL | Beginning of author response period
 Fri 1 Aug 2025 | Workshops and Co-located Events | Notification
 Fri 25 Jul 2025 | Workshops and Co-located Events | Submission Deadline
 Thu 10 Jul 2025 | POPL | Paper submission deadline
-x Thu 17 Dec 05:46
+x Thu 17 Dec 05:54
 Sun 11 - Sat 17 January 2026 Rennes, France
 Toggle navigation
 Venue: le Couvent des Jacobins

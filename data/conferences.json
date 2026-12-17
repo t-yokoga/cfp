@@ -50,7 +50,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -106,8 +106,23 @@
       "deadline_history": [],
       "deadlines": {
         "abstract": null,
-        "notification": null,
-        "paper": null
+        "notification": {
+          "evidence": "Thu 18 Jun 2026 | Research Papers | Initial Notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/ase-2026",
+          "value": "2026-06-18"
+        },
+        "paper": {
+          "evidence": "Thu 26 Mar 2026 | Research Papers | Paper Submission",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/ase-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-03-26T23:59:59-12:00"
+        }
       },
       "full_name": "IEEE/ACM International Conference on Automated Software Engineering",
       "id": "ase-2026",
@@ -115,43 +130,53 @@
         "confirmed": false,
         "field_versions": {
           "cfp": 1,
-          "home": 1
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
-        "status": "tba",
+        "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
+            "code": "TZ_ASSUMED",
             "field": "deadlines.paper",
             "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
-      "place": null,
+      "place": "Munich, Germany",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -182,7 +207,13 @@
           "tz_label": "AoE",
           "value": "2027-03-04T23:59:59-12:00"
         },
-        "notification": null,
+        "notification": {
+          "evidence": "Thu 10 Jun 2027 | Research Papers | Initial notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/ase-2027",
+          "value": "2027-06-10"
+        },
         "paper": {
           "evidence": "Wed 10 Mar 2027 | Research Papers | Paper submission",
           "precision": "datetime",
@@ -202,29 +233,25 @@
           "abstract": 1,
           "cfp": 1,
           "home": 1,
+          "notification": 1,
           "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
+          "llm",
           "researchr"
         ],
         "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
             "code": "TIME_ASSUMED",
@@ -249,6 +276,12 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -301,20 +334,7 @@
           "researchr"
         ],
         "status": "tba",
-        "validation_warnings": [
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          }
-        ]
+        "validation_warnings": []
       },
       "place": "The Hong Kong University of Science and Technology",
       "rankings": {
@@ -394,8 +414,23 @@
       "deadline_history": [],
       "deadlines": {
         "abstract": null,
-        "notification": null,
-        "paper": null
+        "notification": {
+          "evidence": "Author notification | Fri, 23 Apr 2027",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conferences.i-cav.org/2027/cfp/",
+          "value": "2027-04-23"
+        },
+        "paper": {
+          "evidence": "Wednesday, January 20, 2027, 23:59 AoE",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conferences.i-cav.org/2027/cfp/",
+          "time_assumed": false,
+          "tz_assumed": false,
+          "tz_label": "AoE",
+          "value": "2027-01-20T23:59:59-12:00"
+        }
       },
       "full_name": "International Conference on Computer Aided Verification",
       "id": "cav-2027",
@@ -403,25 +438,47 @@
         "confirmed": false,
         "field_versions": {
           "cfp": 1,
-          "home": 1
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
-        "status": "tba",
+        "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "LLM_VALUE",
             "field": "deadlines.notification",
             "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
-      "place": null,
+      "place": "Amsterdam",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -474,7 +531,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -505,18 +562,6 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -563,7 +608,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -625,18 +670,6 @@
         "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
             "code": "OUT_OF_RANGE",
             "field": "deadlines.paper",
             "level": "warn",
@@ -691,7 +724,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -748,7 +781,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -803,18 +836,33 @@
         "confirmed": false,
         "field_versions": {
           "cfp": 1,
-          "home": 1
+          "home": 1,
+          "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
         "status": "tba",
-        "validation_warnings": []
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          }
+        ]
       },
-      "place": null,
+      "place": "Berlin, Germany",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -876,7 +924,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -972,7 +1020,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1037,16 +1085,24 @@
         "confirmed": false,
         "field_versions": {
           "cfp": 1,
-          "home": 1
+          "home": 1,
+          "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
         "status": "tba",
         "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
           {
             "code": "YEAR_AMBIGUOUS",
             "field": "deadlines.abstract",
@@ -1064,10 +1120,34 @@
             "field": "deadlines.notification",
             "level": "warn",
             "message": "年が書かれていない日付の年を決められなかった"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "deadlines.notification",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           }
         ]
       },
-      "place": null,
+      "place": "Trondheim, Norway",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1088,7 +1168,16 @@
       "cycle": null,
       "deadline_history": [],
       "deadlines": {
-        "abstract": null,
+        "abstract": {
+          "evidence": "Mon 11 May 2026 | ESEM - Technical Track | Abstract (mandatory)",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/eseiw-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-05-11T23:59:59-12:00"
+        },
         "notification": {
           "evidence": "Tue 14 Jul 2026 | ESEM - Technical Track | Notification",
           "precision": "date",
@@ -1096,27 +1185,82 @@
           "source_url": "https://conf.researchr.org/dates/eseiw-2026",
           "value": "2026-07-14"
         },
-        "paper": null
+        "paper": {
+          "evidence": "Mon 18 May 2026 | ESEM - Technical Track | Submission",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/eseiw-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-05-18T23:59:59-12:00"
+        }
       },
       "full_name": "ACM/IEEE International Symposium on Empirical Software Engineering and Measurement",
       "id": "esem-2026",
       "meta": {
         "confirmed": false,
         "field_versions": {
+          "abstract": 1,
           "cfp": 1,
           "home": 1,
           "notification": 1,
+          "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
+          "llm",
           "researchr"
         ],
         "status": "announced",
-        "validation_warnings": []
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          }
+        ]
       },
       "place": "Science Congress Center Munich",
       "rankings": {
@@ -1153,7 +1297,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -1223,7 +1367,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1288,18 +1432,27 @@
         "confirmed": false,
         "field_versions": {
           "cfp": 1,
-          "home": 1
+          "home": 1,
+          "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
         "status": "tba",
-        "validation_warnings": []
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          }
+        ]
       },
-      "place": null,
+      "place": "Athens, Greece",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1330,8 +1483,23 @@
           "tz_label": "AoE",
           "value": "2025-09-04T23:59:59-12:00"
         },
-        "notification": null,
-        "paper": null
+        "notification": {
+          "evidence": "Mon 22 Dec 2025 | Research Papers | Initial notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/fse-2026",
+          "value": "2025-12-22"
+        },
+        "paper": {
+          "evidence": "Thu 11 Sep 2025 | Research Papers | Full paper submission",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/fse-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2025-09-11T23:59:59-12:00"
+        }
       },
       "full_name": "ACM International Conference on the Foundations of Software Engineering",
       "id": "fse-2026",
@@ -1340,40 +1508,32 @@
         "field_versions": {
           "abstract": 1,
           "cfp": 1,
-          "home": 1
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
+          "llm",
           "researchr"
         ],
         "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
             "code": "TIME_ASSUMED",
@@ -1386,10 +1546,34 @@
             "field": "deadlines.abstract",
             "level": "warn",
             "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
-      "place": null,
+      "place": "Montreal, Canada",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1411,8 +1595,23 @@
       "deadline_history": [],
       "deadlines": {
         "abstract": null,
-        "notification": null,
-        "paper": null
+        "notification": {
+          "evidence": "Wed 31 Mar 2027 | Research Papers | Final notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/fse-2027",
+          "value": "2027-03-31"
+        },
+        "paper": {
+          "evidence": "Fri 2 Oct 2026 | Research Papers | Full paper submission",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/fse-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-10-02T23:59:59-12:00"
+        }
       },
       "full_name": "ACM International Conference on the Foundations of Software Engineering",
       "id": "fse-2027",
@@ -1421,33 +1620,54 @@
         "field_versions": {
           "cfp": 1,
           "home": 1,
+          "notification": 1,
+          "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
-        "status": "tba",
+        "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
             "field": "deadlines.paper",
             "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -1584,7 +1804,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -1681,7 +1901,13 @@
       "deadline_history": [],
       "deadlines": {
         "abstract": null,
-        "notification": null,
+        "notification": {
+          "evidence": "Fri 18 Dec 2026 | Research Track | Final decision (of major revision papers)",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/icse-2027",
+          "value": "2026-12-18"
+        },
         "paper": null
       },
       "full_name": "IEEE/ACM International Conference on Software Engineering",
@@ -1691,48 +1917,20 @@
         "field_versions": {
           "cfp": 1,
           "home": 1,
+          "notification": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
-        "status": "tba",
+        "status": "announced",
         "validation_warnings": [
           {
             "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
             "field": "deadlines.paper",
             "level": "warn",
             "message": "トラックやサイクルを絞り込めなかった"
@@ -1774,10 +1972,10 @@
             "message": "トラックやサイクルを絞り込めなかった"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
+            "code": "LLM_VALUE",
             "field": "deadlines.notification",
             "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -1876,7 +2074,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1920,7 +2118,13 @@
       "deadline_history": [],
       "deadlines": {
         "abstract": null,
-        "notification": null,
+        "notification": {
+          "evidence": "Sat 20 Feb 2027 | Research Papers | Final Notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/icst-2027",
+          "value": "2027-02-20"
+        },
         "paper": {
           "evidence": "Mon 2 Nov 2026 | Research Papers | Submission Deadline",
           "precision": "datetime",
@@ -1939,22 +2143,25 @@
         "field_versions": {
           "cfp": 1,
           "home": 1,
-          "paper": 1
+          "notification": 1,
+          "paper": 1,
+          "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
+          "llm",
           "researchr"
         ],
         "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
             "code": "TIME_ASSUMED",
@@ -1967,10 +2174,16 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
-      "place": null,
+      "place": "San Sebastian, Spain",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2033,7 +2246,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2071,12 +2284,6 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -2112,18 +2319,33 @@
         "confirmed": false,
         "field_versions": {
           "cfp": 1,
-          "home": 1
+          "home": 1,
+          "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
         "status": "tba",
-        "validation_warnings": []
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          }
+        ]
       },
-      "place": null,
+      "place": "Hubei University of Arts and Science in Xiangyang, China",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2155,18 +2377,33 @@
         "confirmed": false,
         "field_versions": {
           "cfp": 1,
-          "home": 1
+          "home": 1,
+          "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
         "status": "tba",
-        "validation_warnings": []
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          }
+        ]
       },
-      "place": null,
+      "place": "Kunming, China",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2189,11 +2426,11 @@
       "deadlines": {
         "abstract": null,
         "notification": {
-          "evidence": "Thu 16 Apr 2026 | Research papers | Initial Notification",
+          "evidence": "Thu 25 Jun 2026 | Research papers | Final Notification",
           "precision": "date",
           "source": "llm",
           "source_url": "https://conf.researchr.org/dates/issta-2026",
-          "value": "2026-04-16"
+          "value": "2026-06-25"
         },
         "paper": {
           "evidence": "Thu 29 Jan 2026 | Research papers | Paper submission",
@@ -2213,12 +2450,12 @@
         "field_versions": {
           "cfp": 1,
           "home": 1,
-          "notification": 1,
+          "notification": 2,
           "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2285,11 +2522,11 @@
           "value": "2027-01-08T23:59:59-12:00"
         },
         "notification": {
-          "evidence": "Thu 17 Jun 2027 | Research Papers | Final Notification",
+          "evidence": "Tue 20 Apr 2027 | Research Papers | Initial Notification (Including Early Reject)",
           "precision": "date",
           "source": "llm",
           "source_url": "https://conf.researchr.org/dates/issta-2027",
-          "value": "2027-06-17"
+          "value": "2027-04-20"
         },
         "paper": {
           "evidence": "Mon 11 Jan 2027 | Research Papers | Full paper submission",
@@ -2310,12 +2547,12 @@
           "abstract": 1,
           "cfp": 1,
           "home": 1,
-          "notification": 1,
+          "notification": 2,
           "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2324,6 +2561,12 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
           {
             "code": "LLM_EVIDENCE_REJECTED",
             "field": "conference_dates",
@@ -2417,7 +2660,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2519,7 +2762,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2598,7 +2841,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2793,7 +3036,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3029,13 +3272,15 @@
         "field_versions": {
           "cfp": 1,
           "home": 1,
-          "paper": 1
+          "paper": 1,
+          "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
         "status": "announced",
         "validation_warnings": [
@@ -3046,6 +3291,18 @@
             "message": "トラックやサイクルを絞り込めなかった"
           },
           {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "deadlines.notification",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
@@ -3053,7 +3310,7 @@
           }
         ]
       },
-      "place": null,
+      "place": "Hong Kong SAR",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3087,7 +3344,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3166,38 +3423,7 @@
           "generic"
         ],
         "status": "tba",
-        "validation_warnings": [
-          {
-            "code": "JS_RENDERED",
-            "field": null,
-            "level": "warn",
-            "message": "JavaScript で描画されている可能性がある"
-          },
-          {
-            "code": "JS_RENDERED",
-            "field": null,
-            "level": "warn",
-            "message": "JavaScript で描画されている可能性がある"
-          },
-          {
-            "code": "JS_RENDERED",
-            "field": null,
-            "level": "warn",
-            "message": "JavaScript で描画されている可能性がある"
-          },
-          {
-            "code": "JS_RENDERED",
-            "field": null,
-            "level": "warn",
-            "message": "JavaScript で描画されている可能性がある"
-          },
-          {
-            "code": "JS_RENDERED",
-            "field": null,
-            "level": "warn",
-            "message": "JavaScript で描画されている可能性がある"
-          }
-        ]
+        "validation_warnings": []
       },
       "place": null,
       "rankings": {
@@ -3296,7 +3522,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3340,7 +3566,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3402,7 +3628,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3463,7 +3689,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3532,7 +3758,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3689,7 +3915,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:53:19.866286+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3717,6 +3943,6 @@
       "year": 2027
     }
   ],
-  "generated_at": "2026-12-17T04:43:26.464116+00:00",
+  "generated_at": "2026-12-17T04:53:19.866286+00:00",
   "schema_version": 4
 }

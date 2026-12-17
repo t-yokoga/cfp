@@ -1,0 +1,169 @@
+Important Dates
+When | Track | What
+Fri 1 Jan 2027 | PLanQC | Travel Support Application Deadline
+Sun 10 Jan 2027 | WAVE | Workshop
+Mon 11 Jan 2027 | PriSC | Workshop
+Mon 11 Jan 2027 | PAgE | Workshop Date
+Tue 12 Jan 2027 | PLMW @ POPL | Workshop
+Tue 12 Jan 2027 | TPSA | Workshop
+Tue 12 Jan 2027 | FPBT | Workshop
+Tue 12 Jan 2027 | PEPM | Workshop
+Tue 12 Jan 2027 | PLanQC | Workshop
+Sat 16 Jan 2027 | WAW | Workshop Day
+Sat 16 Jan 2027 | RocqPL | RocqPL Workshop
+Mon 7 Dec 2026 | Student Research Competition | Final Acceptance Decisions
+Mon 7 Dec 2026 | PLMW @ POPL | Final Acceptance Decisions
+Fri 4 Dec 2026 | PEPM | Camera-ready deadline
+Thu 3 Dec 2026 | PriSC | Acceptance Notification
+Thu 3 Dec 2026 | Student Research Competition | Revisions due
+Mon 30 Nov 2026 | POPL | Camera ready deadline
+Fri 27 Nov 2026 | PEPM | Notifications
+Fri 27 Nov 2026 | PLanQC | Author Notification
+Fri 27 Nov 2026 | FRIDA | Notification
+Fri 27 Nov 2026 | LAFI | Author Notification
+Wed 25 Nov 2026 | Student Research Competition | Conditional Acceptance Decisions
+Tue 24 Nov 2026 | FPBT | Acceptance Notifications
+Fri 20 Nov 2026 | RocqPL | Author Notification
+Fri 20 Nov 2026 | VMCAI | Camera Ready
+Fri 20 Nov 2026 | FRIDA | Extended submission deadline
+Thu 12 Nov 2026 | WAW | Acceptance Notification
+Tue 10 Nov 2026 | Artifact Evaluation | Final Artifact Review Deadline
+Mon 9 Nov 2026 | POPL | Final acceptance notification
+Fri 6 Nov 2026 | WAW | Submission Deadline
+Fri 6 Nov 2026 | PAgE | Submission Deadline
+Fri 6 Nov 2026 | FRIDA | Submission Deadline
+Fri 6 Nov 2026 | VMCAI | Notification
+Mon 2 Nov 2026 | LAFI | Submission Deadline
+Fri 30 Oct 2026 | RocqPL | Submission Deadline (extension)
+Fri 30 Oct 2026 | PLanQC | Submission Deadline
+Thu 29 Oct 2026 | TPSA | Submission Deadline
+Wed 28 Oct 2026 | WAVE | Submission Deadline
+Tue 27 Oct 2026 | Artifact Evaluation | Kick-the-tires Evaluation Deadline
+Mon 26 Oct 2026 | POPL | Revision deadline
+Fri 23 Oct 2026 | FPBT | Submission Deadline
+Fri 23 Oct 2026 | PEPM | Submission Deadline
+Fri 23 Oct 2026 | Tutorials | Acceptance Notification
+Thu 22 Oct 2026 | PriSC | Deadline Extension
+Mon 19 Oct 2026 | PLMW @ POPL | Submission Deadline
+Thu 15 Oct 2026 | PriSC | Submission Deadline
+Mon 12 Oct 2026 | Student Research Competition | Submission Deadline
+Mon 12 Oct 2026 | Artifact Evaluation | Artifact Submission Deadline
+Sat 10 Oct 2026 | VMCAI | Artifact Smoke Test Response
+Fri 9 Oct 2026 | Tutorials | Submission Deadline
+Wed 7 Oct 2026 | VMCAI | Artifact Smoke Test Notification
+Wed 7 Oct 2026 | Artifact Evaluation | Artifact Registration Deadline
+Mon 5 Oct 2026 | POPL | Author notification
+Wed 30 Sep 2026 | VMCAI | Artifact Submission
+Wed 30 Sep 2026 | VMCAI | Paper Submission
+Fri 25 Sep 2026 | VMCAI | Artifact Registration
+Wed 23 Sep 2026 | VMCAI | Paper Registration
+Mon 7 - Thu 10 Sep 2026 | POPL | Author response period
+Mon 7 Sep 2026 | Artifact Evaluation | Artifiact Committee Deadline for Nominations
+Tue 4 Aug 2026 | Workshops and Co-located Events | Notification of Acceptance
+Fri 24 Jul 2026 | Workshops and Co-located Events | Submission Deadline
+Thu 9 Jul 2026 | POPL | Paper submission deadline
+x Thu 17 Dec 05:46
+Sun 10 - Sat 16 January 2027 Mexico City, Mexico
+Toggle navigation
+Venue: Hilton Mexico City Reforma
+Supporting POPL
+Code of Conduct
+POPL Program
+Your Program
+Sun 10 Jan
+Mon 11 Jan
+Tue 12 Jan
+Wed 13 Jan
+Thu 14 Jan
+Fri 15 Jan
+Sat 16 Jan
+POPL 2027
+Artifact Evaluation
+POPL
+Student Research Competition
+Student Volunteers
+Tutorials
+Workshops and Co-located Events
+Co-hosted Conferences
+CPP Certified Programs and Proofs
+VMCAI Verification, Model Checking & Abstract Interpretation
+Workshops
+FPBT Future of Property-based Testing
+FRIDA Formal Reasoning in Distributed Algorithms
+GillesFest Gilles Barthe’s 60th birthday
+LAFI Languages for Inference
+PAgE Principles Of Agentic Engineering
+PEPM Partial Evaluation and Program Manipulation
+PLanQC Programming Languages for Quantum Computing
+PLMW @ POPL PL Mentoring Workshop
+PriSC Principles of Secure Compilation
+RocqPL Rocq for Programming Languages
+TPSA Theory and Practice of Static Analysis
+WAVE Workshop on Auto-active Verification
+WAW WebAssembly Workshop
+POPL 2027 Committees
+Organizing Committee
+Student Volunteers
+Track Committees
+Artifact Evaluation
+POPL
+Student Research Competition
+Contributors
+People Index
+Co-hosted Conferences
+Organizing Committee
+Program Committee
+Steering Committee
+Organizing Committee
+Steering Committee
+Program Committee
+Artifact Evaluation Committee
+Workshops
+Organizing Committee
+Reviewers
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Speakers
+Panelists
+Program Committee
+Program Committee
+Organizing Committee
+Program Committee
+Keynote Speaker
+Program Committee
+Program Committee Chairs
+Steering Committee
+Organizing Committee
+Search
+Series
+POPL 2027
+POPL 2026
+POPL 2025
+POPL 2024
+POPL 2023
+POPL 2022
+POPL 2021
+POPL 2020
+POPL 2019
+POPL 2018
+POPL 2017
+POPL 2016
+Sign in
+Sign up
+POPL 2027
+contact form
+Tracks
+Co-hosted Conferences
+Workshops
+Attending
