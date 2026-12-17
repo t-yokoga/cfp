@@ -13,6 +13,7 @@ from .timeutil import utc
 SeriesId = Annotated[str, Field(pattern=r"^[a-z0-9-]+$")]
 Rank = Literal["A*", "A", "B", "C"]
 Text = Annotated[str, Field(min_length=1)]
+Tag = Annotated[str, Field(min_length=1, max_length=40)]
 
 
 def check_url(value):
@@ -36,6 +37,7 @@ class Series(Model):
     series_id: SeriesId
     acronym: Text
     full_name: Text
+    tags: list[Tag] = Field(default_factory=list)
     categories: list[Literal[*ENUMS["categories"]]] = Field(min_length=1)
     active: bool
     rankings: Rankings
@@ -107,7 +109,7 @@ class Edit(Audit):
 INPUTS = {
     "deadlines.abstract": DeadlineInput, "deadlines.paper": DeadlineInput,
     "deadlines.notification": NotificationInput, "conference_dates": Period,
-    "place": str, "urls.cfp": str, "urls.home": str,
+    "place": str, "venue": str, "city": str, "country": str, "urls.cfp": str, "urls.home": str,
 }
 
 
@@ -131,9 +133,9 @@ class Override(Model):
                 continue
             if key.startswith("urls."):
                 check_url(value)
-            elif key == "place":
+            elif key in ("place", "venue", "city", "country"):
                 edit.input = unicodedata.normalize("NFC", value.strip())
-                if len(edit.input) > 100:
+                if not 1 <= len(edit.input) <= 100:
                     raise ValueError("Place exceeds 100 characters")
         return fields
 
@@ -256,12 +258,16 @@ class Edition(Model):
     full_name: Text
     year: int
     cycle: PositiveInt | None
+    tags: list[Tag] = Field(default_factory=list)
     categories: list[Literal[*ENUMS["categories"]]]
     rankings: Rankings
     deadlines: Deadlines
     deadline_history: list[History]
     conference_dates: ConferenceDates | None
     place: str | None
+    venue: str | None = None
+    city: str | None = None
+    country: str | None = None
     urls: Links
     meta: Metadata
 

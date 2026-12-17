@@ -19,7 +19,7 @@ h1 { font-size:clamp(27px,3vw,38px); letter-spacing:.035em; margin:10px 0 8px; f
 #calendar:hover { background:#e3efff }
 main { padding:28px 0 70px }
 #notice { background:#fff0cc; padding:13px; margin:0 0 18px; color:#713e02 }
-.filters,.search,.category,.switches,.switches label,.summary,.summary>span,.tags,.venue small,.badges,.top { display:flex; align-items:center }
+.filters,.search,.category,.switches,.switches label,.summary,.summary>span,.tags,.badges,.top { display:flex; align-items:center }
 .filters { gap:12px }
 .search,.category { height:46px; background:white; border:1px solid #cdd8e6; border-radius:9px; position:relative }
 .search { flex:1; max-width:420px }
@@ -40,11 +40,15 @@ h2 { font-size:20px; margin:0 }
 .summary>span { font-size:13px; color:var(--muted); gap:6px }
 .summary svg { width:15px }
 .list { background:white; border:1px solid var(--line); border-radius:13px; overflow:hidden; box-shadow:0 3px 10px #19304d05 }
-.grid { display:grid; grid-template-columns:1.15fr 1.62fr .8fr 1.35fr 1fr 38px; align-items:center; gap:14px; padding:0 23px }
+.grid { display:grid; grid-template-columns:1.45fr 1.65fr .65fr 1.6fr .95fr 38px; align-items:center; gap:14px; padding:0 23px }
 .grid>* { min-width:0; overflow-wrap:anywhere }
 .headings { background:#eaf0f7; color:#465d78; font-size:12px; font-weight:650; min-height:43px }
 .headings span:nth-child(2) { color:var(--blue) }
 .row { min-height:112px; padding-block:17px; border-top:1px solid #e3e9f1 }
+.row { align-items:start }
+.full-name { display:block; margin-top:3px; line-height:1.35 }
+.custom-tag { color:#45536c; background:#eff2f6 }
+.status-help:hover { text-decoration:underline }
 .row:hover { background:#f9fbff }
 .name { font-size:18px; font-weight:740; line-height:1.3 }
 .name:hover,.due:hover strong { text-decoration:underline; color:var(--blue) }
@@ -66,8 +70,9 @@ small { color:var(--muted); font-size:12px }
 .soon strong { color:#bd491a }
 .closed .remaining strong { font-size:14px; color:var(--muted) }
 .venue { font-size:13px }
-.venue small { align-items:flex-start; gap:4px; margin-top:4px; font-size:13px; overflow-wrap:anywhere }
-.venue svg { width:14px; height:16px; margin-top:2px }
+.location { display:grid; grid-template-columns:max-content minmax(0,1fr); gap:2px 8px; margin:5px 0 0; font-size:12px }
+.location dt { color:var(--muted) }
+.location dd { margin:0 }
 a { color:var(--blue); overflow-wrap:anywhere }
 a.cfp { display:grid; place-items:center; width:36px; height:36px; border-radius:8px; border:1px solid var(--line) }
 a.cfp:hover { background:#e5efff }
@@ -95,7 +100,7 @@ blockquote { padding:10px; background:#f2f6fa }
   .headings { display:none }
   #rows { display:grid; gap:13px; grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr)) }
   .row { background:white; border:1px solid var(--line); border-radius:12px; grid-template-columns:1fr auto; gap:14px 8px; padding:18px; align-content:start }
-  .identity { grid-column:1; display:flex; flex-wrap:wrap; align-items:center; gap:6px }
+  .identity { grid-column:1; display:grid; gap:4px }
   .tags { margin:0 }
   .cfp { grid-area:1/2; justify-self:end }
   .venue,.badges { grid-column:1/-1 }

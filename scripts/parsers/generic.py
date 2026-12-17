@@ -1,12 +1,11 @@
 import re
 from datetime import date, datetime
 
-from ..timeutil import parse_day, parse_range, deadline, utc
+from ..timeutil import parse_day, deadline, utc
 from . import researchr
+from .event import MONTH, parse_event
 
-MONTH = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*"
 DATE = re.compile(rf"\b(?:20\d\d-\d\d-\d\d|(?:{MONTH} +\d{{1,2}}|\d{{1,2}} +{MONTH})(?:,? +20\d\d)?)\b", re.I)
-RANGE = re.compile(rf"(?:{MONTH} +\d{{1,2}} *[-–—] *\d{{1,2}}|\d{{1,2}} *[-–—] *(?:[a-z]{{3}} )?\d{{1,2}} +{MONTH})(?:,? +20\d\d)?", re.I)
 CLOCK = re.compile(r"\b\d{1,2}:\d\d(?::\d\d)?(?: *[ap]m)?\b", re.I)
 TZ = re.compile(r"\b(?:Anywhere on Earth|AoE|(?:UTC|GMT) *[+-]\d{1,2}(?::\d\d)?|UTC|P[SD]?T|E[SD]?T|CES?T|JST)\b", re.I)
 LABELS = {
@@ -59,27 +58,15 @@ def parse(text, series, year, cycle, url):
     reader = researchr.rows if specialized else rows
     default_zone = next((first(TZ, line) for line in lines if not DATE.search(line)
                          and re.search("deadline|dates|time zone", line, re.I) and TZ.search(line)), None)
-    values, warnings, pending = {}, [], []
+    values, warnings, pending = parse_event(lines, series, year, url), [], []
     for line, evidence in reader(lines, series.track_hint, cycle):
         if re.search("rebuttal|camera.ready|artifact|workshop|poster", line, re.I):
             continue
         info = dict(source=source, evidence=evidence[:200], source_url=url)
-        if match := re.match(r"(?:place|venue|location)\s*[:|]\s*(.+)", line, re.I):
-            values["place"] = dict(info, value=match[1])
-            continue
         field = next((k for k, pattern in LABELS.items() if re.search(pattern, line, re.I)), None)
-        if not field:
+        if not field or field == "conference_dates":
             continue
         clean = re.sub(r"~~.*?~~", "", line)
-        if field == "conference_dates":
-            span = first(RANGE, clean)
-            if span:
-                try:
-                    start, end = parse_range(span, year)
-                    values[field] = dict(info, start=str(start), end=str(end))
-                except ValueError:
-                    warnings.append(["YEAR_AMBIGUOUS", field])
-            continue
         dates = DATE.findall(clean)
         if len(dates) > 1:
             warnings.append(["AMBIGUOUS_TRACK", "deadlines." + field])

@@ -1,6 +1,6 @@
 import re
 from datetime import date, datetime, timedelta
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 
 def urls(series, year):
@@ -9,8 +9,13 @@ def urls(series, year):
     if not series.url_pattern:
         return []
     base = series.url_pattern.format(year=year, yy=f"{year % 100:02}")
-    return [urljoin(base.rstrip("/") + "/", path) if path else base
-            for path in series.page_candidates or [""]]
+    candidates = [urljoin(base.rstrip("/") + "/", path) if path else base
+                  for path in series.page_candidates or [""]]
+    entry = urlsplit(base)
+    if series.platform == "researchr" and entry.hostname == "conf.researchr.org":
+        if re.fullmatch(r"/dates/[^/]+/?", entry.path):
+            candidates.append(entry._replace(path=entry.path.replace("/dates/", "/home/", 1)).geturl())
+    return list(dict.fromkeys(candidates))
 
 
 def matches_year(soup, final, year, short, other_urls):

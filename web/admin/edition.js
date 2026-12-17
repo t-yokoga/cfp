@@ -5,7 +5,7 @@ import {main,el,box,panel,input,label,button,select,safe,display,evidence,nowYea
 
 const titles = {
   'deadlines.abstract':'概要締切','deadlines.paper':'論文締切','deadlines.notification':'採否通知',
-  conference_dates:'会期',place:'開催地','urls.cfp':'CFP URL','urls.home':'公式サイト'
+  conference_dates:'会期',venue:'会場',city:'開催都市',country:'開催国',place:'開催地（自由記述）','urls.cfp':'CFP URL','urls.home':'公式サイト'
 };
 const timed = key => ['deadlines.abstract','deadlines.paper'].includes(key);
 const published = (entry,key) => key.split('.').reduce((obj,k)=>obj?.[k],entry);
@@ -38,7 +38,7 @@ function editor(key, existing, live, zones, changed) {
     fields.append(label('開始日',start),label('終了日',end));
     read = () => ({start:start.value,end:end.value});
   } else {
-    const control = input(value,key==='place'?'text':'url');
+    const control = input(value,key.startsWith('urls.')?'url':'text');
     fields.append(label(titles[key],control));
     read = () => control.value.trim().normalize();
   }
@@ -185,7 +185,7 @@ export function editEdition(app, series, edition, id) {
         }
         if (field.startsWith('deadlines.') && !/^\d{4}-\d\d-\d\d$/.test(v.date)) throw Error('日付を確認してください');
         if (field === 'conference_dates' && (!v.start || !v.end || v.end < v.start)) throw Error('会期を確認してください');
-        if (field === 'place' && (!v || Array.from(v).length>100)) throw Error('開催地は1〜100文字で入力してください');
+        if (['place','venue','city','country'].includes(field) && (!v || Array.from(v).length>100)) throw Error('開催地は1〜100文字で入力してください');
         if (field.startsWith('urls.') && !safe(v)) throw Error('http(s) URL を指定してください');
         changes[field] = v;
       }

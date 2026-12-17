@@ -14,7 +14,6 @@ const paths = {
   down: 'M6 9l6 6 6-6',
   clock: 'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l3 2',
   link: 'M14 4h6v6m0-6L10 14M10 5H5q-1 0-1 1v13q0 1 1 1h13q1 0 1-1v-5',
-  pin: 'M19 10q0 5-7 12Q5 15 5 10a7 7 0 1 1 14 0M14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0'
 };
 
 function el(tag, text, className) {
@@ -62,9 +61,32 @@ function nameOf(e) {
   return e.acronym + ' ' + e.year + (e.cycle ? ' · Cycle ' + e.cycle : '');
 }
 
+function periodText(period) {
+  if (!period) return '会期未定';
+  return period.start + (period.end === period.start ? '' : ' 〜 ' + period.end);
+}
+
+function venueDetails(e) {
+  const list = el('dl', null, 'location');
+  for (const [key, label] of [['venue', '会場'], ['city', '開催都市'], ['country', '開催国']]) {
+    list.append(el('dt', label), el('dd', e[key] || '—'));
+  }
+  if (e.place && ![e.venue, e.city, e.country, [e.city, e.country].filter(Boolean).join(', '),
+    [e.venue, e.city, e.country].filter(Boolean).join(', ')].includes(e.place)) {
+    list.append(el('dt', '開催地'), el('dd', e.place));
+  }
+  return list;
+}
+
 function showDates(e) {
   show(nameOf(e));
   detail.append(el('p', e.full_name));
+  const event = el('section');
+  event.append(el('h3', '会期・開催地'), el('strong', periodText(e.conference_dates)), venueDetails(e));
+  if (e.conference_dates?.source_url) {
+    event.append(link(e.conference_dates.source_url, '会期の出典'));
+  }
+  detail.append(event);
   for (const [key, label] of Object.entries(labels)) {
     const item = e.deadlines[key];
     const section = el('section');
@@ -100,12 +122,20 @@ function badges(e) {
         if (!unique.has(message)) detail.append(el('section', message));
         unique.add(message);
       }
+      detail.append(el('p','管理画面の「要確認」から該当の開催回を開き、警告の根拠を確認してください。日付・タイムゾーンなどを修正して警告の原因が解消すると、次の更新で表示が消えます。'));
     };
     group.append(button);
   }
   if (!e.meta.monitoring) group.append(el('span','監視停止','badge'));
   if (e.deadline_history.some(h => h.kind === 'extension')) group.append(el('span','Extended','badge extended'));
-  if (!e.meta.confirmed) group.append(el('span','未確認','badge'));
+  if (!e.meta.confirmed) {
+    const button = el('button','未確認','badge status-help');
+    button.onclick = () => {
+      show(nameOf(e) + ' の確認方法');
+      detail.append(el('p','管理画面の「開催回」で公開中の締切と会期を確認し、「この開催回を確認済みにする」を押してください。次の更新で反映されます。公開中の締切や会期が変わると再確認が必要です。'));
+    };
+    group.append(button);
+  }
   if (deadlines.some(d => d?.source === 'llm')) group.append(el('span','AI抽出','badge ai'));
   if (deadlines.some(d => d?.time_assumed)) group.append(el('span','時刻補完','badge'));
   return group;
@@ -123,7 +153,8 @@ function row({edition:e, next, closed}, now) {
   for (const [key, value] of Object.entries(e.rankings)) {
     if (value) tags.append(el('small', key.toUpperCase() + ' ' + value));
   }
-  identity.append(name, tags);
+  for (const tag of e.tags || []) tags.append(el('span', tag, 'tag custom-tag'));
+  identity.append(name, el('small', e.full_name, 'full-name'), tags);
   const due = el('button', null, 'due');
   due.onclick = () => showDates(e);
   due.setAttribute('aria-label', nameOf(e) + ' の締切と根拠');
@@ -139,11 +170,10 @@ function row({edition:e, next, closed}, now) {
     left.textContent = '—';
   }
   const venue = el('div', null, 'venue');
-  const period = e.conference_dates;
-  venue.append(el('span', period ? period.start + (period.end === period.start ? '' : ' 〜 ' + period.end) : '会期未定'));
-  const place = el('small');
-  place.append(icon('pin'), e.place || '開催地未定');
-  venue.append(place);
+  venue.append(el('strong', periodText(e.conference_dates)), venueDetails(e));
+  if (next?.key !== 'paper' && e.deadlines.paper) {
+    due.append(el('small', '論文締切 ' + localDate(e.deadlines.paper.value).slice(0, 16) + ' ' + zoneName));
+  }
   const cfp = link(e.urls.cfp, '');
   cfp.className = 'cfp';
   cfp.setAttribute('aria-label', nameOf(e) + ' のCFP');

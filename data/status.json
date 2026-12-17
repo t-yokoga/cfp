@@ -78,27 +78,6 @@
   },
   "review_queue": [
     {
-      "edition_id": "apsec-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "apsec",
-      "year": 2026
-    },
-    {
-      "edition_id": "apsec-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "apsec",
-      "year": 2026
-    },
-    {
-      "edition_id": "ase-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "ase",
-      "year": 2026
-    },
-    {
       "edition_id": "ase-2027",
       "kind": "warnings",
       "reason": "TZ を補った",
@@ -111,13 +90,6 @@
       "reason": "TZ を補った",
       "series_id": "ase",
       "year": 2027
-    },
-    {
-      "edition_id": "compsac-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "compsac",
-      "year": 2026
     },
     {
       "edition_id": "compsac-2028",
@@ -134,20 +106,6 @@
       "year": 2028
     },
     {
-      "edition_id": "ease-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "ease",
-      "year": 2026
-    },
-    {
-      "edition_id": "ease-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "ease",
-      "year": 2026
-    },
-    {
       "edition_id": "ease-2027",
       "kind": "warnings",
       "reason": "TZ を補った",
@@ -181,48 +139,6 @@
       "reason": "年が書かれていない日付の年を決められなかった",
       "series_id": "edcc",
       "year": 2027
-    },
-    {
-      "edition_id": "esem-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "esem",
-      "year": 2026
-    },
-    {
-      "edition_id": "esem-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "esem",
-      "year": 2026
-    },
-    {
-      "edition_id": "fm-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "fm",
-      "year": 2026
-    },
-    {
-      "edition_id": "fm-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "fm",
-      "year": 2026
-    },
-    {
-      "edition_id": "fse-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "fse",
-      "year": 2026
-    },
-    {
-      "edition_id": "fse-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "fse",
-      "year": 2026
     },
     {
       "edition_id": "fse-2027",
@@ -232,83 +148,6 @@
       "year": 2027
     },
     {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
-      "edition_id": "icse-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
-      "year": 2026
-    },
-    {
       "edition_id": "icse-2027",
       "kind": "conflicts",
       "reason": "トラックやサイクルを絞り込めなかった",
@@ -398,13 +237,6 @@
       "reason": "トラックやサイクルを絞り込めなかった",
       "series_id": "icse",
       "year": 2027
-    },
-    {
-      "edition_id": "icst-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "icst",
-      "year": 2026
     },
     {
       "edition_id": "icst-2027",
@@ -428,13 +260,6 @@
       "year": 2027
     },
     {
-      "edition_id": "issta-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "issta",
-      "year": 2026
-    },
-    {
       "edition_id": "issta-2027",
       "kind": "warnings",
       "reason": "TZ を補った",
@@ -454,27 +279,6 @@
       "reason": "LLM が読み取った締切が新しく入った、または変わった",
       "series_id": "issta",
       "year": 2027
-    },
-    {
-      "edition_id": "models-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "models",
-      "year": 2026
-    },
-    {
-      "edition_id": "models-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "models",
-      "year": 2026
-    },
-    {
-      "edition_id": "models-2026",
-      "kind": "warnings",
-      "reason": "LLM が読み取った締切が新しく入った、または変わった",
-      "series_id": "models",
-      "year": 2026
     },
     {
       "edition_id": "models-2027",
@@ -491,41 +295,6 @@
       "year": 2027
     },
     {
-      "edition_id": "popl-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "popl",
-      "year": 2026
-    },
-    {
-      "edition_id": "popl-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "popl",
-      "year": 2026
-    },
-    {
-      "edition_id": "popl-2026",
-      "kind": "warnings",
-      "reason": "LLM が読み取った締切が新しく入った、または変わった",
-      "series_id": "popl",
-      "year": 2026
-    },
-    {
-      "edition_id": "popl-2026",
-      "kind": "warnings",
-      "reason": "LLM が読み取った締切が新しく入った、または変わった",
-      "series_id": "popl",
-      "year": 2026
-    },
-    {
-      "edition_id": "popl-2026",
-      "kind": "warnings",
-      "reason": "締切・通知・会期の順序がおかしい",
-      "series_id": "popl",
-      "year": 2026
-    },
-    {
       "edition_id": "popl-2027",
       "kind": "warnings",
       "reason": "TZ を補った",
@@ -547,13 +316,6 @@
       "year": 2027
     },
     {
-      "edition_id": "prdc-2026",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "prdc",
-      "year": 2026
-    },
-    {
       "edition_id": "prdc-2027",
       "kind": "warnings",
       "reason": "JavaScript で描画されている可能性がある",
@@ -587,41 +349,6 @@
       "reason": "JavaScript で描画されている可能性がある",
       "series_id": "prdc",
       "year": 2027
-    },
-    {
-      "edition_id": "saner-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "saner",
-      "year": 2026
-    },
-    {
-      "edition_id": "saner-2026",
-      "kind": "warnings",
-      "reason": "LLM が読み取った締切が新しく入った、または変わった",
-      "series_id": "saner",
-      "year": 2026
-    },
-    {
-      "edition_id": "saner-2026",
-      "kind": "warnings",
-      "reason": "TZ を補った",
-      "series_id": "saner",
-      "year": 2026
-    },
-    {
-      "edition_id": "saner-2026",
-      "kind": "warnings",
-      "reason": "LLM が読み取った締切が新しく入った、または変わった",
-      "series_id": "saner",
-      "year": 2026
-    },
-    {
-      "edition_id": "saner-2026",
-      "kind": "warnings",
-      "reason": "LLM が読み取った締切が新しく入った、または変わった",
-      "series_id": "saner",
-      "year": 2026
     },
     {
       "edition_id": "saner-2027",

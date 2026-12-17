@@ -13,6 +13,7 @@ export function editSeries(app, old, focusYear) {
   };
   const active = input(s.active ?? true,'checkbox');
   const categories = app.enums.categories.map(c => input(s.categories?.includes(c),'checkbox'));
+  const tagInput = input(s.tags?.join(', '));
   const ranks = ['','A*','A','B','C'];
   const icore = select(ranks,s.rankings?.icore), ccf = select(ranks,s.rankings?.ccf);
   const platform = select(app.enums.platforms,s.platform || 'generic');
@@ -44,7 +45,7 @@ export function editSeries(app, old, focusYear) {
   const byYear = panel('年ごとのURL',urls);
   if (app.user) byYear.append(button('＋ URLを追加',()=>addUrl().focus()));
   main.append(panel('基本情報',box(label('略称',acronym),label('シリーズID',id),label('監視する',active)),
-    label('正式名',full),box(...categories.map((c,i)=>label(app.enums.categories[i],c))),
+    label('正式名',full),label('タグ（カンマ区切り）',tagInput),box(...categories.map((c,i)=>label(app.enums.categories[i],c))),
     box(label('ICORE',icore),label('CCF',ccf),label('プラットフォーム',platform))),
     panel('取得先',label('URLパターン（{year} または {yy}）',pattern),preview,
       label('試すパス（1行に1件、空行はトップページ）',paths)),byYear,
@@ -77,9 +78,11 @@ export function editSeries(app, old, focusYear) {
       if (!/^\d{4}$/.test(y.value) || !safe(url.value)) throw Error('年別URLには4桁の年と http(s) URL が必要です');
       (years[y.value] ??= []).push(url.value.trim());
     }
+    const tags = [...new Set(tagInput.value.split(/[,、]/).map(v=>v.trim().normalize()).filter(Boolean))];
+    if (tags.some(tag=>Array.from(tag).length>40)) throw Error('タグは1件40文字以内で入力してください');
     const hints = cycles.value.split(',').map(v=>v.trim()).filter(Boolean);
     const item = {...s,series_id:id.value,acronym:acronym.value.trim(),full_name:full.value.trim(),
-      categories:selected,active:active.checked,rankings:{icore:icore.value||null,ccf:ccf.value||null},
+      categories:selected,tags,active:active.checked,rankings:{icore:icore.value||null,ccf:ccf.value||null},
       platform:platform.value,url_pattern:pattern.value.trim()||null,page_candidates:paths.value.split('\n').map(v=>v.trim()),
       urls_by_year:years,track_hint:track.value.trim()||null,cycle_hints:hints.length?hints:null,
       note:note.value||null,updated_at:new Date().toISOString(),updated_by:app.user};

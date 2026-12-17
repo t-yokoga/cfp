@@ -1,6 +1,49 @@
 {
   "auto_values": {
     "apsec-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "70b81cadcd08a08093a31a958a82ea52c5f6ff55966d4b0730cd5c5c0a633ba9",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "70b81cadcd08a08093a31a958a82ea52c5f6ff55966d4b0730cd5c5c0a633ba9",
+            "evidence": "Mon 7 - Thu 10 December 2026 Bali, Indonesia",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/apsec-2026",
+            "value": "Bali"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "70b81cadcd08a08093a31a958a82ea52c5f6ff55966d4b0730cd5c5c0a633ba9",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "70b81cadcd08a08093a31a958a82ea52c5f6ff55966d4b0730cd5c5c0a633ba9",
+            "end": "2026-12-10",
+            "evidence": "Mon 7 - Thu 10 December 2026 Bali, Indonesia",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/apsec-2026",
+            "start": "2026-12-07"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "70b81cadcd08a08093a31a958a82ea52c5f6ff55966d4b0730cd5c5c0a633ba9",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "70b81cadcd08a08093a31a958a82ea52c5f6ff55966d4b0730cd5c5c0a633ba9",
+            "evidence": "Mon 7 - Thu 10 December 2026 Bali, Indonesia",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/apsec-2026",
+            "value": "Indonesia"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "70b81cadcd08a08093a31a958a82ea52c5f6ff55966d4b0730cd5c5c0a633ba9",
@@ -85,9 +128,66 @@
             "value": "https://conf.researchr.org/dates/apsec-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "70b81cadcd08a08093a31a958a82ea52c5f6ff55966d4b0730cd5c5c0a633ba9",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "70b81cadcd08a08093a31a958a82ea52c5f6ff55966d4b0730cd5c5c0a633ba9",
+            "evidence": "Venue: Sheraton Bali Kuta Resort, Bali, Indonesia",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/apsec-2026",
+            "value": "Sheraton Bali Kuta Resort"
+          }
+        }
       }
     },
     "ase-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "3f8ce87595baae2ceb2ae09f2c7adbbe8acf5a338102ab98e03bd86824fde871",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "3f8ce87595baae2ceb2ae09f2c7adbbe8acf5a338102ab98e03bd86824fde871",
+            "evidence": "Mon 12 - Fri 16 October 2026 Munich, Germany",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2026",
+            "value": "Munich"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "3f8ce87595baae2ceb2ae09f2c7adbbe8acf5a338102ab98e03bd86824fde871",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "3f8ce87595baae2ceb2ae09f2c7adbbe8acf5a338102ab98e03bd86824fde871",
+            "end": "2026-10-16",
+            "evidence": "Mon 12 - Fri 16 October 2026 Munich, Germany",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2026",
+            "start": "2026-10-12"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "3f8ce87595baae2ceb2ae09f2c7adbbe8acf5a338102ab98e03bd86824fde871",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "3f8ce87595baae2ceb2ae09f2c7adbbe8acf5a338102ab98e03bd86824fde871",
+            "evidence": "Mon 12 - Fri 16 October 2026 Munich, Germany",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2026",
+            "value": "Germany"
+          }
+        }
+      },
       "deadlines.notification": {
         "llm": {
           "content_hash": "3f8ce87595baae2ceb2ae09f2c7adbbe8acf5a338102ab98e03bd86824fde871",
@@ -153,9 +253,66 @@
             "value": "https://conf.researchr.org/dates/ase-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "3f8ce87595baae2ceb2ae09f2c7adbbe8acf5a338102ab98e03bd86824fde871",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "3f8ce87595baae2ceb2ae09f2c7adbbe8acf5a338102ab98e03bd86824fde871",
+            "evidence": "Conference Venue: Holiday Inn Munich – City Centre",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2026",
+            "value": "Holiday Inn Munich – City Centre"
+          }
+        }
       }
     },
     "ase-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "e7c08747cc48c41061758c67ff3c8a101f6328cc8f9a92bd7b80ae41513ad675",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "e7c08747cc48c41061758c67ff3c8a101f6328cc8f9a92bd7b80ae41513ad675",
+            "evidence": "Sun 24 - Thu 28 October 2027 El Paso, Texas, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "value": "El Paso"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "e7c08747cc48c41061758c67ff3c8a101f6328cc8f9a92bd7b80ae41513ad675",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "e7c08747cc48c41061758c67ff3c8a101f6328cc8f9a92bd7b80ae41513ad675",
+            "end": "2027-10-28",
+            "evidence": "Sun 24 - Thu 28 October 2027 El Paso, Texas, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "start": "2027-10-24"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "e7c08747cc48c41061758c67ff3c8a101f6328cc8f9a92bd7b80ae41513ad675",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "e7c08747cc48c41061758c67ff3c8a101f6328cc8f9a92bd7b80ae41513ad675",
+            "evidence": "Sun 24 - Thu 28 October 2027 El Paso, Texas, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "value": "United States"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "e7c08747cc48c41061758c67ff3c8a101f6328cc8f9a92bd7b80ae41513ad675",
@@ -240,9 +397,37 @@
             "value": "https://conf.researchr.org/dates/ase-2027"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "e7c08747cc48c41061758c67ff3c8a101f6328cc8f9a92bd7b80ae41513ad675",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "e7c08747cc48c41061758c67ff3c8a101f6328cc8f9a92bd7b80ae41513ad675",
+            "evidence": "Venue: El Paso Convention Center",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "value": "El Paso Convention Center"
+          }
+        }
       }
     },
     "atva-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "d0ed1bd03dc34626c1863de7f2e316188390852cec90a00dab1e06a537fe5515",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "d0ed1bd03dc34626c1863de7f2e316188390852cec90a00dab1e06a537fe5515",
+            "evidence": "Tue 1 - Fri 4 December 2026 Hong Kong SAR China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/aplas-atva-2026",
+            "value": "Hong Kong"
+          }
+        }
+      },
       "conference_dates": {
         "generic": {
           "content_hash": "95fed25a4900dc6e2a3fa42b352481c6b19ef11238fd460c8caaea06a6f11626",
@@ -266,6 +451,20 @@
             "source": "researchr",
             "source_url": "https://conf.researchr.org/dates/aplas-atva-2026",
             "start": "2026-12-01"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "d0ed1bd03dc34626c1863de7f2e316188390852cec90a00dab1e06a537fe5515",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "d0ed1bd03dc34626c1863de7f2e316188390852cec90a00dab1e06a537fe5515",
+            "evidence": "Tue 1 - Fri 4 December 2026 Hong Kong SAR China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/aplas-atva-2026",
+            "value": "China"
           }
         }
       },
@@ -303,9 +502,37 @@
             "value": "https://conf.researchr.org/dates/aplas-atva-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "d0ed1bd03dc34626c1863de7f2e316188390852cec90a00dab1e06a537fe5515",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "d0ed1bd03dc34626c1863de7f2e316188390852cec90a00dab1e06a537fe5515",
+            "evidence": "Venue: The Hong Kong University of Science and Technology",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/aplas-atva-2026",
+            "value": "The Hong Kong University of Science and Technology"
+          }
+        }
       }
     },
     "cav-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "bfb4b2eac845e588612bbbdd928a96d058532e673ea29bc57566525f105c3793",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "bfb4b2eac845e588612bbbdd928a96d058532e673ea29bc57566525f105c3793",
+            "evidence": "July 26-29 2026 in Lisbon, Portugal, as part of FLoC 2026",
+            "source": "generic",
+            "source_url": "https://conferences.i-cav.org/2026/",
+            "value": "Lisbon"
+          }
+        }
+      },
       "conference_dates": {
         "generic": {
           "content_hash": "06535cd6279d4a445265d2294f2be3ef3909d63217528f87c32c275352c0caef",
@@ -317,6 +544,20 @@
             "source": "generic",
             "source_url": "https://conferences.i-cav.org/2026/cfp/",
             "start": "2026-07-26"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "bfb4b2eac845e588612bbbdd928a96d058532e673ea29bc57566525f105c3793",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "bfb4b2eac845e588612bbbdd928a96d058532e673ea29bc57566525f105c3793",
+            "evidence": "July 26-29 2026 in Lisbon, Portugal, as part of FLoC 2026",
+            "source": "generic",
+            "source_url": "https://conferences.i-cav.org/2026/",
+            "value": "Portugal"
           }
         }
       },
@@ -358,6 +599,49 @@
       }
     },
     "cav-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
+            "evidence": "Amsterdam, The Netherlands · KIT",
+            "source": "generic",
+            "source_url": "https://conferences.i-cav.org/2027/cfp/",
+            "value": "Amsterdam"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 6,
+            "_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
+            "end": "2027-07-23",
+            "evidence": "Main Conference: Wednesday, July 21 through Friday, July 23, 2027",
+            "source": "generic",
+            "source_url": "https://conferences.i-cav.org/2027/cfp/",
+            "start": "2027-07-21"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
+            "evidence": "Amsterdam, The Netherlands · KIT",
+            "source": "generic",
+            "source_url": "https://conferences.i-cav.org/2027/cfp/",
+            "value": "The Netherlands"
+          }
+        }
+      },
       "deadlines.notification": {
         "llm": {
           "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
@@ -423,9 +707,66 @@
             "value": "https://conferences.i-cav.org/2027/cfp/"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "10453d893bdedaaef76dfe10de0d2161d90cfb2c8d8da58b98bc466e182fc999",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 1,
+            "_hash": "10453d893bdedaaef76dfe10de0d2161d90cfb2c8d8da58b98bc466e182fc999",
+            "evidence": "The conference will take place in Amsterdam at KIT , formerly the Royal Tropical Institute, a historic venue beside Oosterpark and within easy reach of the city's canals, museums, cafes, restaurants, ",
+            "source": "generic",
+            "source_url": "https://conferences.i-cav.org/2027/",
+            "value": "KIT"
+          }
+        }
       }
     },
     "compsac-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "926b2266c8aceaf45ac385c3f3d28bef57625aaeda50c6ffb8a145661fbcab10",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "926b2266c8aceaf45ac385c3f3d28bef57625aaeda50c6ffb8a145661fbcab10",
+            "evidence": "July 7-10, 2026 | Madrid, Spain",
+            "source": "generic",
+            "source_url": "https://ieeecompsac.computer.org/2026/",
+            "value": "Madrid"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "926b2266c8aceaf45ac385c3f3d28bef57625aaeda50c6ffb8a145661fbcab10",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 1,
+            "_hash": "926b2266c8aceaf45ac385c3f3d28bef57625aaeda50c6ffb8a145661fbcab10",
+            "end": "2026-07-10",
+            "evidence": "July 7-10, 2026 | Madrid, Spain",
+            "source": "generic",
+            "source_url": "https://ieeecompsac.computer.org/2026/",
+            "start": "2026-07-07"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "926b2266c8aceaf45ac385c3f3d28bef57625aaeda50c6ffb8a145661fbcab10",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "926b2266c8aceaf45ac385c3f3d28bef57625aaeda50c6ffb8a145661fbcab10",
+            "evidence": "July 7-10, 2026 | Madrid, Spain",
+            "source": "generic",
+            "source_url": "https://ieeecompsac.computer.org/2026/",
+            "value": "Spain"
+          }
+        }
+      },
       "deadlines.notification": {
         "llm": {
           "content_hash": "926b2266c8aceaf45ac385c3f3d28bef57625aaeda50c6ffb8a145661fbcab10",
@@ -494,6 +835,20 @@
       }
     },
     "compsac-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "411c562d1b28aed0c33568f99f708662ad39fbda186a18cab4c45e8844b24f58",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "411c562d1b28aed0c33568f99f708662ad39fbda186a18cab4c45e8844b24f58",
+            "evidence": "13 – 16 July, 2027 | Tokyo, Japan",
+            "source": "generic",
+            "source_url": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
+            "value": "Tokyo"
+          }
+        }
+      },
       "conference_dates": {
         "generic": {
           "content_hash": "411c562d1b28aed0c33568f99f708662ad39fbda186a18cab4c45e8844b24f58",
@@ -505,6 +860,20 @@
             "source": "generic",
             "source_url": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
             "start": "2027-07-13"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "411c562d1b28aed0c33568f99f708662ad39fbda186a18cab4c45e8844b24f58",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "411c562d1b28aed0c33568f99f708662ad39fbda186a18cab4c45e8844b24f58",
+            "evidence": "13 – 16 July, 2027 | Tokyo, Japan",
+            "source": "generic",
+            "source_url": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
+            "value": "Japan"
           }
         }
       },
@@ -587,6 +956,49 @@
       }
     },
     "dsa-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "99f01334412c6a44368129ef074cbe636887aafdff591a899858d78a7cf70d66",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "99f01334412c6a44368129ef074cbe636887aafdff591a899858d78a7cf70d66",
+            "evidence": "DSA 2026 will be held in Xiamen, China, on November 14-15, 2026.",
+            "source": "generic",
+            "source_url": "https://dsa26.techconf.org/",
+            "value": "Xiamen"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "99f01334412c6a44368129ef074cbe636887aafdff591a899858d78a7cf70d66",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "99f01334412c6a44368129ef074cbe636887aafdff591a899858d78a7cf70d66",
+            "end": "2026-11-15",
+            "evidence": "DSA 2026 will be held in Xiamen, China, on November 14-15, 2026.",
+            "source": "generic",
+            "source_url": "https://dsa26.techconf.org/",
+            "start": "2026-11-14"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "99f01334412c6a44368129ef074cbe636887aafdff591a899858d78a7cf70d66",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "99f01334412c6a44368129ef074cbe636887aafdff591a899858d78a7cf70d66",
+            "evidence": "DSA 2026 will be held in Xiamen, China, on November 14-15, 2026.",
+            "source": "generic",
+            "source_url": "https://dsa26.techconf.org/",
+            "value": "China"
+          }
+        }
+      },
       "place": {
         "llm": {
           "content_hash": "99f01334412c6a44368129ef074cbe636887aafdff591a899858d78a7cf70d66",
@@ -624,6 +1036,49 @@
       }
     },
     "dsa-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
+            "evidence": "DSA 2027 will be held in Istanbul, Turkey, on October 2-3, 2027.",
+            "source": "generic",
+            "source_url": "https://dsa27.techconf.org/",
+            "value": "Istanbul"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
+            "end": "2027-10-03",
+            "evidence": "DSA 2027 will be held in Istanbul, Turkey, on October 2-3, 2027.",
+            "source": "generic",
+            "source_url": "https://dsa27.techconf.org/",
+            "start": "2027-10-02"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
+            "evidence": "DSA 2027 will be held in Istanbul, Turkey, on October 2-3, 2027.",
+            "source": "generic",
+            "source_url": "https://dsa27.techconf.org/",
+            "value": "Turkey"
+          }
+        }
+      },
       "place": {
         "llm": {
           "content_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
@@ -661,6 +1116,49 @@
       }
     },
     "dsn-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
+            "evidence": "Berlin, Germany, June 22–25, 2027",
+            "source": "generic",
+            "source_url": "https://dsn2027-berlin.github.io/",
+            "value": "Berlin"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 1,
+            "_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
+            "end": "2027-06-25",
+            "evidence": "June 22–25, 2027",
+            "source": "generic",
+            "source_url": "https://dsn2027-berlin.github.io/",
+            "start": "2027-06-22"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
+            "evidence": "Berlin, Germany, June 22–25, 2027",
+            "source": "generic",
+            "source_url": "https://dsn2027-berlin.github.io/",
+            "value": "Germany"
+          }
+        }
+      },
       "place": {
         "llm": {
           "content_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
@@ -698,6 +1196,49 @@
       }
     },
     "ease-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "ce6e2a7aeec39002dfc624083b74487945c5ccd29f13912cb6f5844355a04719",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "ce6e2a7aeec39002dfc624083b74487945c5ccd29f13912cb6f5844355a04719",
+            "evidence": "Tue 9 - Fri 12 June 2026 Glasgow, United Kingdom",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ease-2026",
+            "value": "Glasgow"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "ce6e2a7aeec39002dfc624083b74487945c5ccd29f13912cb6f5844355a04719",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "ce6e2a7aeec39002dfc624083b74487945c5ccd29f13912cb6f5844355a04719",
+            "end": "2026-06-12",
+            "evidence": "Tue 9 - Fri 12 June 2026 Glasgow, United Kingdom",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ease-2026",
+            "start": "2026-06-09"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "ce6e2a7aeec39002dfc624083b74487945c5ccd29f13912cb6f5844355a04719",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "ce6e2a7aeec39002dfc624083b74487945c5ccd29f13912cb6f5844355a04719",
+            "evidence": "Tue 9 - Fri 12 June 2026 Glasgow, United Kingdom",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ease-2026",
+            "value": "United Kingdom"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "ce6e2a7aeec39002dfc624083b74487945c5ccd29f13912cb6f5844355a04719",
@@ -785,6 +1326,49 @@
       }
     },
     "ease-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "52d40cb0a4b494674f17bda900c1fb71d7ee2daa12ad27643d68bbf919d06011",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 1,
+            "_hash": "52d40cb0a4b494674f17bda900c1fb71d7ee2daa12ad27643d68bbf919d06011",
+            "evidence": "Venue: Hanoi, Vietnam",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ease-2027",
+            "value": "Hanoi"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "52d40cb0a4b494674f17bda900c1fb71d7ee2daa12ad27643d68bbf919d06011",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "52d40cb0a4b494674f17bda900c1fb71d7ee2daa12ad27643d68bbf919d06011",
+            "end": "2027-06-18",
+            "evidence": "Tue 15 - Fri 18 June 2027",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ease-2027",
+            "start": "2027-06-15"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "52d40cb0a4b494674f17bda900c1fb71d7ee2daa12ad27643d68bbf919d06011",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 1,
+            "_hash": "52d40cb0a4b494674f17bda900c1fb71d7ee2daa12ad27643d68bbf919d06011",
+            "evidence": "Venue: Hanoi, Vietnam",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ease-2027",
+            "value": "Vietnam"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "52d40cb0a4b494674f17bda900c1fb71d7ee2daa12ad27643d68bbf919d06011",
@@ -872,6 +1456,49 @@
       }
     },
     "edcc-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
+            "evidence": "Trondheim, Norway",
+            "source": "generic",
+            "source_url": "https://edcc2027.idi.ntnu.no/",
+            "value": "Trondheim"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 1,
+            "_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
+            "end": "2027-04-09",
+            "evidence": "6-9 April 2027",
+            "source": "generic",
+            "source_url": "https://edcc2027.idi.ntnu.no/",
+            "start": "2027-04-06"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
+            "evidence": "Trondheim, Norway",
+            "source": "generic",
+            "source_url": "https://edcc2027.idi.ntnu.no/",
+            "value": "Norway"
+          }
+        }
+      },
       "place": {
         "llm": {
           "content_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
@@ -909,6 +1536,49 @@
       }
     },
     "esem-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "776d95418211973baf826e52b2297257849cc3a617b0e02f367d06aa4dc153cc",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "776d95418211973baf826e52b2297257849cc3a617b0e02f367d06aa4dc153cc",
+            "evidence": "Sun 4 - Fri 9 October 2026 München, Germany",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2026",
+            "value": "München"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "776d95418211973baf826e52b2297257849cc3a617b0e02f367d06aa4dc153cc",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "776d95418211973baf826e52b2297257849cc3a617b0e02f367d06aa4dc153cc",
+            "end": "2026-10-09",
+            "evidence": "Sun 4 - Fri 9 October 2026 München, Germany",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2026",
+            "start": "2026-10-04"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "776d95418211973baf826e52b2297257849cc3a617b0e02f367d06aa4dc153cc",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "776d95418211973baf826e52b2297257849cc3a617b0e02f367d06aa4dc153cc",
+            "evidence": "Sun 4 - Fri 9 October 2026 München, Germany",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2026",
+            "value": "Germany"
+          }
+        }
+      },
       "deadlines.abstract": {
         "llm": {
           "content_hash": "776d95418211973baf826e52b2297257849cc3a617b0e02f367d06aa4dc153cc",
@@ -991,9 +1661,66 @@
             "value": "https://conf.researchr.org/dates/eseiw-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "776d95418211973baf826e52b2297257849cc3a617b0e02f367d06aa4dc153cc",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "776d95418211973baf826e52b2297257849cc3a617b0e02f367d06aa4dc153cc",
+            "evidence": "Venue: Science Congress Center Munich",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2026",
+            "value": "Science Congress Center Munich"
+          }
+        }
       }
     },
     "esem-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "c72b8a1f6731b033e4eb8bf73c71db4c6d05426e08e3f96aed76105e7ff7d909",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "c72b8a1f6731b033e4eb8bf73c71db4c6d05426e08e3f96aed76105e7ff7d909",
+            "evidence": "Mon 4 - Fri 8 October 2027 Torino, Italy",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2027",
+            "value": "Torino"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "c72b8a1f6731b033e4eb8bf73c71db4c6d05426e08e3f96aed76105e7ff7d909",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "c72b8a1f6731b033e4eb8bf73c71db4c6d05426e08e3f96aed76105e7ff7d909",
+            "end": "2027-10-08",
+            "evidence": "Mon 4 - Fri 8 October 2027 Torino, Italy",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2027",
+            "start": "2027-10-04"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "c72b8a1f6731b033e4eb8bf73c71db4c6d05426e08e3f96aed76105e7ff7d909",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "c72b8a1f6731b033e4eb8bf73c71db4c6d05426e08e3f96aed76105e7ff7d909",
+            "evidence": "Mon 4 - Fri 8 October 2027 Torino, Italy",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2027",
+            "value": "Italy"
+          }
+        }
+      },
       "place": {
         "generic": {
           "content_hash": "c72b8a1f6731b033e4eb8bf73c71db4c6d05426e08e3f96aed76105e7ff7d909",
@@ -1028,9 +1755,66 @@
             "value": "https://conf.researchr.org/dates/eseiw-2027"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "c72b8a1f6731b033e4eb8bf73c71db4c6d05426e08e3f96aed76105e7ff7d909",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "c72b8a1f6731b033e4eb8bf73c71db4c6d05426e08e3f96aed76105e7ff7d909",
+            "evidence": "Venue: NH Collection Torino Santo Stefano",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2027",
+            "value": "NH Collection Torino Santo Stefano"
+          }
+        }
       }
     },
     "fm-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "5f031adfdacae4c6c011ac4aab27fe538fe019d53d159586f66fdb2ce580356a",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "5f031adfdacae4c6c011ac4aab27fe538fe019d53d159586f66fdb2ce580356a",
+            "evidence": "Mon 18 - Fri 22 May 2026 Tokyo, Japan",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fm-2026",
+            "value": "Tokyo"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "5f031adfdacae4c6c011ac4aab27fe538fe019d53d159586f66fdb2ce580356a",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "5f031adfdacae4c6c011ac4aab27fe538fe019d53d159586f66fdb2ce580356a",
+            "end": "2026-05-22",
+            "evidence": "Mon 18 - Fri 22 May 2026 Tokyo, Japan",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fm-2026",
+            "start": "2026-05-18"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "5f031adfdacae4c6c011ac4aab27fe538fe019d53d159586f66fdb2ce580356a",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "5f031adfdacae4c6c011ac4aab27fe538fe019d53d159586f66fdb2ce580356a",
+            "evidence": "Mon 18 - Fri 22 May 2026 Tokyo, Japan",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fm-2026",
+            "value": "Japan"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "5f031adfdacae4c6c011ac4aab27fe538fe019d53d159586f66fdb2ce580356a",
@@ -1115,9 +1899,66 @@
             "value": "https://conf.researchr.org/dates/fm-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "5f031adfdacae4c6c011ac4aab27fe538fe019d53d159586f66fdb2ce580356a",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "5f031adfdacae4c6c011ac4aab27fe538fe019d53d159586f66fdb2ce580356a",
+            "evidence": "Venue: Hitotsubashi Hall",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fm-2026",
+            "value": "Hitotsubashi Hall"
+          }
+        }
       }
     },
     "fm-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "46fec553dc5f9fb851e4d2c5847ab53bee2b4cdaa8d1fa86e6ddbfb41a41f5de",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "46fec553dc5f9fb851e4d2c5847ab53bee2b4cdaa8d1fa86e6ddbfb41a41f5de",
+            "evidence": "Mon 18 - Fri 22 October 2027 Athens, Greece",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fm-2027",
+            "value": "Athens"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "46fec553dc5f9fb851e4d2c5847ab53bee2b4cdaa8d1fa86e6ddbfb41a41f5de",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "46fec553dc5f9fb851e4d2c5847ab53bee2b4cdaa8d1fa86e6ddbfb41a41f5de",
+            "end": "2027-10-22",
+            "evidence": "Mon 18 - Fri 22 October 2027 Athens, Greece",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fm-2027",
+            "start": "2027-10-18"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "46fec553dc5f9fb851e4d2c5847ab53bee2b4cdaa8d1fa86e6ddbfb41a41f5de",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "46fec553dc5f9fb851e4d2c5847ab53bee2b4cdaa8d1fa86e6ddbfb41a41f5de",
+            "evidence": "Mon 18 - Fri 22 October 2027 Athens, Greece",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fm-2027",
+            "value": "Greece"
+          }
+        }
+      },
       "place": {
         "llm": {
           "content_hash": "46fec553dc5f9fb851e4d2c5847ab53bee2b4cdaa8d1fa86e6ddbfb41a41f5de",
@@ -1155,6 +1996,49 @@
       }
     },
     "fse-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "f2a94f803f04f0dc4f2edd2ca746e0df436c190b257148a29168c548450a0c13",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "f2a94f803f04f0dc4f2edd2ca746e0df436c190b257148a29168c548450a0c13",
+            "evidence": "Sun 5 - Thu 9 July 2026 Montreal, Canada",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2026",
+            "value": "Montreal"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "f2a94f803f04f0dc4f2edd2ca746e0df436c190b257148a29168c548450a0c13",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "f2a94f803f04f0dc4f2edd2ca746e0df436c190b257148a29168c548450a0c13",
+            "end": "2026-07-09",
+            "evidence": "Sun 5 - Thu 9 July 2026 Montreal, Canada",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2026",
+            "start": "2026-07-05"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "f2a94f803f04f0dc4f2edd2ca746e0df436c190b257148a29168c548450a0c13",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "f2a94f803f04f0dc4f2edd2ca746e0df436c190b257148a29168c548450a0c13",
+            "evidence": "Sun 5 - Thu 9 July 2026 Montreal, Canada",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2026",
+            "value": "Canada"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "f2a94f803f04f0dc4f2edd2ca746e0df436c190b257148a29168c548450a0c13",
@@ -1238,9 +2122,66 @@
             "value": "https://conf.researchr.org/dates/fse-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "f2a94f803f04f0dc4f2edd2ca746e0df436c190b257148a29168c548450a0c13",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "f2a94f803f04f0dc4f2edd2ca746e0df436c190b257148a29168c548450a0c13",
+            "evidence": "Conference Venue: Concordia SGW Campus @Downtown Montreal",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2026",
+            "value": "Concordia SGW Campus @Downtown Montreal"
+          }
+        }
       }
     },
     "fse-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "6593f29ff91782066bfd26c3d89d247b59ff5048f66be91cbcedf350e95362ab",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "6593f29ff91782066bfd26c3d89d247b59ff5048f66be91cbcedf350e95362ab",
+            "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2027",
+            "value": "Shenzhen"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "6593f29ff91782066bfd26c3d89d247b59ff5048f66be91cbcedf350e95362ab",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "6593f29ff91782066bfd26c3d89d247b59ff5048f66be91cbcedf350e95362ab",
+            "end": "2027-07-16",
+            "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2027",
+            "start": "2027-07-12"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "6593f29ff91782066bfd26c3d89d247b59ff5048f66be91cbcedf350e95362ab",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "6593f29ff91782066bfd26c3d89d247b59ff5048f66be91cbcedf350e95362ab",
+            "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2027",
+            "value": "China"
+          }
+        }
+      },
       "deadlines.notification": {
         "llm": {
           "content_hash": "6593f29ff91782066bfd26c3d89d247b59ff5048f66be91cbcedf350e95362ab",
@@ -1333,6 +2274,20 @@
       }
     },
     "icfem-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "048500ef67bb4d832b351a1cc9e854f7d445c1bdbc43109ea73d846d8cd4b125",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "048500ef67bb4d832b351a1cc9e854f7d445c1bdbc43109ea73d846d8cd4b125",
+            "evidence": "This year, the 27th International Conference on Formal Engineering Methods will be held in Southampton, UK. ICFEM2026 welcomes submissions from researchers",
+            "source": "generic",
+            "source_url": "https://icfem2026.github.io/",
+            "value": "Southampton"
+          }
+        }
+      },
       "conference_dates": {
         "generic": {
           "content_hash": "048500ef67bb4d832b351a1cc9e854f7d445c1bdbc43109ea73d846d8cd4b125",
@@ -1344,6 +2299,20 @@
             "source": "generic",
             "source_url": "https://icfem2026.github.io/",
             "start": "2026-11-17"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "048500ef67bb4d832b351a1cc9e854f7d445c1bdbc43109ea73d846d8cd4b125",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "048500ef67bb4d832b351a1cc9e854f7d445c1bdbc43109ea73d846d8cd4b125",
+            "evidence": "This year, the 27th International Conference on Formal Engineering Methods will be held in Southampton, UK. ICFEM2026 welcomes submissions from researchers",
+            "source": "generic",
+            "source_url": "https://icfem2026.github.io/",
+            "value": "UK"
           }
         }
       },
@@ -1382,9 +2351,76 @@
             "value": "https://icfem2026.github.io/"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "048500ef67bb4d832b351a1cc9e854f7d445c1bdbc43109ea73d846d8cd4b125",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "048500ef67bb4d832b351a1cc9e854f7d445c1bdbc43109ea73d846d8cd4b125",
+            "evidence": "Leonardo Royal Grand Harbour Hotel, Southampton",
+            "source": "generic",
+            "source_url": "https://icfem2026.github.io/",
+            "value": "Leonardo Royal Grand Harbour Hotel"
+          }
+        }
       }
     },
     "icse-2026": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-17T07:06:20.687491+00:00",
+          "value": {
+            "_event_priority": 4,
+            "evidence": "Sun 12 - Sat 18 April 2026 Rio de Janeiro, Brazil",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/venue/icse-2026/icse-2026-venue",
+            "value": "Rio de Janeiro"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-17T07:06:20.687491+00:00",
+          "value": {
+            "_event_priority": 3,
+            "end": "2026-04-18",
+            "evidence": "Sun 12 - Sat 18 April 2026 Rio de Janeiro, Brazil",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/venue/icse-2026/icse-2026-venue",
+            "start": "2026-04-12"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-17T07:06:20.687491+00:00",
+          "value": {
+            "_event_priority": 4,
+            "evidence": "Sun 12 - Sat 18 April 2026 Rio de Janeiro, Brazil",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/venue/icse-2026/icse-2026-venue",
+            "value": "Brazil"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-17T07:06:20.687491+00:00",
+          "value": {
+            "_event_priority": 3,
+            "evidence": "Venue: Windsor Convention Center and Hotels",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/venue/icse-2026/icse-2026-venue",
+            "value": "Windsor Convention Center and Hotels"
+          }
+        }
+      },
       "urls.cfp": {
         "generic": {
           "content_hash": null,
@@ -1406,9 +2442,65 @@
             "value": "https://conf.researchr.org/dates/icse-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-17T07:06:20.687491+00:00",
+          "value": {
+            "_event_priority": 5,
+            "evidence": "Venue: Windsor Convention Center and Hotels",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/venue/icse-2026/icse-2026-venue",
+            "value": "Windsor Convention Center and Hotels"
+          }
+        }
       }
     },
     "icse-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "f46f753908d47b74e504cfed55222d2781a86e9bd3a6bcbf9db71aa0ca4a29bb",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "f46f753908d47b74e504cfed55222d2781a86e9bd3a6bcbf9db71aa0ca4a29bb",
+            "evidence": "Sun 25 April - Sat 1 May 2027 Dublin, Ireland",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2027",
+            "value": "Dublin"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "f46f753908d47b74e504cfed55222d2781a86e9bd3a6bcbf9db71aa0ca4a29bb",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "f46f753908d47b74e504cfed55222d2781a86e9bd3a6bcbf9db71aa0ca4a29bb",
+            "end": "2027-05-01",
+            "evidence": "Sun 25 April - Sat 1 May 2027 Dublin, Ireland",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2027",
+            "start": "2027-04-25"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "f46f753908d47b74e504cfed55222d2781a86e9bd3a6bcbf9db71aa0ca4a29bb",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "f46f753908d47b74e504cfed55222d2781a86e9bd3a6bcbf9db71aa0ca4a29bb",
+            "evidence": "Sun 25 April - Sat 1 May 2027 Dublin, Ireland",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2027",
+            "value": "Ireland"
+          }
+        }
+      },
       "deadlines.notification": {
         "llm": {
           "content_hash": "ca66ea5a1fdc9b0dbec55b31195c4641ee22a9036437021a7ae2ece1a1e6267a",
@@ -1457,9 +2549,66 @@
             "value": "https://conf.researchr.org/dates/icse-2027"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "f46f753908d47b74e504cfed55222d2781a86e9bd3a6bcbf9db71aa0ca4a29bb",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "f46f753908d47b74e504cfed55222d2781a86e9bd3a6bcbf9db71aa0ca4a29bb",
+            "evidence": "Venue: The Convention Centre Dublin (CCD)",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2027",
+            "value": "The Convention Centre Dublin (CCD)"
+          }
+        }
       }
     },
     "icse-2028": {
+      "city": {
+        "generic": {
+          "content_hash": "95f7b648f143226de01209ef535747f46523ec11029ce311d364728f41a1ef74",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "95f7b648f143226de01209ef535747f46523ec11029ce311d364728f41a1ef74",
+            "evidence": "Sat 29 April - Sun 7 May 2028 Waikoloa, Hawaii, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2028",
+            "value": "Waikoloa"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "95f7b648f143226de01209ef535747f46523ec11029ce311d364728f41a1ef74",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "95f7b648f143226de01209ef535747f46523ec11029ce311d364728f41a1ef74",
+            "end": "2028-05-07",
+            "evidence": "Sat 29 April - Sun 7 May 2028 Waikoloa, Hawaii, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2028",
+            "start": "2028-04-29"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "95f7b648f143226de01209ef535747f46523ec11029ce311d364728f41a1ef74",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "95f7b648f143226de01209ef535747f46523ec11029ce311d364728f41a1ef74",
+            "evidence": "Sat 29 April - Sun 7 May 2028 Waikoloa, Hawaii, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2028",
+            "value": "United States"
+          }
+        }
+      },
       "place": {
         "generic": {
           "content_hash": "95f7b648f143226de01209ef535747f46523ec11029ce311d364728f41a1ef74",
@@ -1494,9 +2643,66 @@
             "value": "https://conf.researchr.org/dates/icse-2028"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "95f7b648f143226de01209ef535747f46523ec11029ce311d364728f41a1ef74",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "95f7b648f143226de01209ef535747f46523ec11029ce311d364728f41a1ef74",
+            "evidence": "Venue: Hilton Waikoloa Village",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2028",
+            "value": "Hilton Waikoloa Village"
+          }
+        }
       }
     },
     "icst-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "7a97eb241ef67e35101bb9e8e02f93e4808553765a5f934144147cd3f7fcffa3",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "7a97eb241ef67e35101bb9e8e02f93e4808553765a5f934144147cd3f7fcffa3",
+            "evidence": "Mon 18 - Fri 22 May 2026 Daejeon, South Korea",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icst-2026",
+            "value": "Daejeon"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "7a97eb241ef67e35101bb9e8e02f93e4808553765a5f934144147cd3f7fcffa3",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "7a97eb241ef67e35101bb9e8e02f93e4808553765a5f934144147cd3f7fcffa3",
+            "end": "2026-05-22",
+            "evidence": "Mon 18 - Fri 22 May 2026 Daejeon, South Korea",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icst-2026",
+            "start": "2026-05-18"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "7a97eb241ef67e35101bb9e8e02f93e4808553765a5f934144147cd3f7fcffa3",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "7a97eb241ef67e35101bb9e8e02f93e4808553765a5f934144147cd3f7fcffa3",
+            "evidence": "Mon 18 - Fri 22 May 2026 Daejeon, South Korea",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icst-2026",
+            "value": "South Korea"
+          }
+        }
+      },
       "deadlines.notification": {
         "researchr": {
           "content_hash": "7a97eb241ef67e35101bb9e8e02f93e4808553765a5f934144147cd3f7fcffa3",
@@ -1563,9 +2769,66 @@
             "value": "https://conf.researchr.org/dates/icst-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "7a97eb241ef67e35101bb9e8e02f93e4808553765a5f934144147cd3f7fcffa3",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "7a97eb241ef67e35101bb9e8e02f93e4808553765a5f934144147cd3f7fcffa3",
+            "evidence": "Venue: Daejeon Convention Center (DCC)",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icst-2026",
+            "value": "Daejeon Convention Center (DCC)"
+          }
+        }
       }
     },
     "icst-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "c8eba44c0db9b37b6760599ed2f1fd533e045c888b328a01c5df7d5ee8bb1f40",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "c8eba44c0db9b37b6760599ed2f1fd533e045c888b328a01c5df7d5ee8bb1f40",
+            "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icst-2027",
+            "value": "San Sebastian"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "c8eba44c0db9b37b6760599ed2f1fd533e045c888b328a01c5df7d5ee8bb1f40",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "c8eba44c0db9b37b6760599ed2f1fd533e045c888b328a01c5df7d5ee8bb1f40",
+            "end": "2027-05-21",
+            "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icst-2027",
+            "start": "2027-05-17"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "c8eba44c0db9b37b6760599ed2f1fd533e045c888b328a01c5df7d5ee8bb1f40",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "c8eba44c0db9b37b6760599ed2f1fd533e045c888b328a01c5df7d5ee8bb1f40",
+            "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icst-2027",
+            "value": "Spain"
+          }
+        }
+      },
       "deadlines.notification": {
         "llm": {
           "content_hash": "c8eba44c0db9b37b6760599ed2f1fd533e045c888b328a01c5df7d5ee8bb1f40",
@@ -1635,6 +2898,49 @@
       }
     },
     "issre-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "fa09950ad706e33985ca59869fa883c6c59c600bcdefd5fb73206602b09d5014",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "fa09950ad706e33985ca59869fa883c6c59c600bcdefd5fb73206602b09d5014",
+            "evidence": "Tue 19 - Fri 22 October 2027 Taipa, Macao SAR China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "value": "Taipa"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "fa09950ad706e33985ca59869fa883c6c59c600bcdefd5fb73206602b09d5014",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "fa09950ad706e33985ca59869fa883c6c59c600bcdefd5fb73206602b09d5014",
+            "end": "2027-10-22",
+            "evidence": "Tue 19 - Fri 22 October 2027 Taipa, Macao SAR China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "start": "2027-10-19"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "fa09950ad706e33985ca59869fa883c6c59c600bcdefd5fb73206602b09d5014",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "fa09950ad706e33985ca59869fa883c6c59c600bcdefd5fb73206602b09d5014",
+            "evidence": "Tue 19 - Fri 22 October 2027 Taipa, Macao SAR China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "value": "China"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "fa09950ad706e33985ca59869fa883c6c59c600bcdefd5fb73206602b09d5014",
@@ -1719,9 +3025,66 @@
             "value": "https://conf.researchr.org/dates/issre-2027"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "fa09950ad706e33985ca59869fa883c6c59c600bcdefd5fb73206602b09d5014",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "fa09950ad706e33985ca59869fa883c6c59c600bcdefd5fb73206602b09d5014",
+            "evidence": "Venue: Galaxy Macau",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "value": "Galaxy Macau"
+          }
+        }
       }
     },
     "isssr-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "0355bb1af19c779beb531b43e25dbe109f5dd6b9dfa9577922313a8ac6080ec0",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "0355bb1af19c779beb531b43e25dbe109f5dd6b9dfa9577922313a8ac6080ec0",
+            "evidence": "ISSSR 2026 will be held on May 16-17 at Hubei University of Arts and Science in Xiangyang, China.",
+            "source": "generic",
+            "source_url": "https://isssr26.techconf.org/",
+            "value": "Xiangyang"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "0355bb1af19c779beb531b43e25dbe109f5dd6b9dfa9577922313a8ac6080ec0",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "0355bb1af19c779beb531b43e25dbe109f5dd6b9dfa9577922313a8ac6080ec0",
+            "end": "2026-05-17",
+            "evidence": "ISSSR 2026 will be held on May 16-17 at Hubei University of Arts and Science in Xiangyang, China.",
+            "source": "generic",
+            "source_url": "https://isssr26.techconf.org/",
+            "start": "2026-05-16"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "0355bb1af19c779beb531b43e25dbe109f5dd6b9dfa9577922313a8ac6080ec0",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "0355bb1af19c779beb531b43e25dbe109f5dd6b9dfa9577922313a8ac6080ec0",
+            "evidence": "ISSSR 2026 will be held on May 16-17 at Hubei University of Arts and Science in Xiangyang, China.",
+            "source": "generic",
+            "source_url": "https://isssr26.techconf.org/",
+            "value": "China"
+          }
+        }
+      },
       "place": {
         "llm": {
           "content_hash": "0355bb1af19c779beb531b43e25dbe109f5dd6b9dfa9577922313a8ac6080ec0",
@@ -1756,9 +3119,66 @@
             "value": "https://isssr26.techconf.org/"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "0355bb1af19c779beb531b43e25dbe109f5dd6b9dfa9577922313a8ac6080ec0",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 1,
+            "_hash": "0355bb1af19c779beb531b43e25dbe109f5dd6b9dfa9577922313a8ac6080ec0",
+            "evidence": "ISSSR 2026 will be held on May 16-17 at Hubei University of Arts and Science in Xiangyang, China.",
+            "source": "generic",
+            "source_url": "https://isssr26.techconf.org/",
+            "value": "Hubei University of Arts and Science"
+          }
+        }
       }
     },
     "isssr-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
+            "evidence": "ISSSR 2027 will be held on May 15-16, 2027, in Kunming, China.",
+            "source": "generic",
+            "source_url": "https://isssr27.techconf.org/",
+            "value": "Kunming"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
+            "end": "2027-05-16",
+            "evidence": "ISSSR 2027 will be held on May 15-16, 2027, in Kunming, China.",
+            "source": "generic",
+            "source_url": "https://isssr27.techconf.org/",
+            "start": "2027-05-15"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
+            "evidence": "ISSSR 2027 will be held on May 15-16, 2027, in Kunming, China.",
+            "source": "generic",
+            "source_url": "https://isssr27.techconf.org/",
+            "value": "China"
+          }
+        }
+      },
       "place": {
         "llm": {
           "content_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
@@ -1796,6 +3216,49 @@
       }
     },
     "issta-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "9a8080dc8e3234a48b551e06c490a90b5b6f855c7735c31c586f51dcd5bb7d70",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "9a8080dc8e3234a48b551e06c490a90b5b6f855c7735c31c586f51dcd5bb7d70",
+            "evidence": "Sun 4 - Fri 9 October 2026 Oakland, California, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issta-2026",
+            "value": "Oakland"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "9a8080dc8e3234a48b551e06c490a90b5b6f855c7735c31c586f51dcd5bb7d70",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "9a8080dc8e3234a48b551e06c490a90b5b6f855c7735c31c586f51dcd5bb7d70",
+            "end": "2026-10-09",
+            "evidence": "Sun 4 - Fri 9 October 2026 Oakland, California, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issta-2026",
+            "start": "2026-10-04"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "9a8080dc8e3234a48b551e06c490a90b5b6f855c7735c31c586f51dcd5bb7d70",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "9a8080dc8e3234a48b551e06c490a90b5b6f855c7735c31c586f51dcd5bb7d70",
+            "evidence": "Sun 4 - Fri 9 October 2026 Oakland, California, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issta-2026",
+            "value": "United States"
+          }
+        }
+      },
       "deadlines.notification": {
         "llm": {
           "content_hash": "9a8080dc8e3234a48b551e06c490a90b5b6f855c7735c31c586f51dcd5bb7d70",
@@ -1865,6 +3328,49 @@
       }
     },
     "issta-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "d471290253d37f4644d4e3e8b987f758f85ae3b6b2766f59ebeb1fce9f7d90d2",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "d471290253d37f4644d4e3e8b987f758f85ae3b6b2766f59ebeb1fce9f7d90d2",
+            "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issta-2027",
+            "value": "Singapore"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "d471290253d37f4644d4e3e8b987f758f85ae3b6b2766f59ebeb1fce9f7d90d2",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "d471290253d37f4644d4e3e8b987f758f85ae3b6b2766f59ebeb1fce9f7d90d2",
+            "end": "2027-09-10",
+            "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issta-2027",
+            "start": "2027-09-07"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "d471290253d37f4644d4e3e8b987f758f85ae3b6b2766f59ebeb1fce9f7d90d2",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "d471290253d37f4644d4e3e8b987f758f85ae3b6b2766f59ebeb1fce9f7d90d2",
+            "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issta-2027",
+            "value": "Singapore"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "d471290253d37f4644d4e3e8b987f758f85ae3b6b2766f59ebeb1fce9f7d90d2",
@@ -1952,6 +3458,49 @@
       }
     },
     "models-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "f3154742d177ebd3a108c08bdd4c4d38e71704ac705e11d9a6db21feb6b2fe94",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "f3154742d177ebd3a108c08bdd4c4d38e71704ac705e11d9a6db21feb6b2fe94",
+            "evidence": "Sun 4 - Fri 9 October 2026 Málaga, Spain",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2026",
+            "value": "Málaga"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "f3154742d177ebd3a108c08bdd4c4d38e71704ac705e11d9a6db21feb6b2fe94",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "f3154742d177ebd3a108c08bdd4c4d38e71704ac705e11d9a6db21feb6b2fe94",
+            "end": "2026-10-09",
+            "evidence": "Sun 4 - Fri 9 October 2026 Málaga, Spain",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2026",
+            "start": "2026-10-04"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "f3154742d177ebd3a108c08bdd4c4d38e71704ac705e11d9a6db21feb6b2fe94",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "f3154742d177ebd3a108c08bdd4c4d38e71704ac705e11d9a6db21feb6b2fe94",
+            "evidence": "Sun 4 - Fri 9 October 2026 Málaga, Spain",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2026",
+            "value": "Spain"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "f3154742d177ebd3a108c08bdd4c4d38e71704ac705e11d9a6db21feb6b2fe94",
@@ -2036,9 +3585,66 @@
             "value": "https://conf.researchr.org/dates/models-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "f3154742d177ebd3a108c08bdd4c4d38e71704ac705e11d9a6db21feb6b2fe94",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "f3154742d177ebd3a108c08bdd4c4d38e71704ac705e11d9a6db21feb6b2fe94",
+            "evidence": "Venue: Melia Costa del Sol",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2026",
+            "value": "Melia Costa del Sol"
+          }
+        }
       }
     },
     "models-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "005d633506d9ca79a368694d9ebe2b2eb13eed09a537cfdd8dbb03a944262a21",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "005d633506d9ca79a368694d9ebe2b2eb13eed09a537cfdd8dbb03a944262a21",
+            "evidence": "Sun 26 September - Fri 1 October 2027 Budapest, Hungary",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "value": "Budapest"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "005d633506d9ca79a368694d9ebe2b2eb13eed09a537cfdd8dbb03a944262a21",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "005d633506d9ca79a368694d9ebe2b2eb13eed09a537cfdd8dbb03a944262a21",
+            "end": "2027-10-01",
+            "evidence": "Sun 26 September - Fri 1 October 2027 Budapest, Hungary",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "start": "2027-09-26"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "005d633506d9ca79a368694d9ebe2b2eb13eed09a537cfdd8dbb03a944262a21",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "005d633506d9ca79a368694d9ebe2b2eb13eed09a537cfdd8dbb03a944262a21",
+            "evidence": "Sun 26 September - Fri 1 October 2027 Budapest, Hungary",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "value": "Hungary"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "005d633506d9ca79a368694d9ebe2b2eb13eed09a537cfdd8dbb03a944262a21",
@@ -2123,9 +3729,66 @@
             "value": "https://conf.researchr.org/dates/models-2027"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "005d633506d9ca79a368694d9ebe2b2eb13eed09a537cfdd8dbb03a944262a21",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "005d633506d9ca79a368694d9ebe2b2eb13eed09a537cfdd8dbb03a944262a21",
+            "evidence": "Venue: Danubius Hotel Helia",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "value": "Danubius Hotel Helia"
+          }
+        }
       }
     },
     "popl-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "01e2adf3e5f1cf355ef4da473cdcdd62a2f8d84469549c623e5b3aff8ed682f6",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "01e2adf3e5f1cf355ef4da473cdcdd62a2f8d84469549c623e5b3aff8ed682f6",
+            "evidence": "Sun 11 - Sat 17 January 2026 Rennes, France",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2026",
+            "value": "Rennes"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "01e2adf3e5f1cf355ef4da473cdcdd62a2f8d84469549c623e5b3aff8ed682f6",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "01e2adf3e5f1cf355ef4da473cdcdd62a2f8d84469549c623e5b3aff8ed682f6",
+            "end": "2026-01-17",
+            "evidence": "Sun 11 - Sat 17 January 2026 Rennes, France",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2026",
+            "start": "2026-01-11"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "01e2adf3e5f1cf355ef4da473cdcdd62a2f8d84469549c623e5b3aff8ed682f6",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "01e2adf3e5f1cf355ef4da473cdcdd62a2f8d84469549c623e5b3aff8ed682f6",
+            "evidence": "Sun 11 - Sat 17 January 2026 Rennes, France",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2026",
+            "value": "France"
+          }
+        }
+      },
       "deadlines.abstract": {
         "researchr": {
           "content_hash": "01e2adf3e5f1cf355ef4da473cdcdd62a2f8d84469549c623e5b3aff8ed682f6",
@@ -2209,9 +3872,66 @@
             "value": "https://conf.researchr.org/dates/POPL-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "01e2adf3e5f1cf355ef4da473cdcdd62a2f8d84469549c623e5b3aff8ed682f6",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "01e2adf3e5f1cf355ef4da473cdcdd62a2f8d84469549c623e5b3aff8ed682f6",
+            "evidence": "Venue: le Couvent des Jacobins",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2026",
+            "value": "le Couvent des Jacobins"
+          }
+        }
       }
     },
     "popl-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "35204acf9eda7ebe84b69541e3951cc9e10b37d9bbb621c22b000d2fa4257a62",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "35204acf9eda7ebe84b69541e3951cc9e10b37d9bbb621c22b000d2fa4257a62",
+            "evidence": "Sun 10 - Sat 16 January 2027 Mexico City, Mexico",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "value": "Mexico City"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "35204acf9eda7ebe84b69541e3951cc9e10b37d9bbb621c22b000d2fa4257a62",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "35204acf9eda7ebe84b69541e3951cc9e10b37d9bbb621c22b000d2fa4257a62",
+            "end": "2027-01-16",
+            "evidence": "Sun 10 - Sat 16 January 2027 Mexico City, Mexico",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "start": "2027-01-10"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "35204acf9eda7ebe84b69541e3951cc9e10b37d9bbb621c22b000d2fa4257a62",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "35204acf9eda7ebe84b69541e3951cc9e10b37d9bbb621c22b000d2fa4257a62",
+            "evidence": "Sun 10 - Sat 16 January 2027 Mexico City, Mexico",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "value": "Mexico"
+          }
+        }
+      },
       "deadlines.notification": {
         "llm": {
           "content_hash": "35204acf9eda7ebe84b69541e3951cc9e10b37d9bbb621c22b000d2fa4257a62",
@@ -2277,9 +3997,66 @@
             "value": "https://conf.researchr.org/dates/POPL-2027"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "35204acf9eda7ebe84b69541e3951cc9e10b37d9bbb621c22b000d2fa4257a62",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "35204acf9eda7ebe84b69541e3951cc9e10b37d9bbb621c22b000d2fa4257a62",
+            "evidence": "Venue: Hilton Mexico City Reforma",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "value": "Hilton Mexico City Reforma"
+          }
+        }
       }
     },
     "prdc-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "a72172bad7735d570dc6c9640579e2613d0c65cd17ed20e621a2a9469516366d",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "a72172bad7735d570dc6c9640579e2613d0c65cd17ed20e621a2a9469516366d",
+            "evidence": "The IEEE Pacific Rim International Symposium on Dependable Computing (PRDC) is a leading international forum for researchers, designers, developers, and users to present and discuss the latest advance",
+            "source": "generic",
+            "source_url": "https://prdc-symposium.org/2026/",
+            "value": "Hong Kong"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "a72172bad7735d570dc6c9640579e2613d0c65cd17ed20e621a2a9469516366d",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "a72172bad7735d570dc6c9640579e2613d0c65cd17ed20e621a2a9469516366d",
+            "end": "2026-12-04",
+            "evidence": "The IEEE Pacific Rim International Symposium on Dependable Computing (PRDC) is a leading international forum for researchers, designers, developers, and users to present and discuss the latest advance",
+            "source": "generic",
+            "source_url": "https://prdc-symposium.org/2026/",
+            "start": "2026-12-02"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "a72172bad7735d570dc6c9640579e2613d0c65cd17ed20e621a2a9469516366d",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "a72172bad7735d570dc6c9640579e2613d0c65cd17ed20e621a2a9469516366d",
+            "evidence": "The IEEE Pacific Rim International Symposium on Dependable Computing (PRDC) is a leading international forum for researchers, designers, developers, and users to present and discuss the latest advance",
+            "source": "generic",
+            "source_url": "https://prdc-symposium.org/2026/",
+            "value": "China"
+          }
+        }
+      },
       "deadlines.paper": {
         "generic": {
           "content_hash": "a72172bad7735d570dc6c9640579e2613d0c65cd17ed20e621a2a9469516366d",
@@ -2383,6 +4160,20 @@
       }
     },
     "qrs-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "6d3d4692f33e3dd57d7bdb880c8c227f1aeb174526e031eb0a4fadbfa525741a",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "6d3d4692f33e3dd57d7bdb880c8c227f1aeb174526e031eb0a4fadbfa525741a",
+            "evidence": "The 26th QRS conference will be held from July 22-25, 2026 at the University of Florence, Italy.",
+            "source": "generic",
+            "source_url": "https://qrs26.techconf.org/",
+            "value": "Florence"
+          }
+        }
+      },
       "conference_dates": {
         "generic": {
           "content_hash": "6d3d4692f33e3dd57d7bdb880c8c227f1aeb174526e031eb0a4fadbfa525741a",
@@ -2394,6 +4185,20 @@
             "source": "generic",
             "source_url": "https://qrs26.techconf.org/",
             "start": "2026-07-20"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "6d3d4692f33e3dd57d7bdb880c8c227f1aeb174526e031eb0a4fadbfa525741a",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "6d3d4692f33e3dd57d7bdb880c8c227f1aeb174526e031eb0a4fadbfa525741a",
+            "evidence": "The 26th QRS conference will be held from July 22-25, 2026 at the University of Florence, Italy.",
+            "source": "generic",
+            "source_url": "https://qrs26.techconf.org/",
+            "value": "Italy"
           }
         }
       },
@@ -2431,9 +4236,37 @@
             "value": "https://qrs26.techconf.org/"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "6d3d4692f33e3dd57d7bdb880c8c227f1aeb174526e031eb0a4fadbfa525741a",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 1,
+            "_hash": "6d3d4692f33e3dd57d7bdb880c8c227f1aeb174526e031eb0a4fadbfa525741a",
+            "evidence": "The 26th QRS conference will be held from July 22-25, 2026 at the University of Florence, Italy.",
+            "source": "generic",
+            "source_url": "https://qrs26.techconf.org/",
+            "value": "University of Florence"
+          }
+        }
       }
     },
     "qrs-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
+            "evidence": "The 27th QRS conference will be held from July 20-22, 2027 in Paris, France.",
+            "source": "generic",
+            "source_url": "https://qrs27.techconf.org/",
+            "value": "Paris"
+          }
+        }
+      },
       "conference_dates": {
         "generic": {
           "content_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
@@ -2445,6 +4278,20 @@
             "source": "generic",
             "source_url": "https://qrs27.techconf.org/",
             "start": "2027-07-20"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 2,
+            "_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
+            "evidence": "The 27th QRS conference will be held from July 20-22, 2027 in Paris, France.",
+            "source": "generic",
+            "source_url": "https://qrs27.techconf.org/",
+            "value": "France"
           }
         }
       },
@@ -2485,6 +4332,49 @@
       }
     },
     "saner-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "595762a122a5762820ea23a184122b627093ba7baee9ddedd648b753fae61ff1",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "595762a122a5762820ea23a184122b627093ba7baee9ddedd648b753fae61ff1",
+            "evidence": "Tue 17 - Fri 20 March 2026 Limassol, Cyprus",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2026",
+            "value": "Limassol"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "595762a122a5762820ea23a184122b627093ba7baee9ddedd648b753fae61ff1",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "595762a122a5762820ea23a184122b627093ba7baee9ddedd648b753fae61ff1",
+            "end": "2026-03-20",
+            "evidence": "Tue 17 - Fri 20 March 2026 Limassol, Cyprus",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2026",
+            "start": "2026-03-17"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "595762a122a5762820ea23a184122b627093ba7baee9ddedd648b753fae61ff1",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "595762a122a5762820ea23a184122b627093ba7baee9ddedd648b753fae61ff1",
+            "evidence": "Tue 17 - Fri 20 March 2026 Limassol, Cyprus",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2026",
+            "value": "Cyprus"
+          }
+        }
+      },
       "deadlines.abstract": {
         "llm": {
           "content_hash": "595762a122a5762820ea23a184122b627093ba7baee9ddedd648b753fae61ff1",
@@ -2567,9 +4457,66 @@
             "value": "https://conf.researchr.org/dates/saner-2026"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "595762a122a5762820ea23a184122b627093ba7baee9ddedd648b753fae61ff1",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "595762a122a5762820ea23a184122b627093ba7baee9ddedd648b753fae61ff1",
+            "evidence": "Venue: The St. Raphael Resort – 5 *",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2026",
+            "value": "The St. Raphael Resort – 5 *"
+          }
+        }
       }
     },
     "saner-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "c5c7d4941749cc5371700b024282312566efa4ff27c771eb90064a70f932017d",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "c5c7d4941749cc5371700b024282312566efa4ff27c771eb90064a70f932017d",
+            "evidence": "Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "value": "Richmond"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "c5c7d4941749cc5371700b024282312566efa4ff27c771eb90064a70f932017d",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "c5c7d4941749cc5371700b024282312566efa4ff27c771eb90064a70f932017d",
+            "end": "2027-03-12",
+            "evidence": "Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "start": "2027-03-09"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "c5c7d4941749cc5371700b024282312566efa4ff27c771eb90064a70f932017d",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "c5c7d4941749cc5371700b024282312566efa4ff27c771eb90064a70f932017d",
+            "evidence": "Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "value": "United States"
+          }
+        }
+      },
       "deadlines.abstract": {
         "llm": {
           "content_hash": "c5c7d4941749cc5371700b024282312566efa4ff27c771eb90064a70f932017d",
@@ -2652,9 +4599,66 @@
             "value": "https://conf.researchr.org/dates/saner-2027"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "c5c7d4941749cc5371700b024282312566efa4ff27c771eb90064a70f932017d",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 5,
+            "_hash": "c5c7d4941749cc5371700b024282312566efa4ff27c771eb90064a70f932017d",
+            "evidence": "Venue: Virginia Commonwealth University",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "value": "Virginia Commonwealth University"
+          }
+        }
       }
     },
     "seaa-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "86a78c2c473410fa2c0e5e650526e4356858853490b76780564f43a889a10986",
+          "observed_at": "2026-12-17T04:53:19.866286+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "86a78c2c473410fa2c0e5e650526e4356858853490b76780564f43a889a10986",
+            "evidence": "52nd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2026 will be held at the AGH Univeristy of Kraków, Poland, from 2nd to 4th of September 2026.",
+            "source": "generic",
+            "source_url": "https://dsd-seaa.com/seaa2026/",
+            "value": "Kraków"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "86a78c2c473410fa2c0e5e650526e4356858853490b76780564f43a889a10986",
+          "observed_at": "2026-12-17T04:53:19.866286+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "86a78c2c473410fa2c0e5e650526e4356858853490b76780564f43a889a10986",
+            "end": "2026-09-04",
+            "evidence": "52nd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2026 will be held at the AGH Univeristy of Kraków, Poland, from 2nd to 4th of September 2026.",
+            "source": "generic",
+            "source_url": "https://dsd-seaa.com/seaa2026/",
+            "start": "2026-09-02"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "86a78c2c473410fa2c0e5e650526e4356858853490b76780564f43a889a10986",
+          "observed_at": "2026-12-17T04:53:19.866286+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "86a78c2c473410fa2c0e5e650526e4356858853490b76780564f43a889a10986",
+            "evidence": "52nd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2026 will be held at the AGH Univeristy of Kraków, Poland, from 2nd to 4th of September 2026.",
+            "source": "generic",
+            "source_url": "https://dsd-seaa.com/seaa2026/",
+            "value": "Poland"
+          }
+        }
+      },
       "urls.cfp": {
         "generic": {
           "content_hash": null,
@@ -2676,9 +4680,66 @@
             "value": "https://dsd-seaa.com/seaa2026/"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "86a78c2c473410fa2c0e5e650526e4356858853490b76780564f43a889a10986",
+          "observed_at": "2026-12-17T04:53:19.866286+00:00",
+          "value": {
+            "_event_priority": 1,
+            "_hash": "86a78c2c473410fa2c0e5e650526e4356858853490b76780564f43a889a10986",
+            "evidence": "52nd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2026 will be held at the AGH Univeristy of Kraków, Poland, from 2nd to 4th of September 2026.",
+            "source": "generic",
+            "source_url": "https://dsd-seaa.com/seaa2026/",
+            "value": "AGH Univeristy of Kraków"
+          }
+        }
       }
     },
     "seaa-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "96ba77a8c82c9165b5f50d856daf092d45caf3b60245a0a07f921002544d310e",
+          "observed_at": "2026-12-17T04:53:19.866286+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "96ba77a8c82c9165b5f50d856daf092d45caf3b60245a0a07f921002544d310e",
+            "evidence": "Call for Papers The 53rd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2027 will be held at Graz University of Technology in Graz, Austria, from 1 to 3 September 2027. ",
+            "source": "generic",
+            "source_url": "https://dsd-seaa.com/seaa2027/",
+            "value": "Graz"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "96ba77a8c82c9165b5f50d856daf092d45caf3b60245a0a07f921002544d310e",
+          "observed_at": "2026-12-17T04:53:19.866286+00:00",
+          "value": {
+            "_event_priority": 4,
+            "_hash": "96ba77a8c82c9165b5f50d856daf092d45caf3b60245a0a07f921002544d310e",
+            "end": "2027-09-03",
+            "evidence": "Call for Papers The 53rd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2027 will be held at Graz University of Technology in Graz, Austria, from 1 to 3 September 2027. ",
+            "source": "generic",
+            "source_url": "https://dsd-seaa.com/seaa2027/",
+            "start": "2027-09-01"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "96ba77a8c82c9165b5f50d856daf092d45caf3b60245a0a07f921002544d310e",
+          "observed_at": "2026-12-17T04:53:19.866286+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "96ba77a8c82c9165b5f50d856daf092d45caf3b60245a0a07f921002544d310e",
+            "evidence": "Call for Papers The 53rd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2027 will be held at Graz University of Technology in Graz, Austria, from 1 to 3 September 2027. ",
+            "source": "generic",
+            "source_url": "https://dsd-seaa.com/seaa2027/",
+            "value": "Austria"
+          }
+        }
+      },
       "deadlines.abstract": {
         "generic": {
           "content_hash": "96ba77a8c82c9165b5f50d856daf092d45caf3b60245a0a07f921002544d310e",
@@ -2750,9 +4811,37 @@
             "value": "https://dsd-seaa.com/seaa2027/"
           }
         }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "96ba77a8c82c9165b5f50d856daf092d45caf3b60245a0a07f921002544d310e",
+          "observed_at": "2026-12-17T04:53:19.866286+00:00",
+          "value": {
+            "_event_priority": 1,
+            "_hash": "96ba77a8c82c9165b5f50d856daf092d45caf3b60245a0a07f921002544d310e",
+            "evidence": "Call for Papers The 53rd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2027 will be held at Graz University of Technology in Graz, Austria, from 1 to 3 September 2027. ",
+            "source": "generic",
+            "source_url": "https://dsd-seaa.com/seaa2027/",
+            "value": "Graz University of Technology"
+          }
+        }
       }
     },
     "tacas-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "e30fa501e42baa9d9415e1ade547b6d0decbd70e7729ac1e5626159d3a9dd92e",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "e30fa501e42baa9d9415e1ade547b6d0decbd70e7729ac1e5626159d3a9dd92e",
+            "evidence": "Turin, Italy, April 11–16, 2026",
+            "source": "generic",
+            "source_url": "https://etaps.org/2026/cfp/",
+            "value": "Turin"
+          }
+        }
+      },
       "conference_dates": {
         "generic": {
           "content_hash": "e30fa501e42baa9d9415e1ade547b6d0decbd70e7729ac1e5626159d3a9dd92e",
@@ -2764,6 +4853,20 @@
             "source": "generic",
             "source_url": "https://etaps.org/2026/cfp/",
             "start": "2026-04-13"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "e30fa501e42baa9d9415e1ade547b6d0decbd70e7729ac1e5626159d3a9dd92e",
+          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "e30fa501e42baa9d9415e1ade547b6d0decbd70e7729ac1e5626159d3a9dd92e",
+            "evidence": "Turin, Italy, April 11–16, 2026",
+            "source": "generic",
+            "source_url": "https://etaps.org/2026/cfp/",
+            "value": "Italy"
           }
         }
       },
@@ -2809,6 +4912,20 @@
       }
     },
     "tacas-2027": {
+      "city": {
+        "generic": {
+          "content_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
+            "evidence": "Copenhagen, Denmark, April 10–15, 2027",
+            "source": "generic",
+            "source_url": "https://etaps.org/2027/cfp/",
+            "value": "Copenhagen"
+          }
+        }
+      },
       "conference_dates": {
         "generic": {
           "content_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
@@ -2820,6 +4937,20 @@
             "source": "generic",
             "source_url": "https://etaps.org/2027/cfp/",
             "start": "2027-04-12"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
+          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "value": {
+            "_event_priority": 3,
+            "_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
+            "evidence": "Copenhagen, Denmark, April 10–15, 2027",
+            "source": "generic",
+            "source_url": "https://etaps.org/2027/cfp/",
+            "value": "Denmark"
           }
         }
       },

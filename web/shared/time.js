@@ -31,7 +31,8 @@ export function filterEditions(editions, filters, now) {
   for (const edition of editions) {
     if (!filters.paused && !edition.meta.monitoring) continue;
     if (filters.category && !edition.categories.includes(filters.category)) continue;
-    if (!([edition.acronym, edition.full_name].some(name => name.toLowerCase().includes(query)))) continue;
+    if (query && ![edition.acronym, edition.full_name, edition.venue, edition.city, edition.country,
+      edition.place, ...(edition.tags || [])].some(value => value?.toLowerCase().includes(query))) continue;
     const next = nextDeadline(edition, now);
     const closed = next !== null && next.at <= now;
     if (closed && !filters.closed) continue;

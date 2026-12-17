@@ -2,6 +2,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from copy import deepcopy
 from datetime import UTC, datetime
 from pathlib import Path
@@ -17,6 +18,7 @@ from .generate_ics import generate
 from .http import Client, record, unpublished
 from .merge import merge
 from .llm.extract import Extractor, PROMPT_VERSION, SCHEMA_VERSION, verified
+from .parsers.event import parse_event
 from .parsers.generic import parse
 from .resolve_urls import eligible, matches_year, probe_years, urls
 from .review_queue import review
@@ -30,7 +32,7 @@ def digest(text):
 
 def extraction_key(series, year, content_hash, cycle, providers=()):
     return digest(canonical_json(dict(
-        content_hash=content_hash, processor_version=f"generic@1+researchr@1+prompt@{PROMPT_VERSION}+schema@{SCHEMA_VERSION}",
+        content_hash=content_hash, processor_version=f"generic@2+researchr@2+prompt@{PROMPT_VERSION}+schema@{SCHEMA_VERSION}",
         series_id=series.series_id, year=year, platform=series.platform,
         track_hint=series.track_hint, cycle_hints=series.cycle_hints, cycle=cycle,
         acronym=series.acronym, full_name=series.full_name,
@@ -119,8 +121,11 @@ class Pipeline:
 
     def extract_page(self, series, year, hint, text, final, content_hash):
         values, issues = parse(text, series, year, hint, final)
-        needs_help = "deadlines.paper" not in values or any(
-            code in ("AMBIGUOUS_TRACK", "YEAR_AMBIGUOUS") for code, _ in issues)
+        missing_event = ("conference_dates" not in values or
+                         not ("place" in values or {"city", "country"} <= values.keys()))
+        event_hint = re.search(r"conference dates|venue|will be held|will take place", text, re.I)
+        needs_help = ("deadlines.paper" not in values or (missing_event and event_hint) or
+                      any(code in ("AMBIGUOUS_TRACK", "YEAR_AMBIGUOUS") for code, _ in issues))
         if not needs_help or not self.llm.providers:
             return (values, issues), True
         # The provider returns all cycles in one response.
@@ -139,11 +144,19 @@ class Pipeline:
         pages = {key: [] for key in cycles}
         warnings = {key: [] for key in cycles}
         cache = self.state["extractions"]
+        deadlines_found = False
         for url in candidates:
             result = self.fetch(series, year, url)
             if result is None:
                 continue
             text, short, content_hash, final = result
+            if deadlines_found and str(year) not in series.urls_by_year:
+                event = parse_event(text.splitlines(), series, year, final)
+                for value in event.values():
+                    value["_hash"] = content_hash
+                for items in pages.values():
+                    items.append(deepcopy(event))
+                continue
             for key, (_, hint) in cycles.items():
                 token = extraction_key(series, year, content_hash, hint, self.llm.context)
                 index = f"{url}|{token}"
@@ -161,9 +174,7 @@ class Pipeline:
                 for value in values.values():
                     value["_hash"] = content_hash
                 pages[key].append(values)
-            if str(year) not in series.urls_by_year and all(
-                    "deadlines.paper" in items[-1] for items in pages.values()):
-                break
+            deadlines_found = all("deadlines.paper" in items[-1] for items in pages.values())
         for key, items in pages.items():
             if items:
                 source = next((page["deadlines.paper"] for page in items if "deadlines.paper" in page), None)

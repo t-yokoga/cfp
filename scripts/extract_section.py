@@ -1,6 +1,7 @@
 import re
 
 from .config import SECTION_MAX_CHARS
+from .parsers.event import BANNER, LOCATION, SPAN, WEEKDAY
 
 
 def clean(node):
@@ -21,7 +22,7 @@ def extract(soup):
             row.string = " | ".join(cells)
     for br in soup.select("br"):
         br.replace_with("\n")
-    priority, rest = [], []
+    event, priority, rest = [], [], []
     dates = False
     for node in soup.find_all(["p","li","div","tr","h1","h2","h3","h4","h5","h6","section","aside","body"]):
         if node.name.startswith("h"):
@@ -29,5 +30,10 @@ def extract(soup):
         if node.find(["p","li","div","tr","section","aside","h1","h2","h3","h4","h5","h6"]):
             continue
         target = priority if dates or node.name == "tr" or node.find_parent("aside") else rest
-        target.extend(" ".join(line.split()) for line in node.get_text(" ").splitlines() if line.strip())
-    return ("\n".join(priority + rest) or clean(soup))[:SECTION_MAX_CHARS], short
+        for line in (" ".join(line.split()) for line in node.get_text(" ").splitlines() if line.strip()):
+            if LOCATION.match(line) or (BANNER.match(line) and "|" not in line and
+                                        SPAN.match(WEEKDAY.sub("", line))):
+                event.append(line)
+            else:
+                target.append(line)
+    return ("\n".join(event + priority + rest) or clean(soup))[:SECTION_MAX_CHARS], short

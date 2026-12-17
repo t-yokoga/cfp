@@ -6,6 +6,7 @@ from .schemas import snapshot_hash
 from .timeutil import deadline
 from .validate import validate, warning
 
+LOCATION_FIELDS = ("place", "venue", "city", "country")
 PRIORITY = ["researchr", "generic", "llm"]
 
 
@@ -30,6 +31,9 @@ def update_auto(auto, pages, now, warnings):
             if pages and key.startswith("deadlines.") and not any(w["field"] == key for w in warnings):
                 warnings.append(warning("VALUE_DISAPPEARED", key))
             continue
+        if key in ("conference_dates", *LOCATION_FIELDS):
+            priority = max(item.get("_event_priority", 0) for item in items)
+            items = [item for item in items if item.get("_event_priority", 0) == priority]
         winner = choose(items)
         if not winner:
             details = " / ".join(f"{comparable(i)} ({i['source_url']})" for i in items)
@@ -84,7 +88,7 @@ def merge(series, year, cycle, key, previous, override, auto, pages, warnings, n
     values = {}
     sources = set()
     changed = False
-    for field in sorted(set(auto) | set(edits) | {"conference_dates", "place", "urls.home", "urls.cfp"}
+    for field in sorted(set(auto) | set(edits) | {"conference_dates", "urls.home", "urls.cfp", *LOCATION_FIELDS}
                         | {"deadlines." + name for name in ENUMS["deadline_fields"]}):
         options = auto.get(field, {})
         selected = next((options[s] for s in PRIORITY if options.get(s)), None)
@@ -102,7 +106,7 @@ def merge(series, year, cycle, key, previous, override, auto, pages, warnings, n
         old = previous.get("deadlines", {}).get(name) if field.startswith("deadlines.") else previous.get(field)
         if field.startswith("urls."):
             old = previous.get("urls", {}).get(name)
-        if field in ("place", "urls.home", "urls.cfp"):
+        if field in (*LOCATION_FIELDS, "urls.home", "urls.cfp"):
             old = {"value": old} if old else None
         if comparable(old) != comparable(item):
             versions[name] = versions.get(name, 0) + 1
@@ -119,10 +123,11 @@ def merge(series, year, cycle, key, previous, override, auto, pages, warnings, n
                 last_changed=now if changed else old_meta.get("last_changed", now),
                 field_versions=versions, validation_warnings=warnings)
     result = dict(id=key, series_id=series.series_id, year=year, cycle=cycle,
-                  categories=series.categories, rankings=series.rankings.model_dump(),
+                  categories=series.categories, tags=series.tags, rankings=series.rankings.model_dump(),
                   acronym=series.acronym, full_name=series.full_name, deadlines=deadlines,
                   conference_dates=values["conference_dates"], deadline_history=entries,
-                  place=(values["place"] or {}).get("value"), urls=urls, meta=meta)
+                  urls=urls, meta=meta,
+                  **{field:(values[field] or {}).get("value") for field in LOCATION_FIELDS})
     if override and override.confirmed:
         meta["confirmed"] = snapshot_hash(result) == override.confirmed.snapshot_hash
     validate(result, previous)

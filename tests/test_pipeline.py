@@ -214,3 +214,36 @@ def test_transient(project):
             status = Pipeline(project, NOW + timedelta(days=n), Client(), False).run()
             assert len(mock.calls) == 3
             assert any(q["kind"] == "fetch_transient" for q in status["review_queue"]) == (n == 6)
+
+
+@responses.activate
+def test_researchr_home_completes_event_details(project):
+    dates = "https://conf.researchr.org/dates/sample-2027"
+    home = "https://conf.researchr.org/home/sample-2027"
+    item = series(platform="researchr", track_hint="Research", tags=["Testing"],
+                  url_pattern="https://conf.researchr.org/dates/sample-{year}",
+                  urls_by_year={}, page_candidates=[""])
+    (project / "data/watchlist.json").write_text(json.dumps(
+        dict(schema_version=4, series=[item.model_dump(mode="json")])))
+    responses.get("https://conf.researchr.org/robots.txt", status=404)
+    responses.get("https://conf.researchr.org/dates/sample-2026", status=404)
+    responses.get("https://conf.researchr.org/home/sample-2026", status=404)
+    responses.get("https://conf.researchr.org/dates/sample-2028", status=404)
+    responses.get("https://conf.researchr.org/home/sample-2028", status=404)
+    responses.get(dates, body="""<h1>Sample 2027</h1><table><tr>
+        <td>Fri 16 Apr 2027 AoE</td><td>Research</td><td>Paper submission</td>
+        </tr></table>""")
+    responses.get(home, body="""<h1>Sample 2027</h1>
+        <p>Sun 26 September - Fri 1 October 2027 Sample City, Japan</p>
+        <p>Venue: Example Convention Center</p>
+        <p>Paper submission: April 23, 2027 (AoE)</p>""")
+
+    pipeline = Pipeline(project, NOW, Client(), False, no_llm=True)
+    pipeline.run()
+    edition = pipeline.editions["sample-2027"]
+    assert edition["deadlines"]["paper"]["value"].startswith("2027-04-16")
+    assert edition["conference_dates"]["start"] == "2027-09-26"
+    assert edition["conference_dates"]["end"] == "2027-10-01"
+    assert (edition["venue"], edition["city"], edition["country"]) == (
+        "Example Convention Center", "Sample City", "Japan")
+    assert edition["tags"] == ["Testing"]

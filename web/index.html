@@ -22,7 +22,7 @@
 <main class="wrap">
   <p id="notice" role="alert" hidden></p>
   <div class="filters">
-    <label class="search"><i data-icon="search"></i><input id="query" type="search" aria-label="会議名・略称を検索" placeholder="会議名・略称を検索"></label>
+    <label class="search"><i data-icon="search"></i><input id="query" type="search" aria-label="会議名・開催地・タグを検索" placeholder="会議名・開催地・タグを検索"></label>
     <label class="category"><i data-icon="filter"></i><select id="category" aria-label="分野"><option value="">すべての分野</option></select><i data-icon="down"></i></label>
     <div class="switches">
       <label><input type="checkbox" id="closed" role="switch">締切済みを表示</label>
@@ -33,7 +33,7 @@
     <span><i data-icon="clock"></i><span id="zone"></span></span>
   </div>
   <div class="list">
-    <div class="grid headings" aria-hidden="true"><span>会議名・分野</span><span>次の締切 ↓</span><span>残り時間</span><span>会期・開催地</span><span>ステータス</span><span>CFP</span></div>
+    <div class="grid headings" aria-hidden="true"><span>会議名・分野・タグ</span><span>次の締切 ↓</span><span>残り時間</span><span>会期・開催地</span><span>ステータス</span><span>CFP</span></div>
     <div id="rows"><p class="empty">読み込み中…</p></div>
   </div>
 </main>
