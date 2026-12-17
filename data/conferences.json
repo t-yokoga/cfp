@@ -50,7 +50,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -136,7 +136,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -144,6 +144,12 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
           {
             "code": "LLM_EVIDENCE_REJECTED",
             "field": "conference_dates",
@@ -161,18 +167,6 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -238,7 +232,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -276,12 +270,6 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -444,7 +432,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -463,18 +451,6 @@
             "field": "conference_dates",
             "level": "info",
             "message": "LLM の出力を根拠の検証で捨てた"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -531,7 +507,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -608,7 +584,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -724,7 +700,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -781,7 +757,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -840,7 +816,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -924,7 +900,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1020,7 +996,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1089,7 +1065,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1209,7 +1185,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1237,12 +1213,6 @@
             "message": "TZ を補った"
           },
           {
-            "code": "LLM_VALUE",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
@@ -1253,12 +1223,6 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -1297,13 +1261,20 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic"
         ],
         "status": "tba",
-        "validation_warnings": []
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          }
+        ]
       },
       "place": "NH Collection Torino Santo Stefano",
       "rankings": {
@@ -1367,7 +1338,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1436,7 +1407,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1514,7 +1485,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1530,12 +1501,6 @@
             "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
-            "code": "LLM_EVIDENCE_REJECTED",
-            "field": "conference_dates",
-            "level": "info",
-            "message": "LLM の出力を根拠の検証で捨てた"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.abstract",
             "level": "info",
@@ -1558,18 +1523,6 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -1625,7 +1578,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1656,18 +1609,6 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -1804,7 +1745,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -1921,7 +1862,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1931,51 +1872,81 @@
         "validation_warnings": [
           {
             "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "LLM_VALUE",
             "field": "deadlines.notification",
             "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
           }
         ]
       },
@@ -2074,7 +2045,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2148,7 +2119,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2174,12 +2145,6 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -2246,7 +2211,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2323,7 +2288,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2381,7 +2346,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2455,7 +2420,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2481,12 +2446,6 @@
             "field": "deadlines.paper",
             "level": "warn",
             "message": "TZ を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -2522,11 +2481,11 @@
           "value": "2027-01-08T23:59:59-12:00"
         },
         "notification": {
-          "evidence": "Tue 20 Apr 2027 | Research Papers | Initial Notification (Including Early Reject)",
+          "evidence": "Thu 17 Jun 2027 | Research Papers | Final Notification",
           "precision": "date",
           "source": "llm",
           "source_url": "https://conf.researchr.org/dates/issta-2027",
-          "value": "2027-04-20"
+          "value": "2027-06-17"
         },
         "paper": {
           "evidence": "Mon 11 Jan 2027 | Research Papers | Full paper submission",
@@ -2547,12 +2506,12 @@
           "abstract": 1,
           "cfp": 1,
           "home": 1,
-          "notification": 2,
+          "notification": 3,
           "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_changed": "2026-12-17T05:05:59.803356+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2561,12 +2520,6 @@
         ],
         "status": "announced",
         "validation_warnings": [
-          {
-            "code": "LLM_EVIDENCE_REJECTED",
-            "field": "conference_dates",
-            "level": "info",
-            "message": "LLM の出力を根拠の検証で捨てた"
-          },
           {
             "code": "LLM_EVIDENCE_REJECTED",
             "field": "conference_dates",
@@ -2636,7 +2589,13 @@
           "tz_label": "AoE",
           "value": "2026-03-20T23:59:59-12:00"
         },
-        "notification": null,
+        "notification": {
+          "evidence": "Wed 17 Jun 2026 | Research Papers | Author notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/models-2026",
+          "value": "2026-06-17"
+        },
         "paper": {
           "evidence": "Fri 27 Mar 2026 | Research Papers | Paper Submission",
           "precision": "datetime",
@@ -2656,47 +2615,55 @@
           "abstract": 1,
           "cfp": 1,
           "home": 1,
+          "notification": 1,
           "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_changed": "2026-12-17T05:05:59.803356+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
+          "llm",
           "researchr"
         ],
         "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
             "field": "deadlines.notification",
             "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "TIME_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "info",
-            "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
-            "code": "TIME_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "info",
-            "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -2762,7 +2729,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2827,8 +2794,23 @@
           "tz_label": "AoE",
           "value": "2025-10-10T23:59:59-12:00"
         },
-        "notification": null,
-        "paper": null
+        "notification": {
+          "evidence": "Thu 6 Nov 2025 | POPL | Final acceptance notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/POPL-2026",
+          "value": "2025-11-06"
+        },
+        "paper": {
+          "evidence": "Thu 10 Jul 2025 | POPL | Paper submission deadline",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/POPL-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2025-07-10T23:59:59-12:00"
+        }
       },
       "full_name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
       "id": "popl-2026",
@@ -2838,154 +2820,31 @@
           "abstract": 1,
           "cfp": 1,
           "home": 1,
+          "notification": 1,
+          "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_changed": "2026-12-17T05:05:59.803356+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
+          "llm",
           "researchr"
         ],
         "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
             "code": "TIME_ASSUMED",
@@ -2998,6 +2857,36 @@
             "field": "deadlines.abstract",
             "level": "warn",
             "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "ORDER_VIOLATION",
+            "field": null,
+            "level": "warn",
+            "message": "締切・通知・会期の順序がおかしい"
           }
         ]
       },
@@ -3023,8 +2912,23 @@
       "deadline_history": [],
       "deadlines": {
         "abstract": null,
-        "notification": null,
-        "paper": null
+        "notification": {
+          "evidence": "Mon 5 Oct 2026 | POPL | Author notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/POPL-2027",
+          "value": "2026-10-05"
+        },
+        "paper": {
+          "evidence": "Thu 9 Jul 2026 | POPL | Paper submission deadline",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/POPL-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-07-09T23:59:59-12:00"
+        }
       },
       "full_name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
       "id": "popl-2027",
@@ -3033,201 +2937,48 @@
         "field_versions": {
           "cfp": 1,
           "home": 1,
+          "notification": 1,
+          "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_changed": "2026-12-17T05:05:59.803356+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
-        "status": "tba",
+        "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "LLM_VALUE",
             "field": "deadlines.notification",
             "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -3276,7 +3027,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:53:19.866286+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3344,7 +3095,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3522,7 +3273,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3552,44 +3303,108 @@
       "cycle": null,
       "deadline_history": [],
       "deadlines": {
-        "abstract": null,
-        "notification": null,
-        "paper": null
+        "abstract": {
+          "evidence": "Thu 9 Oct 2025 | Research Track | Abstract submission (mandatory)",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/saner-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2025-10-09T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "Tue 9 Dec 2025 | Research Track | Notifications",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/saner-2026",
+          "value": "2025-12-09"
+        },
+        "paper": {
+          "evidence": "Thu 16 Oct 2025 | Research Track | Paper submission deadline",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/saner-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2025-10-16T23:59:59-12:00"
+        }
       },
       "full_name": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
       "id": "saner-2026",
       "meta": {
         "confirmed": false,
         "field_versions": {
+          "abstract": 1,
           "cfp": 1,
           "home": 1,
+          "notification": 1,
+          "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_changed": "2026-12-17T05:05:59.803356+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
-        "status": "tba",
+        "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
             "field": "deadlines.abstract",
             "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -3614,44 +3429,102 @@
       "cycle": null,
       "deadline_history": [],
       "deadlines": {
-        "abstract": null,
-        "notification": null,
-        "paper": null
+        "abstract": {
+          "evidence": "Mon 21 Sep 2026 | Research Track | Abstract submission (mandatory)",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/saner-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-09-21T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "Tue 1 Dec 2026 | Research Track | Notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/saner-2027",
+          "value": "2026-12-01"
+        },
+        "paper": {
+          "evidence": "Fri 25 Sep 2026 | Research Track | Paper submission",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/saner-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-09-25T23:59:59-12:00"
+        }
       },
       "full_name": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
       "id": "saner-2027",
       "meta": {
         "confirmed": false,
         "field_versions": {
+          "abstract": 1,
           "cfp": 1,
           "home": 1,
+          "notification": 1,
+          "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_changed": "2026-12-17T05:05:59.803356+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
-          "generic"
+          "generic",
+          "llm"
         ],
-        "status": "tba",
+        "status": "announced",
         "validation_warnings": [
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
           },
           {
-            "code": "AMBIGUOUS_TRACK",
+            "code": "TZ_ASSUMED",
             "field": "deadlines.abstract",
             "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -3915,7 +3788,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:53:19.866286+00:00",
+        "last_checked": "2026-12-17T05:05:59.803356+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3943,6 +3816,6 @@
       "year": 2027
     }
   ],
-  "generated_at": "2026-12-17T04:53:19.866286+00:00",
+  "generated_at": "2026-12-17T05:05:59.803356+00:00",
   "schema_version": 4
 }
