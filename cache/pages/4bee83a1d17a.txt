@@ -1,6 +1,6 @@
 Sun 25 April - Sat 1 May 2027 Dublin, Ireland
 Venue: The Convention Centre Dublin (CCD)
-Thu 17 Dec 2026 updated GREENS Notification
+Thu 17 Dec 2026 GREENS Notification
 Fri 18 Dec 2026 updated WSESE Notification
 Fri 18 Dec 2026 HUGS Confirmation of Workshop Dates and Duration
 Fri 18 Dec 2026 Q-SE Papers Acceptance Notification
@@ -388,7 +388,7 @@ Research Track | Software Engineering Education and Training (SEET) | Software E
 Show all tracks
 Important Dates up till Fri 18 Dec 2026
 Featured News
-x Thu 17 Dec 14:13
+x Thu 17 Dec 23:05
 ICSE 2027
 contact form
 Tracks

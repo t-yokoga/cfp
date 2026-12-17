@@ -1,0 +1,165 @@
+Sun 10 - Sat 16 January 2027 Mexico City, Mexico
+Venue: Hilton Mexico City Reforma
+Jan 10 Sun | Jan 11 Mon | Jan 12 Tue | Jan 13 Wed | Jan 14 Thu | Jan 15 Fri | Jan 16 Sat
+LAFI | VMCAI | POPL | RocqPL
+WAVE | CPP | WAW
+Tutorial Fest | PLMW | GillesFest
+| FRIDA | PEPM |
+PriSC | FPBT
+PAgE | PLanQC
+| TPSA
+Fri 1 Jan 2027 PLanQC Travel Support Application Deadline
+Sun 10 Jan 2027 WAVE Workshop
+Mon 11 Jan 2027 PriSC Workshop
+Mon 11 Jan 2027 PAgE Workshop Date
+Tue 12 Jan 2027 PLMW @ POPL Workshop
+Tue 12 Jan 2027 TPSA Workshop
+Tue 12 Jan 2027 FPBT Workshop
+Tue 12 Jan 2027 PEPM Workshop
+Tue 12 Jan 2027 PLanQC Workshop
+All important dates
+| Open Access sponsor
+| Platinum
+| Platinum
+| Platinum
+| POPL Reception sponsor
+| Gold
+| Gold (early stage)
+| Gold (non-profit)
+| Women@POPL sponsor
+| Silver
+Toggle navigation
+Supporting POPL
+Code of Conduct
+POPL Program
+Your Program
+Sun 10 Jan
+Mon 11 Jan
+Tue 12 Jan
+Wed 13 Jan
+Thu 14 Jan
+Fri 15 Jan
+Sat 16 Jan
+POPL 2027
+Artifact Evaluation
+POPL
+Student Research Competition
+Student Volunteers
+Tutorials
+Workshops and Co-located Events
+Co-hosted Conferences
+CPP Certified Programs and Proofs
+VMCAI Verification, Model Checking & Abstract Interpretation
+Workshops
+FPBT Future of Property-based Testing
+FRIDA Formal Reasoning in Distributed Algorithms
+GillesFest Gilles Barthe’s 60th birthday
+LAFI Languages for Inference
+PAgE Principles Of Agentic Engineering
+PEPM Partial Evaluation and Program Manipulation
+PLanQC Programming Languages for Quantum Computing
+PLMW @ POPL PL Mentoring Workshop
+PriSC Principles of Secure Compilation
+RocqPL Rocq for Programming Languages
+TPSA Theory and Practice of Static Analysis
+WAVE Workshop on Auto-active Verification
+WAW WebAssembly Workshop
+POPL 2027 Committees
+Organizing Committee
+Student Volunteers
+Track Committees
+Artifact Evaluation
+POPL
+Student Research Competition
+Contributors
+People Index
+Co-hosted Conferences
+Organizing Committee
+Program Committee
+Steering Committee
+Organizing Committee
+Steering Committee
+Program Committee
+Artifact Evaluation Committee
+Workshops
+Organizing Committee
+Reviewers
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Speakers
+Panelists
+Program Committee
+Program Committee
+Organizing Committee
+Program Committee
+Keynote Speaker
+Program Committee
+Program Committee Chairs
+Steering Committee
+Organizing Committee
+Search
+Series
+POPL 2027
+POPL 2026
+POPL 2025
+POPL 2024
+POPL 2023
+POPL 2022
+POPL 2021
+POPL 2020
+POPL 2019
+POPL 2018
+POPL 2017
+POPL 2016
+Sign in
+Sign up
+Photo by Armando Solar-Lezama
+Monumento a la revolucion
+Monument a few blocks from the conference venue.
+Photo by Armando Solar-Lezama
+Palacio de Bellas Artes
+Acrosss the street from the conference venue
+Photo by Ricardo Solar-Lezama
+Alameda Central
+City park across the street from the conference hotel
+Photo by Armando Solar-Lezama
+Avenida 5 de Mayo
+POPL 2027
+Registration is now open for POPL 2027 ; be sure to register before December 10th to get the early registration price ( full price list is available here ). The list of accepted papers is also now available ; the full program will be available soon.
+The annual Symposium on Principles of Programming Languages is the premier forum for the discussion of all aspects of programming languages and programming systems. Our community has produced foundational ideas that have shaped computing for decades, including type systems, program synthesis, theorem proving, static analysis, and verified systems.
+The 2027 conference and associated workshops will take place in Mexico City at the Hilton Mexico City Reforma from January 10 to January 16.
+Call for Student Volunteers : The deadline for applications to be student volunteers is November 11. If you are a student and would like to be a volunteer, be sure to apply before then .
+The symposium is sponsored by ACM SIGPLAN, in cooperation with ACM SIGACT and ACM SIGLOG.
+The paper deadline has passed, but you can still view the call for papers here .
+Companies and non-profits interested in supporting POPL should reach out to the POPL Industrial Relations Chairs .
+Schedule Overview
+Highlights
+Keynote: Alexandra Silva
+Alexandra Silva
+Verifying Everything with AI
+Swarat Chaudhuri
+Keynote: Rupak Majumdar
+Rupak Majumdar
+POPL 2027 Tracks
+Artifact Evaluation | POPL Research Papers | Student Research Competition | Student Volunteers | Tutorials | Workshops and Co-located Events
+Show all tracks
+Important Dates up till Tue 12 Jan 2027
+Supporters
+x Thu 17 Dec 14:14
+POPL 2027
+contact form
+Tracks
+Co-hosted Conferences
+Workshops
+Attending
