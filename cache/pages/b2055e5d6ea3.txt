@@ -1,0 +1,130 @@
+Special Issues of SCI Journals
+Authors of top-quality papers will be invited to submit their extended versions to special issues of selected SCI journals.
+Important Dates
+Quick Download
+ISSSR 2026 Call for Paper (707 KB)
+General Inquiries
+ISSSR Secretariat
+Home
+Submission
+Best Paper
+Sponsor Opportunity
+Conference Venue
+Hotel Reservation
+About Xiangyang
+Organizing Committee
+Program Committee
+Steering Committee
+Series
+Welcome to ISSSR 2026
+Xiangyang Ancient City Wall
+Welcome to ISSSR 2026
+City of Tang Dynasty
+Welcome to ISSSR 2026
+Gulongzhong Scenic Resort
+Welcome to ISSSR 2026
+Yaozhi River Scenic Area
+Welcome to ISSSR 2026
+Mi Gong Temple | Zhongxuan Tower
+International Symposium on System Security, Safety, and Reliability
+Welcome
+Security, safety, and reliability are the three most important attributes of a system.
+This is especially the case for mission-critical and life-threatening systems.
+While security prevents systems from being attacked via potential vulnerabilities,
+safety ensures systems do not end in any undesired state and cause unacceptable consequences.
+Reliability is the probability of a failure-free system operation for a given period of time in a specified environment.
+As the complexity of many systems continues to grow, ensuring security, safety, and reliability becomes absolutely imperative.
+Not only do the existing technologies and tools need to be enhanced, but we also need new strategies
+and approaches to satisfy more strict requirements on system security, safety, and reliability.
+This symposium gives scientists and engineers from both industry and academia a platform to present their ongoing work,
+relate their research outcomes and experiences, and discuss the best and most efficient techniques for the development of secure,
+safe, and reliable systems. It also provides an excellent opportunity for the academic community to become more aware
+of subject areas critical to the industry as practitioners bring their needs to the table.
+ISSSR 2026 will be held on May 16-17 at Hubei University of Arts and Science in Xiangyang, China.
+News & Announcements
+2026-04-26
+Instructions for video presentations [ English ] [ Chinese ]
+2026-03-31
+Technical sponsorship from Reliability Committee of Operations Research Society of China (ORSC) received
+2026-03-31
+ORSC members have the same registration discount as IEEE members
+2025-11-25
+Conference Proceedings will be published by IEEE CPS (Conference Publishing Services). Accepted papers will be (1) uploaded to the IEEE Xplore Digital Library; (2) submitted for Ei indexing; (3) included in the Scopus and DBLP databases; and (4) found using Google Scholar.
+2025-11-10
+Technical sponsorship from IEEE Reliability Society received
+2025-08-01
+Conference website launched
+Keynote Speakers & Plenary Panel
+Keynote 1:
+Evolution of the SWEBOK Guide and LLM-Empowered Software Security Engineering
+Professor Hironori Washizaki
+Professor and Associate Dean of Research Promotion Division
+Waseda University, Japan
+2025 President, IEEE Computer Society
+Read More
+Keynote 2:
+Using Ontologies for Testing
+Professor Franz Wotawa
+Web
+Professor and Head
+Institute of Software Engineering and Artificial Intelligence
+Graz University of Technology, Austria
+Read More
+Keynote 3:
+AI-Enhanced Safety Critical Software Development
+Professor Chunming Hu
+Dean, School of Software
+Beihang University, China
+Read More
+Keynote 4:
+Rethinking Safety-Critical Systems: Risk, Resilience and AI in Disaster Management
+Professor Chao Fang
+Head of the Department of Management Science
+Deputy Director of the Institute of Intelligent Decision-Making and Optimization
+Xi'an Jiaotong University, China
+Read More
+Topics of Interest
+Application of Artificial Intelligence, Machine Learning, and Deep Learning-based Techniques
+Large Language Models-based Applications
+Requirements, Architecture, and Design
+Measurement, Estimation, and Prediction
+Modeling and Optimization
+Analysis, Simulation, and Validation
+Formalization and Verification
+Prognostics and Health Management
+Testing and Quality Assurance
+Fault Tolerance and Diagnosis
+Process Improvement and Maintenance
+Redundancy and Performance Evaluation
+Data-Driven Techniques
+Benchmark and Tools
+Industrial Applications and Empirical Studies
+Sponsor
+Technical Sponsor
+Organizer
+Conference Patrons
+Contact Us
+ISSSR Secretariat
+ISSSR 2026
+Home
+Submission
+Best Paper
+Series
+Tracks
+Regular & Short Papers
+Workshops
+Industry Track
+Fast Abstracts
+Conference Proceedings
+Attending
+Conference Venue
+Hotel Reservation
+Committee
+Organizing Committee
+Program Committee
+Steering Committee
+Sponsor
+Technical Sponsor
+Organizer
+Conference Patrons
+Copyright © ISSSR Conference 2026 All rights reserved.

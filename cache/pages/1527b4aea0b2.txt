@@ -1,0 +1,57 @@
+Important Dates
+|
+Abstract Submission | ~~October 2 nd , 2026~~ → October 16 th , 2026
+Full Paper Submission | ~~October 9 th , 2026~~ → October 23 rd , 2026
+Author Notification | December 11 th , 2026
+Camera-Ready | January 15 th , 2027
+All dates refer to AoE time (Anywhere on Earth).
+22nd European Dependable Computing Conference
+6-9 April 2027
+Trondheim, Norway
+Call for Papers
+Overview
+In a rapidly changing world where technology is constantly evolving, new paradigms like in-memory, quantum or edge computing and pervasive AI deployment appear on the research frontier. Dependable and secure adoption of these new technologies in computer-based systems we rely on for our everyday lives – from embedded systems e.g. in the automotive domain to large-scale systems – poses challenges for both research and industry.
+The European Dependable Computing Conference (EDCC) is a pivotal event in the domain of dependable and secure computing systems. It serves as a unique forum for researchers and practitioners to present and discuss their latest research results on theory, techniques, systems, and tools for the design, validation, operation and evaluation of dependable and secure computing systems.
+In addition to original research papers, EDCC welcomes contributions on dependability and security in practice and their application to industrial domains. The conference also provides a natural meeting place for ongoing dependability and security projects to present their state of advancement and innovative results.
+The conference program will be enriched by workshops, a student forum, fast abstracts and posters tracks, offering an ideal venue for exchanging ideas and networking.
+The conference proceedings will be published by Springer in the Lecture Notes in Computer Science (LNCS) series and will be indexed by major publication databases.
+Topics
+The conference covers a broad perspective on dependability and security, which includes, but is not limited to:
+Hardware and software architecture of dependable and/or secure systems
+Dependability and security modelling, evaluation, benchmarking, metrics and tools
+Safety-critical systems design and analysis
+Systems leveraging synergies between dependability and security
+Artificial Intelligence including LLMs for dependability and security
+Fault-tolerant networks, protocols, and systems
+Time-sensitive networks and ultra-reliable low-latency communication
+Mixed-criticality systems design and evaluation
+Testing and validation methods
+Artificial Intelligence systems including LLMs
+Cyber-physical systems, e.g. smart grids, intelligent vehicles, (Industrial) Internet of Things
+Cloud, fog, and edge computing systems
+Data analytics application
+Databases and distributed ledgers (including blockchains)
+Data protection and data privacy
+Submission Link
+https://edcc2027.hotcrp.com
+Paper Categories
+The conference invites submissions in the following categories:
+Regular papers (up to 14 pages) solicited on theory, techniques, systems, and tools for designing, validating, operating and evaluating dependable and secure computing systems, covering any fault model, from traditional hardware and software faults to accidental and malicious human interactions.
+Practical experience reports (up to 10 pages) dedicated to dependability and security in practice, applying tools and techniques to new challenging problems or domains.
+Industry papers (up to 10 pages) directly related to industrial use cases, applicability and scalability issues of recent techniques, novel technological challenges, and novel applications of practical aspects of dependability. Most of the authors must be affiliated with the industry. Papers will undergo the regular review process but with a high emphasis on their practical aspects and insights into industrial applications.
+Short papers (up to 6 pages) describing preliminary research work (position papers) or a description outlining the design or implementation of a tool or the prototyping of an operational system. Short papers will be published in the companion proceedings, still published by Springer, in the CCIS series, and indexed by publication databases .
+Scientific literature reviews are out of scope for EDCC.
+References do not count towards the page limit , for papers submitted to any category. After a paper’s acceptance, the authors will be allowed one more page (still excluding references) to address the reviewers’ comments.
+Author Information
+The conference considers papers in all areas of dependability and security. In a single-blind review process, submissions will be judged on originality, significance, correctness, and impact. Papers in all four categories will be refereed and — if accepted — included in the EDCC 2027 proceedings. At least one author of every accepted paper is expected to register at the Regular rate by the author registration deadline and present the work in person.
+Submitted papers must be written in English and adhere to the Springer single-column proceedings format (paper size A4). The submission category must be clearly stated on the first page. Pages must be numbered. Templates and further details can be found at https://link.springer.com/series/558/information-for-authors-and-editors .
+All contributions must be electronically submitted through HotCRP: https://edcc2027.hotcrp.com
+Distinguished Papers
+Three papers among those accepted will be awarded a distinction and presented in a dedicated session during the conference. Full research papers and practical experience reports are eligible for the distinction.
+Technical Program Committee
+For the full list of members in the EDCC 2027 TPC, please visit the Committees page.
+Contact
+Horst Schirmeier — TU Dresden, Germany
+Technical Program Committee Chair
+edcc2027-pc@idi.ntnu.no
+Copyright 2026. All rights reserved.

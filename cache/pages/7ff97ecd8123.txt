@@ -1,0 +1,131 @@
+Call for Papers The 53rd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2027 will be held at Graz University of Technology in Graz, Austria, from 1 to 3 September 2027. Scope The Euromicro Conference Series on Software Engineering and Advanced Applications (SEAA) is a long-standing international forum for researchers, practitioners, and students to present and discuss the latest innovations, trends, experiences, and concerns in the field of Software Engineering and Advanced Applications in information technology for software-intensive systems. |
+Accepted papers will appear in Springer’s Lecture Notes in Computer Science (LNCS) series on SpringerLink . The series is indexed in major bibliographic databases. |
+Important Dates
+Abstract submission deadline: 4 April 2027
+Full paper submission deadline: 11 April 2027
+Notification of acceptance: 23 May 2027
+Camera-ready papers: 6 June 2027
+Recent Posts
+2027 DSD/SEAA Conference Call for Papers announced!
+Annual DSD/SEAA 2026 Conferences have been successfully completed!
+DSD/SEAA 2026 Works in Progress Proceedings – Journal Edition is now available!
+DSD/SEAA 2026 Conference Day 1
+DSD/SEAA 2026 Conference has officially started!
+Archives
+December 2026
+September 2026
+August 2026
+March 2026
+November 2025
+September 2025
+August 2025
+July 2025
+April 2025
+February 2025
+December 2024
+November 2024
+September 2024
+August 2024
+July 2024
+June 2024
+May 2024
+April 2024
+February 2024
+December 2023
+November 2023
+February 2023
+Categories
+Conference News
+About
+DSD 2027
+SEAA 2027
+Keynotes
+WiP Proceedings
+Venue
+Sponsors
+Contact
+2026 Speakers
+Important dates
+Program
+Registration
+SEAA 2026 Program
+Proceedings
+Venue and transportation
+Registration
+Call for Papers
+Venue and transportation
+Registration
+Keynotes 2025
+Call for Papers
+Committees
+Registration
+Program
+Industrial 2024
+Keynotes 2024
+Venue and travel
+Call for Papers
+Registration
+Program
+Venue and travel
+Indexing
+DSD/SEAA 2023
+SEAA 2027
+53rd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2027
+Tracks and Organizers
+CPS: Cyber-Physical Systems
+S. Mubeen, V. Klös
+Aims at gathering ideas, challenges, and solutions related to the design, engineering and quality assurance of modern cyber-physical systems.
+DAIDE: Data and AI Driven Engineering
+H. Holmström Olsson, J. Bosch
+Invites novel contributions on engineering data- and AI-driven systems, and on using data and AI to advance software engineering, in all relevant application domains.
+ECT: Emerging Computing Technologies: Engineering the Next Generation of Software Systems
+C. Diniz, V. Lenarduzzi, M. Mock
+Invites researchers and practitioners to investigate the technologies, architectures, engineering methods, and empirical evidence shaping the next generation of software systems.
+EXTRA: Explainable and Trustworthy Applications
+K. Tuma, G. Recupito, G. Giordano, F. Palomba
+Provides a dedicated venue for contributions addressing the foundations, design, development, and operation of trustworthy and responsible software systems.
+KKIO: Practical Aspects of Software Engineering
+S. Ernst, M. R. Wróbel, M. Kucharski, M. Staron
+Continues the KKIO Software Engineering Conference organized by the Polish Information Processing Society on practical aspects of software engineering.
+MDEML: Model-Driven Engineering and Agentic Modeling
+B. Wiesmayr, K. Feichtinger, S. Plambeck
+Aims at gathering ideas, challenges, and solutions related to model-driven engineering and modeling languages and their co-evolution.
+SM: Software Management: Measurement, Peopleware, and Innovation
+O. Demirors, C. Gravino, V. Pontillo
+Welcomes researchers, practitioners and educators to propose innovative ideas, methodologies, trends, and experiences within diverse boundaries of software management.
+SMSE: Systematic Literature Reviews and Mapping Studies in Software Engineering
+S. Swift, M. Arzoky
+Encourages researchers and practitioners to identify, analyze and interpret available evidence about interesting questions within software engineering.
+SPPI: Software Process and Product Improvement
+S. Biffl, R. Rabiser, D. Winkler
+Provides a venue to share innovations and experiences to increase both the quality of the software systems and the productivity of software development.
+STREAM: Software Analytics: Mining Software Open Datasets and Repositories
+E. M. Arvanitou, S. Bibi
+Welcomes innovative methods, tools, empirical studies, and industrial experiences within software analytics, especially on data-driven software engineering.
+GSS: Governance and Sovereignty in Hardware and Software Systems
+K. Borowa, M. Esposito, M. Traiola, L. Zaourar
+New! First joint DSD and SEAA track. Seeks contributions that advance the understanding, specification, implementation, assessment, and preservation of governance and sovereignty in hardware and software systems.
+Submission Guidelines
+Submit your abstract by 4 April 2027 and your full paper by 11 April 2027 through EasyChair.
+https://easychair.org/my/conference?conf=seaa2027
+Springer provides LNCS instructions and templates for Word and LaTeX for authors preparing their manuscripts.
+For submission queries, email dsd-seaa@iti.tugraz.at .
+Conference Publication
+Journal Publication
+We plan to invite authors of selected papers to submit extended versions of their work to the ISI-indexed Euromicro/Elsevier Journal of Systems and Software (JSS).
+Impact Factor 3.8, CiteScore 10.1.
+Venue information
+Graz University of Technology (TU Graz), Campus Inffeldgasse
+Inffeldgasse 25, 8010 Graz, Austria. Venue and travel information
+Organizers
+General Chairs
+Marcel Baunach (Graz University of Technology, Austria)
+Tobias Scheipel (Graz University of Technology, Austria)
+Program Chairs
+Andrea Janes (Vorarlberg University of Applied Sciences, Austria)
+Romina Spalazzese (Malmö University, Sweden)
+More Information
+For further information, contact dsd-seaa@iti.tugraz.at .
+https://dsd-seaa.com/seaa2027/
+Search for:
+Stay Tuned

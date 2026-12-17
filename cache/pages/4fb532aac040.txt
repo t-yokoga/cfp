@@ -1,0 +1,169 @@
+Important Dates
+When | Track | What
+Fri 12 Jun 2026 | VibeX | Workshop Date
+Fri 12 Jun 2026 | SSE-26 Workshop on Software Security Engineering | Workshop Date
+Fri 12 Jun 2026 | LEARNER | Workshop date
+Fri 12 Jun 2026 | EQUISA | Workshop Date
+Fri 12 Jun 2026 | Gamify | Workshop date
+Fri 12 Jun 2026 | Prompt-SE | Workshop Date
+Sat 30 May 2026 | Doctoral Symposium | Authors Notification Deadline
+Sun 24 May 2026 | Doctoral Symposium | Second-round submission deadline
+Thu 30 Apr 2026 | LEARNER | Camera-ready deadline
+Thu 30 Apr 2026 | EQUISA | Early registration deadline for authors
+Thu 30 Apr 2026 | EQUISA | Camera-ready due
+Thu 30 Apr 2026 | SSE-26 Workshop on Software Security Engineering | Camera ready
+Thu 30 Apr 2026 | Gamify | Camera Ready Deadline
+Thu 30 Apr 2026 | Gamify | Early Registration Deadline
+Thu 30 Apr 2026 | Industry Papers | Camera Ready Deadline
+Thu 30 Apr 2026 | Posters and Vision | Camera Ready Deadline
+Thu 30 Apr 2026 | Tutorials | Camera Ready Deadline
+Thu 30 Apr 2026 | Short Papers and Emerging Results | Camera Ready Deadline
+Thu 30 Apr 2026 | Doctoral Symposium | Camera Ready Deadline
+Thu 30 Apr 2026 | AI Models / Data | Camera Ready Deadline
+Thu 30 Apr 2026 | Workshops | Workshop Camera Ready Deadline
+Thu 30 Apr 2026 | Prompt-SE | Camera-ready deadline
+Thu 30 Apr 2026 | Reproducibility and Negative Results | Camera Ready Deadline
+Thu 30 Apr 2026 | VibeX | Early Registration Deadline
+Thu 30 Apr 2026 | VibeX | Workshop Camera Ready Deadline
+Thu 30 Apr 2026 | Research Papers | Early Registration Deadline
+Thu 30 Apr 2026 | Research Papers | Camera Ready Deadline
+Fri 24 Apr 2026 | LEARNER | Early registration deadline
+Fri 24 Apr 2026 | Prompt-SE | Early registration
+Mon 20 Apr 2026 | E-QSE | Papers camera-ready
+Fri 10 Apr 2026 | Industry Papers | Notification Deadline
+Tue 7 Apr 2026 | EQUISA | Notification to Authors
+Mon 6 Apr 2026 | LEARNER | Review notification
+Mon 6 Apr 2026 | SSE-26 Workshop on Software Security Engineering | Notification to Authors
+Mon 6 Apr 2026 | Gamify | Notification Deadline
+Mon 6 Apr 2026 | E-QSE | Papers notification
+Mon 6 Apr 2026 | Tutorials | Notification Deadline
+Mon 6 Apr 2026 | Doctoral Symposium | Notification Deadline
+Mon 6 Apr 2026 | Posters and Vision | Notification Deadline
+Mon 6 Apr 2026 | Short Papers and Emerging Results | Notification Deadline
+Mon 6 Apr 2026 | Journal First | Notification Deadline
+Mon 6 Apr 2026 | AI Models / Data | Notification Deadline
+Mon 6 Apr 2026 | Workshops | Workshop Paper Notification Deadline
+Mon 6 Apr 2026 | Prompt-SE | Notification
+Mon 6 Apr 2026 | Reproducibility and Negative Results | Notification Deadline
+Mon 6 Apr 2026 | VibeX | Workshop Paper Notification Deadline
+Fri 20 Mar 2026 | Gamify | Paper Submission Deadline (updated)
+Fri 13 Mar 2026 | Research Papers | Notification Deadline
+Thu 12 Mar 2026 | EQUISA | Submission Deadline
+Mon 9 Mar 2026 | SSE-26 Workshop on Software Security Engineering | Submission Deadline
+Mon 9 Mar 2026 | E-QSE | Paper submission
+Mon 9 Mar 2026 | Prompt-SE | Paper submission deadline
+Sun 8 Mar 2026 | LEARNER | Paper submission (extended)
+Sun 8 Mar 2026 | VibeX | Workshop Paper Submission Deadline
+Fri 6 Mar 2026 | Journal First | Submission Deadline
+Mon 2 Mar 2026 | Tutorials | Submission Deadline
+Mon 2 Mar 2026 | Doctoral Symposium | Submission Deadline
+Mon 2 Mar 2026 | Short Papers and Emerging Results | Submission Deadline
+Mon 2 Mar 2026 | Industry Papers | Submission Deadline
+Mon 2 Mar 2026 | Posters and Vision | Submission Deadline
+Mon 2 Mar 2026 | AI Models / Data | Submission Deadline
+Mon 2 Mar 2026 | Workshops | Workshop Paper Submission Deadline
+Mon 2 Mar 2026 | Reproducibility and Negative Results | Submission Deadline
+Mon 23 Feb 2026 | Industry Papers | Abstract Submission Deadline
+Mon 23 Feb 2026 | Short Papers and Emerging Results | Abstract Submission Deadline
+Mon 23 Feb 2026 | Reproducibility and Negative Results | Abstract Submission Deadline
+Fri 23 Jan 2026 | Research Papers | Submission Deadline
+Fri 16 Jan 2026 | Research Papers | Abstract Submission Deadline
+Thu 11 Dec 2025 | Workshops | Workshop Proposal Notification Deadline
+Tue 2 Dec 2025 | Workshops | Workshop Proposal Deadline
+x Thu 17 Dec 05:45
+Tue 9 - Fri 12 June 2026 Glasgow, United Kingdom
+Toggle navigation
+Venue: Glasgow, Scotland
+Registration
+Visa Information
+Attendance Policy
+Accommodation
+Transportation
+Things to do
+EASE Program
+Your Program
+Keynotes
+Tue 9 Jun
+Wed 10 Jun
+Thu 11 Jun
+Fri 12 Jun
+EASE 2026
+Research Papers
+Short Papers and Emerging Results
+Industry Papers
+Posters and Vision
+Journal First
+Doctoral Symposium
+AI Models / Data
+Reproducibility and Negative Results
+Workshops
+Tutorials
+Most Influential Paper Awards
+Workshops
+E-QSE Empirical Studies for Quantum SE (Cancelled)
+EQUISA Assessment of Intelligent SW Assistants
+Gamify Gamification in Development + V & V
+LEARNER Evaluation in SE Education and Training
+Prompt-SE Empirical Prompt Engineering for SE
+SSE-26
+SSE-26 Workshop on Software Security Engineering
+VibeX Vibe Coding and Vibe Researching
+EASE 2026 Committees
+Organizing Committee
+Steering Committee
+Track Committees
+Research Papers
+Short Papers and Emerging Results
+Industry Papers
+Posters and Vision
+Journal First
+Doctoral Symposium
+AI Models / Data
+Reproducibility and Negative Results
+Workshops
+Tutorials
+Most Influential Paper Awards
+Contributors
+People Index
+Workshops
+Organizing Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Proceedings Chair
+Program Committee
+Publicity and Web Chair
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Organizing Committee
+Program Committee
+Search
+Series
+EASE 2027
+EASE 2026
+EASE 2025
+EASE 2024
+EASE 2023
+EASE 2022
+EASE 2021
+EASE 2020
+EASE 2019
+EASE 2018
+EASE 2017
+EASE 2017
+EASE 2015
+EASE 2014
+EASE 2013
+EASE 2012
+Sign in
+Sign up
+EASE 2026
+contact form
+Tracks
+Workshops
+Attending
+Sign Up

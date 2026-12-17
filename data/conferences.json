@@ -1,0 +1,3722 @@
+{
+  "editions": [
+    {
+      "acronym": "APSEC",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Mon 13 Jul 2026 | Technical Track | ⁠Abstract Submission Deadline (Optional):",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/apsec-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-07-13T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "Mon 14 Sep 2026 | Technical Track | Author Notification",
+          "precision": "date",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/apsec-2026",
+          "value": "2026-09-14"
+        },
+        "paper": {
+          "evidence": "Mon 20 Jul 2026 | Technical Track | Full Paper Submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/apsec-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-07-20T23:59:59-12:00"
+        }
+      },
+      "full_name": "Asia-Pacific Software Engineering Conference",
+      "id": "apsec-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": "Sheraton Bali Kuta Resort, Bali, Indonesia",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "apsec",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/apsec-2026",
+        "home": "https://conf.researchr.org/dates/apsec-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "ASE",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE/ACM International Conference on Automated Software Engineering",
+      "id": "ase-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ase",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/ase-2026",
+        "home": "https://conf.researchr.org/dates/ase-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "ASE",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Thu 4 Mar 2027 | Research Papers | Abstract submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/ase-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-03-04T23:59:59-12:00"
+        },
+        "notification": null,
+        "paper": {
+          "evidence": "Wed 10 Mar 2027 | Research Papers | Paper submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/ase-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-03-10T23:59:59-12:00"
+        }
+      },
+      "full_name": "IEEE/ACM International Conference on Automated Software Engineering",
+      "id": "ase-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": "El Paso Convention Center",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ase",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/ase-2027",
+        "home": "https://conf.researchr.org/dates/ase-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "ATVA",
+      "categories": [
+        "FM"
+      ],
+      "conference_dates": {
+        "end": "2026-12-04",
+        "evidence": "Tue 1 - Fri 4 Dec 2026 | ATVA Research Papers | Main conference",
+        "source": "researchr",
+        "source_url": "https://conf.researchr.org/dates/aplas-atva-2026",
+        "start": "2026-12-01"
+      },
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "International Symposium on Automated Technology for Verification and Analysis",
+      "id": "atva-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          }
+        ]
+      },
+      "place": "The Hong Kong University of Science and Technology",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "atva",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/aplas-atva-2026",
+        "home": "https://conf.researchr.org/dates/aplas-atva-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "CAV",
+      "categories": [
+        "FM"
+      ],
+      "conference_dates": {
+        "end": "2026-07-29",
+        "evidence": "Main Conference: July 26-29, 2026",
+        "source": "generic",
+        "source_url": "https://conferences.i-cav.org/2026/cfp/",
+        "start": "2026-07-26"
+      },
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": {
+          "evidence": "Author Notification: April 17, 2026",
+          "precision": "date",
+          "source": "generic",
+          "source_url": "https://conferences.i-cav.org/2026/cfp/",
+          "value": "2026-04-17"
+        },
+        "paper": null
+      },
+      "full_name": "International Conference on Computer Aided Verification",
+      "id": "cav-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "notification": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": []
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "cav",
+      "urls": {
+        "cfp": "https://conferences.i-cav.org/2026/cfp/",
+        "home": "https://conferences.i-cav.org/2026/cfp/"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "CAV",
+      "categories": [
+        "FM"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "International Conference on Computer Aided Verification",
+      "id": "cav-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "cav",
+      "urls": {
+        "cfp": "https://conferences.i-cav.org/2027/cfp/",
+        "home": "https://conferences.i-cav.org/2027/cfp/"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "COMPSAC",
+      "categories": [
+        "SE",
+        "OTHER"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": {
+          "evidence": "Symposium Paper Acceptance Notification: 12 April 2026",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://ieeecompsac.computer.org/2026/",
+          "value": "2026-04-12"
+        },
+        "paper": {
+          "evidence": "Extended: 20 February 2026",
+          "precision": "datetime",
+          "source": "llm",
+          "source_url": "https://ieeecompsac.computer.org/2026/",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-02-20T23:59:59-12:00"
+        }
+      },
+      "full_name": "IEEE International Conference on Computers, Software, and Applications",
+      "id": "compsac-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "llm"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          }
+        ]
+      },
+      "place": "Madrid, Spain",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "compsac",
+      "urls": {
+        "cfp": "https://ieeecompsac.computer.org/2026/",
+        "home": "https://ieeecompsac.computer.org/2026/"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "COMPSAC",
+      "categories": [
+        "SE",
+        "OTHER"
+      ],
+      "conference_dates": {
+        "end": "2027-07-16",
+        "evidence": "Conference dates: 13 – 16 July, 2027 | Tokyo, Japan",
+        "source": "generic",
+        "source_url": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
+        "start": "2027-07-13"
+      },
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE International Conference on Computers, Software, and Applications",
+      "id": "compsac-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "llm"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": "Tokyo, Japan",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "compsac",
+      "urls": {
+        "cfp": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
+        "home": "https://www.computer.org/conferences/cfp-ieee-compsac-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "COMPSAC",
+      "categories": [
+        "SE",
+        "OTHER"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": {
+          "evidence": "Paper submission: April 7, 2022",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ieeecompsac.computer.org/important-dates/",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2022-04-07T23:59:59-12:00"
+        }
+      },
+      "full_name": "IEEE International Conference on Computers, Software, and Applications",
+      "id": "compsac-2028",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "paper": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "OUT_OF_RANGE",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "締切が想定する期間の外にある"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "compsac",
+      "urls": {
+        "cfp": "https://ieeecompsac.computer.org/important-dates/",
+        "home": "https://ieeecompsac.computer.org/2028/"
+      },
+      "year": 2028
+    },
+    {
+      "acronym": "DSA",
+      "categories": [
+        "DEP"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "International Conference on Dependable Systems and Their Applications",
+      "id": "dsa-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "llm"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          }
+        ]
+      },
+      "place": "Xiamen, China",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "dsa",
+      "urls": {
+        "cfp": "https://dsa26.techconf.org/",
+        "home": "https://dsa26.techconf.org/"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "DSA",
+      "categories": [
+        "DEP"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "International Conference on Dependable Systems and Their Applications",
+      "id": "dsa-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "llm"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          }
+        ]
+      },
+      "place": "Istanbul, Turkey",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "dsa",
+      "urls": {
+        "cfp": "https://dsa27.techconf.org/",
+        "home": "https://dsa27.techconf.org/"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "DSN",
+      "categories": [
+        "DEP",
+        "SYS",
+        "SEC"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE/IFIP International Conference on Dependable Systems and Networks",
+      "id": "dsn-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "dsn",
+      "urls": {
+        "cfp": "https://dsn2027-berlin.github.io/",
+        "home": "https://dsn2027-berlin.github.io/"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "EASE",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Fri 16 Jan 2026 | Research Papers | Abstract Submission Deadline",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/ease-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-01-16T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "Fri 13 Mar 2026 | Research Papers | Notification Deadline",
+          "precision": "date",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/ease-2026",
+          "value": "2026-03-13"
+        },
+        "paper": {
+          "evidence": "Fri 23 Jan 2026 | Research Papers | Submission Deadline",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/ease-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-01-23T23:59:59-12:00"
+        }
+      },
+      "full_name": "International Conference on Evaluation and Assessment in Software Engineering",
+      "id": "ease-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": "Glasgow, Scotland",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ease",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/ease-2026",
+        "home": "https://conf.researchr.org/dates/ease-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "EASE",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Fri 15 Jan 2027 | Research Papers | Abstract Submission deadline",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/ease-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-01-15T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "Fri 12 Mar 2027 | Research Papers | Notification",
+          "precision": "date",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/ease-2027",
+          "value": "2027-03-12"
+        },
+        "paper": {
+          "evidence": "Fri 22 Jan 2027 | Research Papers | Submission deadline",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/ease-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-01-22T23:59:59-12:00"
+        }
+      },
+      "full_name": "International Conference on Evaluation and Assessment in Software Engineering",
+      "id": "ease-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": "Hanoi, Vietnam",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ease",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/ease-2027",
+        "home": "https://conf.researchr.org/dates/ease-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "EDCC",
+      "categories": [
+        "DEP"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "European Dependable Computing Conference",
+      "id": "edcc-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "YEAR_AMBIGUOUS",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "年が書かれていない日付の年を決められなかった"
+          },
+          {
+            "code": "YEAR_AMBIGUOUS",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "年が書かれていない日付の年を決められなかった"
+          },
+          {
+            "code": "YEAR_AMBIGUOUS",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "年が書かれていない日付の年を決められなかった"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "edcc",
+      "urls": {
+        "cfp": "https://edcc2027.idi.ntnu.no/",
+        "home": "https://edcc2027.idi.ntnu.no/"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "ESEM",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": {
+          "evidence": "Tue 14 Jul 2026 | ESEM - Technical Track | Notification",
+          "precision": "date",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/eseiw-2026",
+          "value": "2026-07-14"
+        },
+        "paper": null
+      },
+      "full_name": "ACM/IEEE International Symposium on Empirical Software Engineering and Measurement",
+      "id": "esem-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": []
+      },
+      "place": "Science Congress Center Munich",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "esem",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/eseiw-2026",
+        "home": "https://conf.researchr.org/dates/eseiw-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "ESEM",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM/IEEE International Symposium on Empirical Software Engineering and Measurement",
+      "id": "esem-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": "NH Collection Torino Santo Stefano",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "esem",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/eseiw-2027",
+        "home": "https://conf.researchr.org/dates/eseiw-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "FM",
+      "categories": [
+        "FM"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Tue 25 Nov 2025 | Research Track | Abstract Submission (OPTIONAL)",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/fm-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2025-11-25T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "Fri 6 Feb 2026 | Research Track | Notification",
+          "precision": "date",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/fm-2026",
+          "value": "2026-02-06"
+        },
+        "paper": {
+          "evidence": "Tue 2 Dec 2025 | Research Track | Full Paper Submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/fm-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2025-12-02T23:59:59-12:00"
+        }
+      },
+      "full_name": "International Symposium on Formal Methods",
+      "id": "fm-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": "Hitotsubashi Hall",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fm",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/fm-2026",
+        "home": "https://conf.researchr.org/dates/fm-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "FM",
+      "categories": [
+        "FM"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "International Symposium on Formal Methods",
+      "id": "fm-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fm",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/fm-2027",
+        "home": "https://conf.researchr.org/dates/fm-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "FSE",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Thu 4 Sep 2025 | Research Papers | Paper abstract submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/fse-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2025-09-04T23:59:59-12:00"
+        },
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM International Conference on the Foundations of Software Engineering",
+      "id": "fse-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fse",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/fse-2026",
+        "home": "https://conf.researchr.org/dates/fse-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "FSE",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM International Conference on the Foundations of Software Engineering",
+      "id": "fse-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          }
+        ]
+      },
+      "place": "Shenzhen, China",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fse",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/fse-2027",
+        "home": "https://conf.researchr.org/dates/fse-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "FSE",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM International Conference on the Foundations of Software Engineering",
+      "id": "fse-2028",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fse",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/fse-2028",
+        "home": "https://conf.researchr.org/dates/fse-2028"
+      },
+      "year": 2028
+    },
+    {
+      "acronym": "ICFEM",
+      "categories": [
+        "FM",
+        "SE"
+      ],
+      "conference_dates": {
+        "end": "2026-11-20",
+        "evidence": "Conference dates: November 17–20, 2026",
+        "source": "generic",
+        "source_url": "https://icfem2026.github.io/",
+        "start": "2026-11-17"
+      },
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": {
+          "evidence": "Acceptance notification: August 8, 2026",
+          "precision": "date",
+          "source": "generic",
+          "source_url": "https://icfem2026.github.io/",
+          "value": "2026-08-08"
+        },
+        "paper": null
+      },
+      "full_name": "International Conference on Formal Engineering Methods",
+      "id": "icfem-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "notification": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": []
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "icfem",
+      "urls": {
+        "cfp": "https://icfem2026.github.io/",
+        "home": "https://icfem2026.github.io/"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "ICSE",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE/ACM International Conference on Software Engineering",
+      "id": "icse-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "icse",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/icse-2026",
+        "home": "https://conf.researchr.org/dates/icse-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "ICSE",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE/ACM International Conference on Software Engineering",
+      "id": "icse-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          }
+        ]
+      },
+      "place": "The Convention Centre Dublin (CCD)",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "icse",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/icse-2027",
+        "home": "https://conf.researchr.org/dates/icse-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "ICSE",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE/ACM International Conference on Software Engineering",
+      "id": "icse-2028",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": "Hilton Waikoloa Village",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "icse",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/icse-2028",
+        "home": "https://conf.researchr.org/dates/icse-2028"
+      },
+      "year": 2028
+    },
+    {
+      "acronym": "ICST",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": {
+          "evidence": "Fri 20 Feb 2026 | Research Papers | Author notification",
+          "precision": "date",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/icst-2026",
+          "value": "2026-02-20"
+        },
+        "paper": {
+          "evidence": "Mon 22 Dec 2025 | Research Papers | Full paper submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/icst-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2025-12-22T23:59:59-12:00"
+        }
+      },
+      "full_name": "IEEE International Conference on Software Testing, Verification and Validation",
+      "id": "icst-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": "Daejeon Convention Center (DCC)",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "icst",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/icst-2026",
+        "home": "https://conf.researchr.org/dates/icst-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "ICST",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": {
+          "evidence": "Mon 2 Nov 2026 | Research Papers | Submission Deadline",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/icst-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-11-02T23:59:59-12:00"
+        }
+      },
+      "full_name": "IEEE International Conference on Software Testing, Verification and Validation",
+      "id": "icst-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "paper": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "icst",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/icst-2027",
+        "home": "https://conf.researchr.org/dates/icst-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "ISSRE",
+      "categories": [
+        "SE",
+        "DEP"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Fri 9 Apr 2027 | Research Track | Abstract Submission Deadline",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/issre-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-04-09T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "Fri 9 Jul 2027 | Research Track | Notification to Authors",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/issre-2027",
+          "value": "2027-07-09"
+        },
+        "paper": {
+          "evidence": "Fri 16 Apr 2027 | Research Track | Paper Submission Deadline",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/issre-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-04-16T23:59:59-12:00"
+        }
+      },
+      "full_name": "IEEE International Symposium on Software Reliability Engineering",
+      "id": "issre-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "llm",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          }
+        ]
+      },
+      "place": "Galaxy Macau",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "issre",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/issre-2027",
+        "home": "https://conf.researchr.org/dates/issre-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "ISSSR",
+      "categories": [
+        "DEP",
+        "SEC"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "International Symposium on System Security, Safety, and Reliability",
+      "id": "isssr-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "isssr",
+      "urls": {
+        "cfp": "https://isssr26.techconf.org/",
+        "home": "https://isssr26.techconf.org/"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "ISSSR",
+      "categories": [
+        "DEP",
+        "SEC"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "International Symposium on System Security, Safety, and Reliability",
+      "id": "isssr-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "isssr",
+      "urls": {
+        "cfp": "https://isssr27.techconf.org/",
+        "home": "https://isssr27.techconf.org/"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "ISSTA",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": {
+          "evidence": "Thu 16 Apr 2026 | Research papers | Initial Notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/issta-2026",
+          "value": "2026-04-16"
+        },
+        "paper": {
+          "evidence": "Thu 29 Jan 2026 | Research papers | Paper submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/issta-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-01-29T23:59:59-12:00"
+        }
+      },
+      "full_name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
+      "id": "issta-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "llm",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          }
+        ]
+      },
+      "place": "Oakland, California, United States",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "issta",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/issta-2026",
+        "home": "https://conf.researchr.org/dates/issta-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "ISSTA",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Fri 8 Jan 2027 | Research Papers | Mandatory Abstract submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/issta-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-01-08T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "Thu 17 Jun 2027 | Research Papers | Final Notification",
+          "precision": "date",
+          "source": "llm",
+          "source_url": "https://conf.researchr.org/dates/issta-2027",
+          "value": "2027-06-17"
+        },
+        "paper": {
+          "evidence": "Mon 11 Jan 2027 | Research Papers | Full paper submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/issta-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-01-11T23:59:59-12:00"
+        }
+      },
+      "full_name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
+      "id": "issta-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "llm",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
+          }
+        ]
+      },
+      "place": "Singapore",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "issta",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/issta-2027",
+        "home": "https://conf.researchr.org/dates/issta-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "MODELS",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Fri 20 Mar 2026 | Research Papers | Abstract Submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/models-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-03-20T23:59:59-12:00"
+        },
+        "notification": null,
+        "paper": {
+          "evidence": "Fri 27 Mar 2026 | Research Papers | Paper Submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/models-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2026-03-27T23:59:59-12:00"
+        }
+      },
+      "full_name": "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems",
+      "id": "models-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": "Melia Costa del Sol",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "models",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/models-2026",
+        "home": "https://conf.researchr.org/dates/models-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "MODELS",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Fri 12 Mar 2027 | Research Papers | Abstract Submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/models-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-03-12T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "Fri 11 Jun 2027 | Research Papers | Author notification",
+          "precision": "date",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/models-2027",
+          "value": "2027-06-11"
+        },
+        "paper": {
+          "evidence": "Fri 19 Mar 2027 | Research Papers | Paper Submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/models-2027",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-03-19T23:59:59-12:00"
+        }
+      },
+      "full_name": "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems",
+      "id": "models-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": "Danubius Hotel Helia",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "models",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/models-2027",
+        "home": "https://conf.researchr.org/dates/models-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "POPL",
+      "categories": [
+        "PL"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Fri 10 Oct 2025 | PADL | Abstract submission",
+          "precision": "datetime",
+          "source": "researchr",
+          "source_url": "https://conf.researchr.org/dates/POPL-2026",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2025-10-10T23:59:59-12:00"
+        },
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "id": "popl-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "researchr"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": "le Couvent des Jacobins",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "popl",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/POPL-2026",
+        "home": "https://conf.researchr.org/dates/POPL-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "POPL",
+      "categories": [
+        "PL"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "id": "popl-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          }
+        ]
+      },
+      "place": "Hilton Mexico City Reforma",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "popl",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/POPL-2027",
+        "home": "https://conf.researchr.org/dates/POPL-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "PRDC",
+      "categories": [
+        "DEP"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": {
+          "evidence": "Paper Submission: ~~21 Aug~~ 17 Sept, 2026",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://prdc-symposium.org/2026/",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "AoE",
+          "value": "2026-09-17T23:59:59-12:00"
+        }
+      },
+      "full_name": "IEEE Pacific Rim International Symposium on Dependable Computing",
+      "id": "prdc-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "paper": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "prdc",
+      "urls": {
+        "cfp": "https://prdc-symposium.org/2026/",
+        "home": "https://prdc-symposium.org/2026/"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "PRDC",
+      "categories": [
+        "DEP"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE Pacific Rim International Symposium on Dependable Computing",
+      "id": "prdc-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "prdc",
+      "urls": {
+        "cfp": "https://prdc-symposium.org/2027/",
+        "home": "https://prdc-symposium.org/2027/"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "PRDC",
+      "categories": [
+        "DEP"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE Pacific Rim International Symposium on Dependable Computing",
+      "id": "prdc-2028",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "prdc",
+      "urls": {
+        "cfp": "https://prdc-symposium.org/2028/",
+        "home": "https://prdc-symposium.org/2028/"
+      },
+      "year": 2028
+    },
+    {
+      "acronym": "QRS",
+      "categories": [
+        "SE",
+        "DEP",
+        "SEC"
+      ],
+      "conference_dates": {
+        "end": "2026-07-22",
+        "evidence": "CSEE&T 2026 (The 38th International Conference on Software Engineering Education and Training) will be co-located at the same venue from July 20-22.",
+        "source": "generic",
+        "source_url": "https://qrs26.techconf.org/",
+        "start": "2026-07-20"
+      },
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE International Conference on Software Quality, Reliability and Security",
+      "id": "qrs-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "llm"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": "University of Florence, Italy",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "qrs",
+      "urls": {
+        "cfp": "https://qrs26.techconf.org/",
+        "home": "https://qrs26.techconf.org/"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "QRS",
+      "categories": [
+        "SE",
+        "DEP",
+        "SEC"
+      ],
+      "conference_dates": {
+        "end": "2027-07-22",
+        "evidence": "The 27th QRS conference will be held from July 20-22, 2027 in Paris, France.",
+        "source": "generic",
+        "source_url": "https://qrs27.techconf.org/",
+        "start": "2027-07-20"
+      },
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE International Conference on Software Quality, Reliability and Security",
+      "id": "qrs-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "llm"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": "Paris, France",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "qrs",
+      "urls": {
+        "cfp": "https://qrs27.techconf.org/",
+        "home": "https://qrs27.techconf.org/"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "SANER",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
+      "id": "saner-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          }
+        ]
+      },
+      "place": "The St. Raphael Resort – 5 *",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "saner",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/saner-2026",
+        "home": "https://conf.researchr.org/dates/saner-2026"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "SANER",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
+      "id": "saner-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          }
+        ]
+      },
+      "place": "Virginia Commonwealth University",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "saner",
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/saner-2027",
+        "home": "https://conf.researchr.org/dates/saner-2027"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "SEAA",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "Euromicro Conference on Software Engineering and Advanced Applications",
+      "id": "seaa-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "seaa",
+      "urls": {
+        "cfp": "https://dsd-seaa.com/seaa2026/",
+        "home": "https://dsd-seaa.com/seaa2026/"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "SEAA",
+      "categories": [
+        "SE"
+      ],
+      "conference_dates": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "Abstract submission deadline: 4 April 2027",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://dsd-seaa.com/seaa2027/",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-04-04T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "Notification of acceptance: 23 May 2027",
+          "precision": "date",
+          "source": "generic",
+          "source_url": "https://dsd-seaa.com/seaa2027/",
+          "value": "2027-05-23"
+        },
+        "paper": {
+          "evidence": "Full paper submission deadline: 11 April 2027",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://dsd-seaa.com/seaa2027/",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-04-11T23:59:59-12:00"
+        }
+      },
+      "full_name": "Euromicro Conference on Software Engineering and Advanced Applications",
+      "id": "seaa-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "TZ を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TZ_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "TZ を補った"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "seaa",
+      "urls": {
+        "cfp": "https://dsd-seaa.com/seaa2027/",
+        "home": "https://dsd-seaa.com/seaa2027/"
+      },
+      "year": 2027
+    },
+    {
+      "acronym": "TACAS",
+      "categories": [
+        "FM"
+      ],
+      "conference_dates": {
+        "end": "2026-04-16",
+        "evidence": "MAIN CONFERENCES (April 13–16, 2026)",
+        "source": "generic",
+        "source_url": "https://etaps.org/2026/cfp/",
+        "start": "2026-04-13"
+      },
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": {
+          "evidence": "Submission deadline for TACAS, FoSSaCS, FASE: October 16, 2025",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://etaps.org/2026/cfp/",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "AoE",
+          "value": "2025-10-16T23:59:59-12:00"
+        }
+      },
+      "full_name": "International Conference on Tools and Algorithms for the Construction and Analysis of Systems",
+      "id": "tacas-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "paper": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "tacas",
+      "urls": {
+        "cfp": "https://etaps.org/2026/cfp/",
+        "home": "https://etaps.org/2026/cfp"
+      },
+      "year": 2026
+    },
+    {
+      "acronym": "TACAS",
+      "categories": [
+        "FM"
+      ],
+      "conference_dates": {
+        "end": "2027-04-15",
+        "evidence": "MAIN CONFERENCES (April 12–15, 2027)",
+        "source": "generic",
+        "source_url": "https://etaps.org/2027/cfp/",
+        "start": "2027-04-12"
+      },
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": {
+          "evidence": "Notification | ESOP–round 1 Aug 6 | ESOP–round 2 Dec 22 | FoSSaCS Dec 22 | TACAS Dec 22 | iFS Dec 22",
+          "precision": "date",
+          "source": "generic",
+          "source_url": "https://etaps.org/2027/cfp/",
+          "value": "2026-12-22"
+        },
+        "paper": {
+          "evidence": "Submission | ESOP–round 1 May 28 | ESOP–round 2 Oct 15 | FoSSaCS Oct 15 | TACAS Oct 15 | iFS Oct 15",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://etaps.org/2027/cfp/",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "AoE",
+          "value": "2026-10-15T23:59:59-12:00"
+        }
+      },
+      "full_name": "International Conference on Tools and Algorithms for the Construction and Analysis of Systems",
+      "id": "tacas-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1
+        },
+        "last_changed": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "place": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "tacas",
+      "urls": {
+        "cfp": "https://etaps.org/2027/cfp/",
+        "home": "https://etaps.org/2027/cfp"
+      },
+      "year": 2027
+    }
+  ],
+  "generated_at": "2026-12-17T04:43:26.464116+00:00",
+  "schema_version": 4
+}

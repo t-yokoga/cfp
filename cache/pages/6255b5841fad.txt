@@ -1,0 +1,115 @@
+Key Dates
+Symposium Paper submission:
+Extended: 20 February 2026 ~~31 January 2026~~
+Symposium Paper Acceptance Notification:
+12 April 2026
+Workshop & special session papers due:
+Extended: 30 April 2026 ~~15 April 2026~~
+Workshop & special session papers notification:
+10 May 2026 (extended)
+Camera Ready Paper submission:
+30 May 2026 (extended)
+IEEE.org
+Computer.org
+Technical Communities
+Home
+Registration
+Full Conference Program
+Call for Papers
+Information for Authors
+Paper Submission – EasyChair
+2026 Symposia and Workshops
+Keynote: Sorel Reisman
+Keynote: Dejan Milojicic
+Keynote: John L. Gustafson
+Keynote: Claudio Feijóo
+Keynote: Shinji Shimojo
+Keynote: Sheikh Iqbal Ahamed
+Modern Computing in 80 Years – Where We Came From and Where We Are Going
+AI Driven Applications Shaping the Future
+Legacies Symposium
+JC/CJ
+Research Projects Exhibition
+2nd IEEE Mentorium Workshop: Building Blocks for Early-Career Researchers (Mentorium 2026)
+Fast Abstracts
+Student Research Symposium (SRS 2026)
+Travel & Venue
+Committees
+Sponsors & Supporters
+Archive (2001 – 2025)
+Contact Us
+Home
+Registration
+Full Conference Program
+Call for Papers
+Information for Authors
+Paper Submission – EasyChair
+2026 Symposia and Workshops
+Keynote: Sorel Reisman
+Keynote: Dejan Milojicic
+Keynote: John L. Gustafson
+Keynote: Claudio Feijóo
+Keynote: Shinji Shimojo
+Keynote: Sheikh Iqbal Ahamed
+Modern Computing in 80 Years – Where We Came From and Where We Are Going
+AI Driven Applications Shaping the Future
+Legacies Symposium
+JC/CJ
+Research Projects Exhibition
+2nd IEEE Mentorium Workshop: Building Blocks for Early-Career Researchers (Mentorium 2026)
+Fast Abstracts
+Student Research Symposium (SRS 2026)
+Travel & Venue
+Committees
+Sponsors & Supporters
+Archive (2001 – 2025)
+Contact Us
+COMPSAC, the IEEE Computer Society’s flagship conference on Computers, Software, and Applications , has been a leading international forum for over 50 years. It brings together experts from academia, industry, and government to explore cutting-edge research, emerging challenges, and future trends in computing technologies.
+July 7-10, 2026 | Madrid, Spain
+CALL FOR PAPERS
+COMPSAC WIKI/FAQ
+COMPSAC 2026 is hosted at the Escuela Técnica Superior de Ingenieros de Caminos, Canales y Puertos (ETSI Caminos) , part of the Universidad Politécnica de Madrid. Founded in 1802, ETSI Caminos is one of Spain’s oldest and most prestigious engineering schools, recognized internationally for its contributions to engineering, technology, and scientific research. Located in Madrid’s Ciudad Universitaria district, the venue offers modern conference facilities in an academic setting that reflects more than two centuries of innovation, scholarship, and professional excellence. Its convenient location provides attendees with easy access to Madrid’s cultural landmarks, museums, restaurants, and public transportation network.
+Monday Evening: COMPSAC Welcome Reception
+The COMPSAC 2026 Welcome Reception will be held on Monday, July 6, beginning at 8:00 PM at the beautiful Pabellón de los Jardines de Cecilio Rodríguez , located within Madrid’s historic Retiro Park. This elegant venue, surrounded by landscaped gardens, fountains, and peacocks, provides a uniquely Madrid setting in which to begin the conference week.
+The reception offers attendees an opportunity to reconnect with colleagues, meet new members of the COMPSAC community, and enjoy an evening of conversation and networking in a relaxed atmosphere. We invite all conference participants to join us as we celebrate the opening of COMPSAC 2026 and welcome researchers, practitioners, educators, and students from around the world to Madrid.
+Wednesday Evening: COMPSAC Conference Banquet
+Join fellow COMPSAC 2026 attendees for an unforgettable evening at the conference banquet, to be held on Wednesday July 8, 2026, at the renowned La Masía de José Luis , one of Madrid’s premier event venues. Transportation buses will leave the conference venue at 7pm.
+Nestled within the historic Casa de Campo park in the heart of Madrid, La Masía de José Luis combines elegant Mediterranean-inspired architecture, beautiful gardens and terraces, and exceptional Spanish hospitality. The venue is widely recognized for its refined atmosphere, outstanding cuisine, and welcoming spaces designed to foster meaningful conversation and memorable experiences.
+The banquet will provide an opportunity for conference participants to relax after a full day of technical sessions, reconnect with colleagues, celebrate achievements, and strengthen professional relationships within the international computing community. Guests will enjoy a carefully curated dining experience featuring contemporary interpretations of traditional Spanish cuisine in a setting that reflects the culture, history, and hospitality of Madrid.
+Whether you are renewing longstanding collaborations or meeting new colleagues from around the world, the COMPSAC 2026 banquet promises to be one of the highlights of the conference experience. We look forward to welcoming you for an evening of networking, celebration, and fellowship in one of Madrid’s most distinctive venues.
+Announcements
+[July 9, 2026]: The winners of the Best Paper Awards were announced by the Program Chairs on Wednesday July 8 at the opening session at 11:00 am. Congratulations to all of the nominees!
+[July 5, 2026]: A number of changes have been made to the technical program. Please see the online web schedule for the most recent version, including:
+Dejan Milojicic keynote has been moved to Tuesday at 12:30 PM in Auditorium (Salón de Actos).
+Sheikh Iqbal Ahamed will give the Friday keynote on the Future of Compliance, 11:00 – 12:30 in the Auditorium (Salón de Actos).
+The HKN Induction Ceremony is scheduled for 12:45 PM on Wednesday in the Auditorium (Salón de Actos).
+All participants at COMPSAC 2026 are welcome to join the COMPSAC 2027 planning meeting on Thursday at 12:30 in the Auditorium (Salón de Actos).
+Online presentations are available for viewing here .
+[June 30, 2026]: The best paper award nominees are announced on the program page !
+[June 29, 2026]: A typo in the first pdf program listed the COMPSAC banquet on Thursday. The correct conference banquet date and time is Wednesday July 8 at 8pm ! Buses will depart from the conference venue starting at 7pm. We apologize for any confusion.
+[June 28, 2026]: Don’t forget to join the COMPSAC reception on Monday evening at the beautiful Pabellón de los Jardines de Cecilio Rodríguez , located within Madrid’s historic Retiro Park. Start time 8pm.
+[June 10, 2026]: The preliminary program with papers is posted.
+[February 10, 2026]: Due to requests from authors, we are extending the symposium paper submission deadline to February 20, 2026 .
+[January 29, 2026]: Due to requests from authors, we are extending the symposium paper submission deadline to February 10, 2026 .
+[December 17, 2025]: Authors may choose to publish their accepted papers as open access. For details, please refer to the Author Information page.
+[July 24, 2025]: COMP SAC 2025 : Harnessing the Power of Intelligent Systems: Shaping the Future was held in Toronto, Canada in July 2025, focusing on research and development of computing technologies for their eventual integration into all aspects of society. Visit the COMPSAC 2025 website or, read a review by 2025 Standing Committee chair Sorel Reisman .
+Important Information
+Authors are invited to submit original, unpublished research and industrial practice reports. Simultaneous submission to other venues is generally prohibited, except under COMPSAC 2026’s JC & CJ program. All submissions must adhere to IEEE Publishing Policies and will be vetted through the IEEE CrossCheck portal.
+Additional Links
+IEEE
+IEEE Computer Society
+archive
+COMPSAC 2025 – Toronto, Canada
+COMPSAC 2024 – Osaka, Japan
+COMPSAC 2023 – Torino, Italy
+POLICIES
+Privacy Policy
+Accessibility Statement
+IEEE Nondiscrimination Policy
+IEEE Event Code of Conduct
+CONNECT
+Facebook-f
+X-twitter
+Linkedin
+© 2026 IEEE – All rights reserved. Use of this website signifies your agreement to the IEEE Terms and Conditions .
+A public charity, IEEE is the world’s largest technical professional organization dedicated to advancing technology for the benefit of humanity.

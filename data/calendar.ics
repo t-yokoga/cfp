@@ -1,0 +1,537 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CFP//Conference deadlines//EN
+X-WR-CALNAME:CS Conference Deadlines
+BEGIN:VEVENT
+SUMMARY:[APSEC 2026] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20260714T115959Z
+DTSTAMP:20261217T044326Z
+UID:apsec-2026-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-07-13T23:59:59-12:00\nAoE\nMon 13 Jul 2026 | Technical Tr
+ ack | ⁠Abstract Submission Deadline (Optional):\nhttps://conf.researchr.
+ org/dates/apsec-2026\n時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[APSEC 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+DTSTAMP:20261217T044326Z
+UID:apsec-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-09-14\nMon 14 Sep 2026 | Technical Track | Author Notific
+ ation\nhttps://conf.researchr.org/dates/apsec-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[APSEC 2026] Paper deadline (AoE) (unconfirmed)
+DTSTART:20260721T115959Z
+DTSTAMP:20261217T044326Z
+UID:apsec-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-07-20T23:59:59-12:00\nAoE\nMon 20 Jul 2026 | Technical Tr
+ ack | Full Paper Submission\nhttps://conf.researchr.org/dates/apsec-2026\n
+ 時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ASE 2027] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20270305T115959Z
+DTSTAMP:20261217T044326Z
+UID:ase-2027-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-03-04T23:59:59-12:00\nAoE\nThu 4 Mar 2027 | Research Pape
+ rs | Abstract submission\nhttps://conf.researchr.org/dates/ase-2027\n時
+ 刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ASE 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20270311T115959Z
+DTSTAMP:20261217T044326Z
+UID:ase-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-03-10T23:59:59-12:00\nAoE\nWed 10 Mar 2027 | Research Pap
+ ers | Paper submission\nhttps://conf.researchr.org/dates/ase-2027\n時刻
+ 補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ATVA 2026] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261205
+DTSTAMP:20261217T044326Z
+UID:atva-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-12-01 – 2026-12-04\nTue 1 - Fri 4 Dec 2026 | ATVA Resea
+ rch Papers | Main conference\nhttps://conf.researchr.org/dates/aplas-atva-
+ 2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CAV 2026] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260730
+DTSTAMP:20261217T044326Z
+UID:cav-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-07-26 – 2026-07-29\nMain Conference: July 26-29\, 2026
+ \nhttps://conferences.i-cav.org/2026/cfp/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CAV 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+DTSTAMP:20261217T044326Z
+UID:cav-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-04-17\nAuthor Notification: April 17\, 2026\nhttps://conf
+ erences.i-cav.org/2026/cfp/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[COMPSAC 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+DTSTAMP:20261217T044326Z
+UID:compsac-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-04-12\nSymposium Paper Acceptance Notification: 12 April 
+ 2026\nhttps://ieeecompsac.computer.org/2026/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[COMPSAC 2026] Paper deadline (AoE) (unconfirmed)
+DTSTART:20260221T115959Z
+DTSTAMP:20261217T044326Z
+UID:compsac-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-02-20T23:59:59-12:00\nAoE\nExtended: 20 February 2026\nht
+ tps://ieeecompsac.computer.org/2026/\n時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[COMPSAC 2027] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270717
+DTSTAMP:20261217T044326Z
+UID:compsac-2027-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-07-13 – 2027-07-16\nConference dates: 13 – 16 July\, 
+ 2027 | Tokyo\, Japan\nhttps://www.computer.org/conferences/cfp-ieee-compsa
+ c-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[COMPSAC 2028] Paper deadline (AoE) (unconfirmed)
+DTSTART:20220408T115959Z
+DTSTAMP:20261217T044326Z
+UID:compsac-2028-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2022-04-07T23:59:59-12:00\nAoE\nPaper submission: April 7\, 20
+ 22\nhttps://ieeecompsac.computer.org/important-dates/\n時刻補完 23:59:
+ 59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EASE 2026] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20260117T115959Z
+DTSTAMP:20261217T044326Z
+UID:ease-2026-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-01-16T23:59:59-12:00\nAoE\nFri 16 Jan 2026 | Research Pap
+ ers | Abstract Submission Deadline\nhttps://conf.researchr.org/dates/ease-
+ 2026\n時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EASE 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+DTSTAMP:20261217T044326Z
+UID:ease-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-03-13\nFri 13 Mar 2026 | Research Papers | Notification D
+ eadline\nhttps://conf.researchr.org/dates/ease-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EASE 2026] Paper deadline (AoE) (unconfirmed)
+DTSTART:20260124T115959Z
+DTSTAMP:20261217T044326Z
+UID:ease-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-01-23T23:59:59-12:00\nAoE\nFri 23 Jan 2026 | Research Pap
+ ers | Submission Deadline\nhttps://conf.researchr.org/dates/ease-2026\n時
+ 刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EASE 2027] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20270116T115959Z
+DTSTAMP:20261217T044326Z
+UID:ease-2027-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-01-15T23:59:59-12:00\nAoE\nFri 15 Jan 2027 | Research Pap
+ ers | Abstract Submission deadline\nhttps://conf.researchr.org/dates/ease-
+ 2027\n時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EASE 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+DTSTAMP:20261217T044326Z
+UID:ease-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-03-12\nFri 12 Mar 2027 | Research Papers | Notification\n
+ https://conf.researchr.org/dates/ease-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EASE 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20270123T115959Z
+DTSTAMP:20261217T044326Z
+UID:ease-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-01-22T23:59:59-12:00\nAoE\nFri 22 Jan 2027 | Research Pap
+ ers | Submission deadline\nhttps://conf.researchr.org/dates/ease-2027\n時
+ 刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ESEM 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+DTSTAMP:20261217T044326Z
+UID:esem-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-07-14\nTue 14 Jul 2026 | ESEM - Technical Track | Notific
+ ation\nhttps://conf.researchr.org/dates/eseiw-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FM 2026] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20251126T115959Z
+DTSTAMP:20261217T044326Z
+UID:fm-2026-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2025-11-25T23:59:59-12:00\nAoE\nTue 25 Nov 2025 | Research Tra
+ ck | Abstract Submission (OPTIONAL)\nhttps://conf.researchr.org/dates/fm-2
+ 026\n時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FM 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
+DTSTAMP:20261217T044326Z
+UID:fm-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-02-06\nFri 6 Feb 2026 | Research Track | Notification\nht
+ tps://conf.researchr.org/dates/fm-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FM 2026] Paper deadline (AoE) (unconfirmed)
+DTSTART:20251203T115959Z
+DTSTAMP:20261217T044326Z
+UID:fm-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2025-12-02T23:59:59-12:00\nAoE\nTue 2 Dec 2025 | Research Trac
+ k | Full Paper Submission\nhttps://conf.researchr.org/dates/fm-2026\n時
+ 刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FSE 2026] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20250905T115959Z
+DTSTAMP:20261217T044326Z
+UID:fse-2026-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2025-09-04T23:59:59-12:00\nAoE\nThu 4 Sep 2025 | Research Pape
+ rs | Paper abstract submission\nhttps://conf.researchr.org/dates/fse-2026
+ \n時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ICFEM 2026] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261121
+DTSTAMP:20261217T044326Z
+UID:icfem-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-11-17 – 2026-11-20\nConference dates: November 17–20
+ \, 2026\nhttps://icfem2026.github.io/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ICFEM 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+DTSTAMP:20261217T044326Z
+UID:icfem-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-08-08\nAcceptance notification: August 8\, 2026\nhttps://
+ icfem2026.github.io/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ICST 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+DTSTAMP:20261217T044326Z
+UID:icst-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-02-20\nFri 20 Feb 2026 | Research Papers | Author notific
+ ation\nhttps://conf.researchr.org/dates/icst-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ICST 2026] Paper deadline (AoE) (unconfirmed)
+DTSTART:20251223T115959Z
+DTSTAMP:20261217T044326Z
+UID:icst-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2025-12-22T23:59:59-12:00\nAoE\nMon 22 Dec 2025 | Research Pap
+ ers | Full paper submission\nhttps://conf.researchr.org/dates/icst-2026\n
+ 時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ICST 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20261103T115959Z
+DTSTAMP:20261217T044326Z
+UID:icst-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-11-02T23:59:59-12:00\nAoE\nMon 2 Nov 2026 | Research Pape
+ rs | Submission Deadline\nhttps://conf.researchr.org/dates/icst-2027\n時
+ 刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ISSRE 2027] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20270410T115959Z
+DTSTAMP:20261217T044326Z
+UID:issre-2027-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-04-09T23:59:59-12:00\nAoE\nFri 9 Apr 2027 | Research Trac
+ k | Abstract Submission Deadline\nhttps://conf.researchr.org/dates/issre-2
+ 027\n時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ISSRE 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+DTSTAMP:20261217T044326Z
+UID:issre-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-07-09\nFri 9 Jul 2027 | Research Track | Notification to 
+ Authors\nhttps://conf.researchr.org/dates/issre-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ISSRE 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20270417T115959Z
+DTSTAMP:20261217T044326Z
+UID:issre-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-04-16T23:59:59-12:00\nAoE\nFri 16 Apr 2027 | Research Tra
+ ck | Paper Submission Deadline\nhttps://conf.researchr.org/dates/issre-202
+ 7\n時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ISSTA 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+DTSTAMP:20261217T044326Z
+UID:issta-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-04-16\nThu 16 Apr 2026 | Research papers | Initial Notifi
+ cation\nhttps://conf.researchr.org/dates/issta-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ISSTA 2026] Paper deadline (AoE) (unconfirmed)
+DTSTART:20260130T115959Z
+DTSTAMP:20261217T044326Z
+UID:issta-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-01-29T23:59:59-12:00\nAoE\nThu 29 Jan 2026 | Research pap
+ ers | Paper submission\nhttps://conf.researchr.org/dates/issta-2026\n時
+ 刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ISSTA 2027] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20270109T115959Z
+DTSTAMP:20261217T044326Z
+UID:issta-2027-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-01-08T23:59:59-12:00\nAoE\nFri 8 Jan 2027 | Research Pape
+ rs | Mandatory Abstract submission\nhttps://conf.researchr.org/dates/issta
+ -2027\n時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ISSTA 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+DTSTAMP:20261217T044326Z
+UID:issta-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-06-17\nThu 17 Jun 2027 | Research Papers | Final Notifica
+ tion\nhttps://conf.researchr.org/dates/issta-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ISSTA 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20270112T115959Z
+DTSTAMP:20261217T044326Z
+UID:issta-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-01-11T23:59:59-12:00\nAoE\nMon 11 Jan 2027 | Research Pap
+ ers | Full paper submission\nhttps://conf.researchr.org/dates/issta-2027\n
+ 時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MODELS 2026] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20260321T115959Z
+DTSTAMP:20261217T044326Z
+UID:models-2026-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-03-20T23:59:59-12:00\nAoE\nFri 20 Mar 2026 | Research Pap
+ ers | Abstract Submission\nhttps://conf.researchr.org/dates/models-2026\n
+ 時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MODELS 2026] Paper deadline (AoE) (unconfirmed)
+DTSTART:20260328T115959Z
+DTSTAMP:20261217T044326Z
+UID:models-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-03-27T23:59:59-12:00\nAoE\nFri 27 Mar 2026 | Research Pap
+ ers | Paper Submission\nhttps://conf.researchr.org/dates/models-2026\n時
+ 刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MODELS 2027] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20270313T115959Z
+DTSTAMP:20261217T044326Z
+UID:models-2027-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-03-12T23:59:59-12:00\nAoE\nFri 12 Mar 2027 | Research Pap
+ ers | Abstract Submission\nhttps://conf.researchr.org/dates/models-2027\n
+ 時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MODELS 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+DTSTAMP:20261217T044326Z
+UID:models-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-06-11\nFri 11 Jun 2027 | Research Papers | Author notific
+ ation\nhttps://conf.researchr.org/dates/models-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MODELS 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20270320T115959Z
+DTSTAMP:20261217T044326Z
+UID:models-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-03-19T23:59:59-12:00\nAoE\nFri 19 Mar 2027 | Research Pap
+ ers | Paper Submission\nhttps://conf.researchr.org/dates/models-2027\n時
+ 刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[POPL 2026] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20251011T115959Z
+DTSTAMP:20261217T044326Z
+UID:popl-2026-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2025-10-10T23:59:59-12:00\nAoE\nFri 10 Oct 2025 | PADL | Abstr
+ act submission\nhttps://conf.researchr.org/dates/POPL-2026\n時刻補完 2
+ 3:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PRDC 2026] Paper deadline (AoE) (unconfirmed)
+DTSTART:20260918T115959Z
+DTSTAMP:20261217T044326Z
+UID:prdc-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-09-17T23:59:59-12:00\nAoE\nPaper Submission: ~~21 Aug~~ 1
+ 7 Sept\, 2026\nhttps://prdc-symposium.org/2026/\n時刻補完 23:59:59
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[QRS 2026] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260723
+DTSTAMP:20261217T044326Z
+UID:qrs-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-07-20 – 2026-07-22\nCSEE&T 2026 (The 38th International
+  Conference on Software Engineering Education and Training) will be co-loc
+ ated at the same venue from July 20-22.\nhttps://qrs26.techconf.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[QRS 2027] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270723
+DTSTAMP:20261217T044326Z
+UID:qrs-2027-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-07-20 – 2027-07-22\nThe 27th QRS conference will be hel
+ d from July 20-22\, 2027 in Paris\, France.\nhttps://qrs27.techconf.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SEAA 2027] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20270405T115959Z
+DTSTAMP:20261217T044326Z
+UID:seaa-2027-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-04-04T23:59:59-12:00\nAoE\nAbstract submission deadline: 
+ 4 April 2027\nhttps://dsd-seaa.com/seaa2027/\n時刻補完 23:59:59\nTZ補
+ 完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SEAA 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+DTSTAMP:20261217T044326Z
+UID:seaa-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-05-23\nNotification of acceptance: 23 May 2027\nhttps://d
+ sd-seaa.com/seaa2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SEAA 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20270412T115959Z
+DTSTAMP:20261217T044326Z
+UID:seaa-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-04-11T23:59:59-12:00\nAoE\nFull paper submission deadline
+ : 11 April 2027\nhttps://dsd-seaa.com/seaa2027/\n時刻補完 23:59:59\nTZ
+ 補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[TACAS 2026] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260417
+DTSTAMP:20261217T044326Z
+UID:tacas-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-04-13 – 2026-04-16\nMAIN CONFERENCES (April 13–16\, 2
+ 026)\nhttps://etaps.org/2026/cfp/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[TACAS 2026] Paper deadline (AoE) (unconfirmed)
+DTSTART:20251017T115959Z
+DTSTAMP:20261217T044326Z
+UID:tacas-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2025-10-16T23:59:59-12:00\nAoE\nSubmission deadline for TACAS
+ \, FoSSaCS\, FASE: October 16\, 2025\nhttps://etaps.org/2026/cfp/\n時刻
+ 補完 23:59:59
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[TACAS 2027] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+DTSTAMP:20261217T044326Z
+UID:tacas-2027-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-04-12 – 2027-04-15\nMAIN CONFERENCES (April 12–15\, 2
+ 027)\nhttps://etaps.org/2027/cfp/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[TACAS 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+DTSTAMP:20261217T044326Z
+UID:tacas-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-12-22\nNotification | ESOP–round 1 Aug 6 | ESOP–round
+  2 Dec 22 | FoSSaCS Dec 22 | TACAS Dec 22 | iFS Dec 22\nhttps://etaps.org/
+ 2027/cfp/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[TACAS 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20261016T115959Z
+DTSTAMP:20261217T044326Z
+UID:tacas-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-10-15T23:59:59-12:00\nAoE\nSubmission | ESOP–round 1 Ma
+ y 28 | ESOP–round 2 Oct 15 | FoSSaCS Oct 15 | TACAS Oct 15 | iFS Oct 15
+ \nhttps://etaps.org/2027/cfp/\n時刻補完 23:59:59
+END:VEVENT
+END:VCALENDAR

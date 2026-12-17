@@ -1,0 +1,326 @@
+Important Dates
+When | Track | What
+Mon 28 Sep 2026 | MSR Registered Reports | Full paper (EMSE) submission
+Tue 30 Jun 2026 | Future of Software Engineering | Final vision report published
+Sat 18 Apr 2026 | LArc | Workshop Date
+Sat 18 Apr 2026 | GAS | Workshop
+Sat 18 Apr 2026 | SERP4IoT | Workshop
+Sat 18 Apr 2026 | EnCyCriS | Workshop
+Sat 18 Apr 2026 | SWEBOK | Summit date
+Sat 18 Apr 2026 | SVM | Workshop Day
+Sat 18 Apr 2026 | STATIC | Workshop
+Fri 17 Apr 2026 14:00 - 15:30 | Future of Software Engineering | Debrief and Panel on the Future of SE during ICSE
+Wed 15 Apr - Fri 17 Apr 2026 | Industry Challenge Track | Presentation of challenges and solutions at ICSE 2026
+Wed 15 Apr 2026 | Software Architecture BoF | BoF Session
+Mon 13 - Tue 14 Apr 2026 | AST | AST conference
+Mon 13 - Tue 14 Apr 2026 | CHASE Doctoral and Early Career Symposium (DECS) | Participate in CHASE conference
+Mon 13 - Tue 14 Apr 2026 | CHASE Voices of the Industry Track | Event dates
+Tue 14 Apr 2026 | Future of Software Engineering | Workshop
+Tue 14 Apr 2026 | New Faculty Symposium | Symposium Date
+Tue 14 Apr 2026 | Journal Ahead Workshop (JAWs) | Workshop Date
+Tue 14 Apr 2026 | UISE | Workshop Day
+Tue 14 Apr 2026 | School of Empirical Studies in SE | EEES 2026
+Tue 14 Apr 2026 | AGENT | Workshop Date
+Tue 14 Apr 2026 | ReCode | Workshop Day
+Tue 14 Apr 2026 | SERS | SERS workshop
+Mon 13 Apr - Tue 14 Apr 2026 | CHASE Lightning Talk Track | Participate in CHASE conference
+Mon 13 Apr 2026 | Designing | Workshop
+Mon 13 Apr 2026 | Journal Ahead Workshop (JAWs) | Workshop Date
+Mon 13 Apr 2026 | DeepTest | Workshop Day
+Mon 13 Apr 2026 | FTW | Workshop Date
+Mon 13 Apr 2026 | IWSiB | Workshop
+Mon 13 Apr 2026 | WSESE | Workshop
+Mon 13 Apr 2026 | BoatSE | Workshop
+Sun 12 Apr 2026 | DSE | Workshop Date
+Sun 12 Apr 2026 | RAIE | Workshop Day
+Sun 12 Apr 2026 | MSSiS | Workshop Day
+Sun 12 Apr 2026 | SEiGS | Workshop date
+Sun 12 Apr 2026 | NSE | Workshop Day
+Sun 12 Apr 2026 | AI-SQE | Workshop Date
+Sun 12 Apr 2026 | FinanSE | Workshop
+Sun 12 Apr 2026 | Q-SE | Workshop Day (Rio Time: UTC-3h)
+Sun 12 Apr 2026 | RAISE | Workshop
+Sun 12 Apr 2026 | WETSEB | Workshop date
+Sun 12 Apr 2026 | SESoS | Workshop date
+Wed 25 Mar - Thu 26 Mar 2026 | CHASE Doctoral and Early Career Symposium (DECS) | Virtual DECS sessions
+Wed 4 Mar 2026 | CHASE Doctoral and Early Career Symposium (DECS) | Final version of paper due
+Mon 2 Mar 2026 | CHASE Lightning Talk Track | Notification Date for Panelists
+Mon 2 Mar 2026 | Journal Ahead Workshop (JAWs) | Notification of acceptance and invitation to submit an extened version to eiter ACM TOSEM or IEEE TSE
+Mon 2 Mar 2026 | MSR Awards | Notification
+Fri 27 Feb 2026 | Brazilian SE Showcase | Poster File Submission
+Thu 26 Feb 2026 | MSR Registered Reports | Accepted RR submission
+Wed 25 Feb 2026 | Artifact Evaluation | Notifications
+Fri 20 Feb 2026 | MSR FOSS Award | Self-Nomination Closes
+Fri 16 Jan 12:00 - Thu 19 Feb 12:00 2026 | Artifact Evaluation | Review period (PC/authors discussion)
+Thu 19 Feb 2026 | CHASE Doctoral and Early Career Symposium (DECS) | Notification of acceptance
+Fri 6 Feb 2026 | MSR FOSS Award | Self-Nomination Opens
+Fri 6 Feb 2026 | CHASE Voices of the Industry Track | Notification to speakers
+Mon 2 Feb 2026 | CHASE Voices of the Industry Track | Submission deadline for talks and stories
+Sat 31 Jan 2026 | TechDebt Journal First | Acceptance Notification
+Sat 31 Jan 2026 | MSR Registered Reports | Stage 1 notification
+Fri 30 Jan 2026 | Student Volunteers | Acceptance Notification
+Fri 30 Jan 2026 | Brazilian SE Showcase | Notification of Acceptance
+Thu 29 Jan 2026 | CHASE Doctoral and Early Career Symposium (DECS) | Deadline for submissions
+Mon 26 Jan 2026 | SEAMS Research Track | Camera-ready (new and revised submissions)
+Mon 26 Jan 2026 | SEAMS Artifact Track | Camera-ready
+Mon 26 Jan 2026 | AI-SQE | Papers Camera Ready and Front Matter
+Mon 26 Jan 2026 | MSR Tutorials | Camera-ready version
+Mon 26 Jan 2026 | AST | Camera-Ready Deadline
+Mon 26 Jan 2026 | CAIN Research Track | Camera Ready
+Mon 26 Jan 2026 | CAIN Doctoral Symposium | Camera-Ready
+Mon 26 Jan 2026 | CAIN Journal-First Track | Conference Registration Deadline
+Mon 26 Jan 2026 | AGENT | Camera Ready
+Mon 26 Jan 2026 | ICPC Early Research Achievements (ERA) | Camera ready
+Mon 26 Jan 2026 | FORGE Research Papers | Camera‑ready Deadline
+Mon 26 Jan 2026 | CAIN Industry Track | Camera-Ready
+Mon 26 Jan 2026 | FinanSE | Camera Ready
+Mon 26 Jan 2026 | SEAMS Journal First Track | Camera-ready Submission
+Mon 26 Jan 2026 | NSE | Camera-ready Submission
+Mon 26 Jan 2026 | CAIN Posters | Camera-Ready
+Mon 26 Jan 2026 | Doctoral Symposium | Camera-ready copy of abstract due
+Mon 26 Jan 2026 | Workshops | Workshop Papers Camera Ready and Front Matter
+Mon 26 Jan 2026 | TechDebt Technical Papers | Camera Ready Deadline
+Mon 26 Jan 2026 | ICPC Research Track | Camera Ready
+Mon 26 Jan 2026 | FormaliSE Research Track | Camera ready deadline
+Mon 26 Jan 2026 | FTW | Camera Ready
+Mon 26 Jan 2026 | WSESE | Camera-ready deadline
+Mon 26 Jan 2026 | DSE | Camera Ready
+Mon 26 Jan 2026 | ReCode | Camera-Ready Submission
+Mon 26 Jan 2026 | BoatSE | Camera Ready
+Mon 26 Jan 2026 | SESoS | Camera-ready copies
+Mon 26 Jan 2026 | ICPC Replications and Negative Results (RENE) | Camera Ready
+Mon 26 Jan 2026 | MOBILESoft Research Track | Camera Ready Deadline
+Mon 26 Jan 2026 | SEAMS Community Debate | Camera Ready
+Mon 26 Jan 2026 | MSR Mining Challenge | Camera Ready [Papers]
+Mon 26 Jan 2026 | Posters | Poster Acceptance Notification
+Mon 26 Jan 2026 | Software Architecture BoF | Camera-ready deadline
+Mon 26 Jan 2026 | CHASE Research Track | Camera-ready submission
+Mon 26 Jan 2026 | Q-SE | Papers Camera Ready
+Mon 26 Jan 2026 | RAISE | Camera Ready
+Mon 26 Jan 2026 | GAS | Camera ready
+Mon 26 Jan 2026 | Designing | Camera ready
+Mon 26 Jan 2026 | STATIC | Camera Ready Deadline
+Mon 26 Jan 2026 | RAIE | Camera Ready
+Mon 26 Jan 2026 | IWSiB | Camera ready
+Mon 26 Jan 2026 | Future of Software Engineering | Camera ready position papers due
+Mon 26 Jan 2026 | DeepTest | Camera Ready
+Mon 26 Jan 2026 | SEiGS | Papers Camera Ready
+Mon 26 Jan 2026 | UISE | Camera Ready
+Mon 26 Jan 2026 | SVM | Camera Ready
+Mon 26 Jan 2026 | SERP4IoT | Camera ready
+Mon 26 Jan 2026 | LArc | Camera Ready
+Mon 26 Jan 2026 | MSSiS | Camera-ready Deadline
+Mon 26 Jan 2026 | MSR Technical Papers | Camera Ready Deadline
+Mon 26 Jan 2026 | SERS | Extended Abstracts Camera Ready
+Mon 26 Jan 2026 | EnCyCriS | Workshop Papers Camera Ready
+Mon 26 Jan 2026 23:59 | WETSEB | Camera Ready
+Sun 25 Jan 2026 | Journal Ahead Workshop (JAWs) | Extended Submission Deadline
+Fri 23 Jan 2026 | MSR Data and Tool Showcase Track | Camera Ready Deadline
+Fri 23 Jan 2026 | MSR Industry Track | Camera Ready Deadline
+Fri 23 Jan 2026 | FORGE Data and Benchmarking | Camera-Ready Deadline
+Fri 23 Jan 2026 | TechDebt Journal First | Submission deadline
+Fri 23 Jan 2026 | ICPC Tool Demonstration | Camera-Ready Deadline
+Fri 23 Jan 2026 | Brazilian SE Showcase | Submission Deadline
+Fri 23 Jan 2026 | ICPC Journal First | Notification
+Thu 22 Jan 2026 | TechDebt Industry Track | Notification for talks
+Wed 21 Jan 2026 | DeepTest | [Tool Competition] Results Notification
+Mon 19 Jan 2026 | MSR Mining Challenge | Author Notification [Papers]
+Mon 19 Jan 2026 | SWEBOK | Talk summary acceptance notification (TBD)
+Sun 18 Jan 2026 | ICPC Replications and Negative Results (RENE) | Author Notifications
+Sun 18 Jan 2026 | MO2RE | Submissions Due (dummy)
+Sun 18 Jan 2026 | Software Architecture BoF | Notification deadline
+Sun 18 Jan 2026 | Future of Software Engineering | Accept/reject decisions
+Fri 16 Jan 2026 | Journal Ahead Workshop (JAWs) | Submission deadline
+Fri 16 Jan 2026 | ICPC Journal First | Submission Deadline
+Fri 16 Jan 2026 | Research Track | Second Cycle: Camera-ready of accepted revised papers
+Fri 16 Jan 2026 | MSR Registered Reports | Response letter and revised report submission
+Thu 15 Jan 2026 | SEAMS Artifact Track | Notification Date
+Thu 15 Jan 2026 | Artifact Evaluation | Artifact submissions deadline
+Wed 14 Jan 2026 | Future of Software Engineering | Position papers due
+Mon 12 Jan 2026 | MSR Industry Track | Author Notification
+Mon 12 Jan 2026 | SEAMS Research Track | Decision on Revisions
+Mon 12 Jan 2026 | ICPC Early Research Achievements (ERA) | Author notification
+Mon 12 Jan 2026 | SEAMS Journal First Track | Notification of Acceptance
+Mon 12 Jan 2026 | SEAMS Community Debate | Notification of Acceptance of Community Debate Position
+Mon 12 Jan 2026 | ICPC Tool Demonstration | Author Notification Deadline
+Mon 12 Jan 2026 | MOBILESoft Research Track | Acceptance Notification
+Mon 12 Jan 2026 | New Ideas and Emerging Results (NIER) | Camera Ready
+Sat 10 Jan 2026 | FormaliSE Research Track | Artifact Notification
+Fri 9 Jan 2026 | Student Volunteers | Submission Deadline
+Fri 9 Jan 2026 | Software Architecture BoF | Submission deadline
+Thu 8 Jan 2026 | TechDebt Industry Track | Submission deadline for talks
+Thu 8 Jan 2026 | Artifact Evaluation | Artifact registration deadline
+Wed 7 Jan 2026 | MSR Technical Papers | Author Notification
+Mon 5 Jan 2026 | MSR Data and Tool Showcase Track | Acceptance Notification
+Mon 5 Jan 2026 | SEAMS Research Track | Submission of Revision
+Mon 5 Jan 2026 | CAIN Doctoral Symposium | Notifications
+Mon 5 Jan 2026 | CAIN Research Track | Notification
+Mon 5 Jan 2026 | CAIN Journal-First Track | Notifications
+Mon 5 Jan 2026 | FORGE Research Papers | Author Notification
+Mon 5 Jan 2026 | CAIN Industry Track | Notifications
+Mon 5 Jan 2026 | CAIN Posters | Notifications
+Mon 5 Jan 2026 | TechDebt Technical Papers | Acceptance Notification
+Mon 5 Jan 2026 | ICPC Research Track | Final Author Notification
+Mon 5 Jan 2026 | FormaliSE Research Track | Acceptance notification
+Mon 5 Jan 2026 | SEAMS Community Debate | Proposal for Community Debate Position
+Mon 5 Jan 2026 | AST | Notification of Acceptance
+Mon 5 Jan 2026 | SWEBOK | Talk summary submission due (TBD)
+Mon 5 Jan 2026 | Posters | Submission deadline
+Mon 5 Jan 2026 | CHASE Research Track | Notification
+Mon 5 Jan 2026 | SE In Practice (SEIP) | Author registration deadline
+Mon 5 Jan 2026 | SE In Practice (SEIP) | Camera Ready
+Mon 5 Jan 2026 | SE in Society (SEIS) | Camera Ready
+Mon 5 Jan 2026 | SRC - ACM Student Research Competition | Camera Ready
+Mon 5 Jan 2026 | Software Engineering Education and Training (SEET) | Camera Ready
+Mon 5 Jan 2026 | Demonstrations | Camera Ready
+Wed 31 Dec 2025 | DeepTest | [Tool Competition] Submission Deadline
+Fri 26 Dec 2025 | FORGE Data and Benchmarking | Author Notification
+Tue 23 Dec 2025 | MSR Tutorials | Author Notification
+Tue 23 Dec 2025 | MSR Mining Challenge | Paper Deadline [Papers]
+Tue 23 Dec 2025 | MSR Registered Reports | First feedback round
+Mon 22 Dec 2025 | Industry Challenge Track | Notification of Accepted Solution papers
+Mon 22 Dec 2025 23:59 | Workshops | Workshop Papers info to Workshop Chairs & Web Chairs
+Fri 19 Dec 2025 | MSR Tutorials | Proposal submission deadline
+Fri 19 Dec 2025 | School of Empirical Studies in SE | Acceptance Notification
+Fri 19 Dec 2025 | MSR Industry Track | Paper Deadline
+Fri 19 Dec 2025 | Research Track | Second Cycle: Final decision (of revised papers)
+Thu 18 Dec 2025 | MSR Mining Challenge | Abstract Deadline [Papers]
+Wed 17 Dec 2025 | SRC - ACM Student Research Competition | Acceptance Notification
+Mon 15 Dec 2025 | SEAMS Artifact Track | Submission Deadline
+Fri 12 Dec 2025 | ICPC Replications and Negative Results (RENE) | Paper Submission
+Mon 8 - Thu 11 Dec 2025 | MSR Technical Papers | Author Response Period
+Thu 11 Dec 2025 | SEAMS Journal First Track | Proposal Submission
+Wed 10 Dec 2025 | Journal-first Papers | Acceptance Notification
+Mon 8 Dec 2025 | AGENT | Notification
+Mon 8 Dec 2025 | NSE | Author Notification
+Mon 8 Dec 2025 | SESoS | Notification of acceptance
+Mon 8 Dec 2025 | ICPC Tool Demonstration | Paper Submission Deadline
+Mon 8 Dec 2025 | ReCode | Acceptance Notifications
+Mon 8 Dec 2025 | GAS | Acceptance notification
+Mon 8 Dec 2025 | IWSiB | Paper acceptance notification
+Mon 8 Dec 2025 | FTW | Acceptance Notification
+Mon 8 Dec 2025 | SVM | Acceptance Notification
+Mon 8 Dec 2025 | LArc | Acceptance Notification
+Mon 8 Dec 2025 23:59 | WETSEB | Acceptance Notification
+Mon 24 Nov - Mon 8 Dec 2025 | Workshops | Workshop Papers Acceptance Notification [CHECK EACH WORKSHOP PAGE]
+Sun 7 Dec 2025 | School of Empirical Studies in SE | Application Submission Deadline
+Fri 5 Dec 2025 | Student Mentoring Workshop (SMeW) | Second Round - submission deadline
+Fri 5 Dec 2025 | Doctoral Symposium | Notification of acceptance
+Thu 4 Dec 2025 | SEAMS Artifact Track | Abstract Deadline
+Wed 3 Dec 2025 | SEAMS Research Track | Notification Date
+Wed 3 Dec 2025 | RAIE | Notification
+Wed 3 Dec 2025 | SERS | Acceptance Notification
+Tue 2 Dec 2025 | MSSiS | Notification of Acceptance
+Mon 1 Dec 2025 | BoatSE | Author Notification
+Mon 1 Dec 2025 | ICPC Tool Demonstration | Abstract Submission
+Mon 1 Dec 2025 | SWEBOK | Extended abstract acceptance notification
+Mon 1 Dec 2025 | SE In Practice (SEIP) | SEIP Acceptance Notification
+Mon 1 Dec 2025 | STATIC | Paper Acceptance Notification
+Mon 1 Dec 2025 | SE in Society (SEIS) | Acceptance notification
+Mon 1 Dec 2025 | WSESE | Notification
+Mon 1 Dec 2025 | New Ideas and Emerging Results (NIER) | Acceptance Notification
+Mon 1 Dec 2025 | UISE | Notification
+Mon 1 Dec 2025 | Software Engineering Education and Training (SEET) | SEET Acceptance Notification
+Mon 1 Dec 2025 | Demonstrations | Acceptance Notification
+Sun 30 Nov 2025 | DeepTest | [Tool Competition] Registration Deadline
+Mon 24 - Fri 28 Nov 2025 | FormaliSE Research Track | Address technical problems (light review)
+Fri 28 Nov 2025 | DSE | Notification of acceptance
+Fri 28 Nov 2025 | Designing | Acceptance notification
+Fri 28 Nov 2025 | Research Track | Second Cycle: Camera-ready of directly accepted papers
+Fri 28 Nov 2025 | Research Track | First Cycle: Camera-ready of accepted revised papers
+Wed 26 Nov 2025 | SEiGS | Acceptance notification
+Tue 25 Nov 2025 | Tutorials and Technical Briefings | Tutorial and Technical Briefings Abstracts Camera Ready
+Mon 24 Nov 2025 | FinanSE | Author Notification
+Mon 24 Nov 2025 | Q-SE | Papers Acceptance Notification
+Mon 24 Nov 2025 | RAISE | Notification
+Mon 24 Nov 2025 | MSR Awards | Nominations Deadline
+Mon 24 Nov 2025 | DeepTest | Notification
+Mon 24 Nov 2025 | AI-SQE | Papers Acceptance Notification
+Mon 24 Nov 2025 | SERP4IoT | Acceptance notification
+Mon 24 Nov 2025 | EnCyCriS | Workshop Papers Acceptance Notification
+Sat 22 Nov 2025 | Future of Software Engineering | Survey results made public
+Sat 22 Nov 2025 | Future of Software Engineering | Main call for position papers
+Fri 21 Nov 2025 | FORGE Data and Benchmarking | Submission Deadline
+Fri 21 Nov 2025 | MSR Registered Reports | Initial report submission
+Tue 18 Nov 2025 | CAIN Journal-First Track | Submissions
+Tue 18 Nov 2025 | CAIN Doctoral Symposium | Submissions
+Tue 18 Nov 2025 | CAIN Industry Track | Submissions
+Tue 18 Nov 2025 | CAIN Posters | Submissions
+Mon 17 Nov 2025 | ICPC Early Research Achievements (ERA) | Paper submission
+Fri 14 Nov 2025 | Doctoral Symposium | Submission Deadline
+Fri 14 Nov 2025 | Industry Challenge Track | Submission of Solution Papers
+Fri 14 Nov 2025 | Research Track | Second Cycle: Revision due
+Fri 14 Nov 2025 | MSR Registered Reports | Abstract submission
+Fri 14 Nov 2025 | SRC - ACM Student Research Competition | Submissions Deadline
+Thu 13 Nov 2025 | SEAMS Community Debate | Notification of Acceptance for Community Debate
+Mon 10 Nov 2025 | MSR Data and Tool Showcase Track | Paper Deadline
+Mon 10 Nov 2025 | ICPC Early Research Achievements (ERA) | (optional) Abstract registration
+Mon 10 Nov 2025 | NSE | Submission Deadline (Extended)
+Mon 10 Nov 2025 | FTW | Submission Deadline
+Sun 9 Nov 2025 | AST | Submission Deadline
+Fri 7 Nov 2025 | AGENT | Submissions Due (Extednded)
+Thu 6 Nov 2025 | FormaliSE Research Track | Artifact Submission
+Thu 6 Nov 2025 | FormaliSE Research Track | Submission deadline
+Thu 6 Nov 2025 | SEAMS Community Debate | Proposal for Community Debate Submission
+Thu 6 Nov 2025 | MOBILESoft Research Track | Submission Deadline
+Wed 5 Nov 2025 | MSR Data and Tool Showcase Track | Abstract Deadline
+Wed 5 Nov 2025 | FORGE Research Papers | Submission Deadline
+Tue 4 Nov 2025 | RAIE | Submission Deadline
+Mon 3 Nov 2025 | SESoS | Paper submission
+Mon 3 Nov 2025 | DSE | Paper submission Deadline
+Mon 3 Nov 2025 | ReCode | Submission Deadline
+Mon 3 Nov 2025 | RAISE | Submission Deadline
+Mon 3 Nov 2025 | IWSiB | Paper submission
+Mon 3 Nov 2025 | SEiGS | Paper Submission Deadline
+Mon 3 Nov 2025 | SWEBOK | Extended abstract submission due (extended)
+Mon 3 Nov 2025 | LArc | Submission Deadline
+Mon 3 Nov 2025 23:59 | WETSEB | Submission deadline
+Mon 20 Oct - Mon 3 Nov 2025 | Workshops | Workshop Papers Submission Deadline for all Workshops [CHECK EACH WORKSHOP PAGE]
+Sun 2 Nov 2025 | SERP4IoT | Paper Submission Deadline
+Sun 2 Nov 2025 | MSSiS | Submission Deadline
+Sun 2 Nov 2025 | EnCyCriS | Workshop Papers Submission Deadline
+Fri 31 Oct 2025 | STATIC | Paper Submission Deadline
+Fri 31 Oct 2025 | UISE | Submission Due
+Mon 27 Oct 2025 | BoatSE | Submission Deadline
+Mon 27 Oct 2025 | Q-SE | Papers Submission Deadline
+Mon 27 Oct 2025 | Designing | Paper submission
+Mon 27 Oct 2025 | DeepTest | Submission Deadline
+Mon 27 Oct 2025 | WSESE | Submission Deadline
+Mon 27 Oct 2025 | SVM | Submission Deadline
+Sun 26 Oct 2025 | FinanSE | Submissions Due (extended)
+Sun 26 Oct 2025 | GAS | Paper submission
+Sat 25 Oct 2025 | Shadow PC | Release of shadow PC reviews to the authors
+Fri 24 Oct 2025 | SERS | Extended Abstracts Submission Deadline (extended)
+Thu 23 Oct 2025 | SEAMS Research Track | Submission Deadline
+Thu 23 Oct 2025 | CAIN Research Track | Paper Submission
+Thu 23 Oct 2025 | TechDebt Technical Papers | Submission Deadline
+Thu 23 Oct 2025 | ICPC Research Track | Paper Submission
+Thu 23 Oct 2025 | CHASE Research Track | Paper submission
+Thu 23 Oct 2025 | AI-SQE | Papers Submission Deadline
+Thu 23 Oct 2025 | MSR Technical Papers | Paper Deadline
+Tue 7 Oct - Tue 21 Oct 2025 | MSR Junior PC | MSR Review Tutorial
+Mon 20 Oct 2025 | Journal-first Papers | Submission Deadline
+Mon 20 Oct 2025 | Tutorials and Technical Briefings | Tutorial and Technical Briefings Acceptance Notification
+Mon 20 Oct 2025 | WSESE | Abstract Submission deadline (mandatory)
+Mon 20 Oct 2025 | MSR Technical Papers | Abstract Deadline
+Sun 19 Oct 2025 | ICPC Research Track | Abstract Submission
+Fri 17 Oct 2025 | Student Mentoring Workshop (SMeW) | First Round - submission deadline
+Fri 17 Oct 2025 | Research Track | First Cycle: Final decision (of revised papers)
+Fri 17 Oct 2025 | Research Track | Second Cycle: Notification
+Thu 16 Oct 2025 | TechDebt Technical Papers | Abstract Submission
+Thu 16 Oct 2025 | CAIN Research Track | Abstract (Mandatory; used for bidding)
+Thu 16 Oct 2025 | CHASE Research Track | Abstract submission
+Wed 15 Oct 2025 | Future of Software Engineering | Survey released, Discord opened
+Thu 9 Oct 2025 | Shadow PC | Phrase 3: Reviews due
+Wed 1 Oct 2025 | MSR Junior PC | Announcement of Junior PC Members
+Mon 29 Sep 2025 | SE In Practice (SEIP) | SEIP Submissions Deadline
+Mon 29 Sep 2025 | SE in Society (SEIS) | Submission Deadline
+Mon 29 Sep 2025 | Tutorials and Technical Briefings | Tutorial and Technical Briefings Proposals Submissions Deadline
+Mon 29 Sep 2025 | New Ideas and Emerging Results (NIER) | Submission Deadline
+Mon 29 Sep 2025 | Software Engineering Education and Training (SEET) | SEET Submissions Deadline
+Mon 29 Sep 2025 | Demonstrations | Submission Deadline
+Sat 27 Sep 2025 | Shadow PC | Peer reviews due
+Tue 23 Sep 2025 | Research Track | Second Cycle: Author response period (3 days)
+Thu 18 Sep 2025 | Shadow PC | Phase 2: Review due
+Mon 15 Sep 2025 | MSR Mining Challenge | Call for Challenge Papers Published [Challenge]
+Mon 15 Sep 2025

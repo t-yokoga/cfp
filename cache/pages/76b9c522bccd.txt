@@ -1,0 +1,195 @@
+IEEE Member Student | Student | IEEE Member | Regular
+US$ 835.00 | US$ 1005.00 | US$ 1190.00 | US$ 1430.00
+Register | Register | Register | Register
+IEEE Member Student | US$ 835.00 | Register
+Student | US$ 1005.00 | Register
+IEEE Member | US$ 1190.00 | Register
+Regular | US$ 1430.00 | Register
+Important Dates (AoE)
+Paper Submission: ~~21 Aug~~ 17 Sept, 2026
+Author Notification: ~~5 Oct~~ 12 Oct, 2026
+Camera-ready Version: ~~20 Oct~~ 29 Oct, 2026
+Doctoral Symposium Submission: 20 Nov, 2026
+Doctoral Symposium Notification: 25 Nov, 2026
+Home
+Scope
+Venue
+Program
+Call for Papers
+Affiliated Events
+Register
+Important Dates
+Committee
+PRDC 2026
+The 31 st IEEE Pacific Rim International Symposium on Dependable Computing
+2–5 December 2026, Hong Kong SAR
+Co-located with the Trusted AI Summit 2026
+Welcome to PRDC 2026
+The IEEE Pacific Rim International Symposium on Dependable Computing (PRDC) is a leading international forum for researchers, designers, developers, and users to present and discuss the latest advances in reliable and dependable computing. PRDC 2026 will be held in Hong Kong SAR from 2–4 December 2026.
+Scope and Topics
+Authors are invited to submit high-quality technical papers describing original and unpublished work on dependable computing. Topics of interest include, but are not limited to:
+Software and hardware reliability, resilience, safety, security, V&V
+Dependability measurement, modeling, evaluation, and tools
+Self-healing, self-protecting, and fault-tolerant systems
+Architecture and system design for dependability
+Prognostics in complex systems
+Reliability analysis of complex systems
+Fault-tolerant algorithms and protocols
+Cloud computing resiliency, security, and privacy
+Software defined network architectures and protocols
+Dependability issues in computing systems
+Emerging technologies
+Call for Papers
+Submissions should be made through the PRDC 2026 submission page, handled by the EasyChair conference system.
+Submissions must follow the IEEE double-column format, and all submissions will be reviewed through a peer review process.
+Page limits exclude references. Different tracks have different limits, as specified below.
+Main Track: Regular Papers are limited to 10 pages. Case Studies are limited to 6 pages.
+Industry Track: Regular Papers are limited to 6 pages. Position Papers are limited to 2 pages.
+Doctoral Symposium: Papers are limited to 6 pages.
+Access submission portal
+Doctoral Symposium Paper Submission
+The PRDC 2026 Doctoral Symposium provides a forum for graduate students to present and discuss their ongoing research in the areas of dependable and secure computing.
+It offers an opportunity to receive constructive feedback from experienced researchers, exchange ideas with peers, and explore future research directions.
+We welcome submissions from graduate students at different stages of their research, including early-stage research proposals and ongoing work with preliminary results.
+Outstanding submissions will be considered for the Best Doctoral Symposium Paper Award.
+Submissions to the Doctoral Symposium should include:
+Research title, author name and affiliation;
+Context and motivation;
+Problem statement and related work;
+Proposed solutions and current research efforts, their significance, methodology, results and analysis;
+Future work.
+The paper is limited to 6 pages and must follow the IEEE double-column format . The prepared paper should be submitted in PDF format via EasyChair.
+Authors of accepted submissions are expected to present their work at the symposium.
+Access Call for papers page
+Access submission portal
+Affiliated Events
+The 2 nd IEEE PRDC Workshop on AI Dependability (AID 2026)
+Registration
+Registration includes morning tea, networking lunch, and afternoon tea on each day and a conference banquet.
+Venue and Accommodation
+The 31 st IEEE Pacific Rim International Symposium on Dependable Computing (PRDC 2026) will take place in Hong Kong SAR.
+Alternative Accommodations
+Banquet
+Program
+Doctoral Symposium
+Keynote Speakers
+Shing-Chi Cheung is a Chair Professor of Computer Science and Engineering at the Hong Kong University of Science and Technology (HKUST), where he founded the CASTLE research group.
+His research focuses on software testing, analysis, fault diagnosis, program repair, and verification, with an emphasis on improving the reliability of intelligent software systems.
+His current interests include strengthening AI agents' assurance and effectiveness for software engineering through harness engineering, benchmarking, and rigorous evaluation.
+He received his bachelor’s degree from the University of Hong Kong and his PhD in Computing from Imperial College London.
+He serves as a Senior Associate Editor of ACM Transactions on Software Engineering and Methodology (TOSEM) and an Area Chair for the 2027 International Conference on Software Engineering (ICSE 2027).
+He is an IEEE Fellow and an ACM Distinguished Member.
+Title: Can Agentic AI Generate Proof Annotations?
+Abstract:
+Imagine an AI agent drafting a contract for an absolute-value function.
+A verifier confirms that the code satisfies it, yet the contract still permits a negative result.
+The proof succeeds; the promise is incomplete.
+This small example raises a larger question: can agentic AI generate useful contracts with proof annotations that are subject to formal verification?
+This talk examines the potential of using agents to construct proof annotations and revise them using checker feedback.
+Drawing on our experimental observations, we explore both practical gains and misleading signs of success.
+Reasoning and workflows that guide annotation generation and repair using verifier feedback can improve proof construction, but their benefits depend on the model, task, and budget.
+A verifier pass can overstate completion if the original task has changed, and a runnable model can still omit behavior that matters.
+We outline research opportunities to clarify requirements, validate generated specifications, and keep evidence useful as software evolves.
+The aim is to leverage AI-assisted verification to improve code quality.
+Date: 3 Dec, 2026.
+Marsha Chechik is a Professor in the Department of Computer Science at the University of Toronto, where she holds the Bell Canada University Labs Chair in Software Engineering.
+She was Chair of the department from 2019 to 2022 and Acting Dean of the Faculty of Information in 2022.
+Her research asks how we can justify trusting software.
+It spans formal methods, software specification and verification, safety assurance, and requirements engineering, with applications in automotive, robotics and healthcare systems.
+Her current work focuses on specification engineering and assurance for software that is built with, or contains, AI.
+She has authored over 250 papers.
+Professor Chechik is a Fellow of the ACM, of the Asia-Pacific Artificial Intelligence Association, and of Automated Software Engineering.
+She received the University of Toronto Dean's Research Excellence Award in 2025, and her group's assurance work received the International System Safety Society's Scientific Achievement Award in 2023.
+She is the elected Chair of ACM SIGSOFT (2024–2027), Co-Editor-in-Chief of Software and Systems Modeling, and an Associate Editor of Communications of the ACM.
+She was previously Associate Editor-in-Chief of IEEE Transactions on Software Engineering.
+She has been Program Committee Co-Chair of ICSE 2018, ESEC/FSE 2021, FM 2023 and MODELS 2024, and of the inaugural iFS 2027.
+Title: Working as Intended? Engineering intent for trustworthy AI-built software
+Abstract:
+AI-generated code can pass its tests and satisfy its specification, yet still fail to do what its stakeholders intended.
+The specification itself may be wrong, or leave out something important.
+As we automate more of software development, checking that code meets its specification is becoming easier.
+Establishing that we have the right specification still requires considerable human judgment.
+In practice, we rely on developers to understand the context, recognize what they do not know, and justify their decisions.
+We cannot assume that agents will exercise the same judgment.
+Running the code and fixing what we dislike helps, but only when it is safe and affordable to do so, and when the failures we need to find actually occur.
+In this talk, I discuss how established approaches to assurance can help.
+The dependable-systems community has long worked with explicit claims, assumptions and evidence, organized into arguments about a system.
+The challenge is to make this practical for everyday AI-built software.
+I call this intent engineering: helping people make what they want the software to do explicit enough to examine, justify and improve.
+I will illustrate these ideas with three examples from our work.
+AssureCode turns a developer’s prompt into a formal specification, a verified argument, and code supported by tests and proofs, identifying the questions that still require the developer’s judgment.
+SLEEC helps stakeholders write, check and review social, legal and ethical rules for robots and AI agents.
+Our work on LLM-generated plans and controllers uses probabilistic model checking to verify them before each execution.
+In each case, people remain responsible for deciding what the system should do.
+The tools help them assess those decisions and identify questions they have not yet resolved.
+Attractions
+Welcome to Hong Kong SAR, a vibrant international metropolis renowned for its dynamic blend of Eastern and Western cultures, world-class cuisine, iconic skyline, and rich heritage. As one of Asia's leading financial and cultural hubs, Hong Kong offers visitors experiences ranging from bustling street markets and historic temples to scenic peaks and outlying islands. Local attraction information will be posted when available.
+Official Sponsors
+PRDC 2026 offers an outstanding opportunity for sponsors to engage with leading researchers and practitioners in dependable computing, and to network with the international community working on reliable and secure systems.
+New sponsorships are welcome. Any organisation wishing to become an official sponsor may contact the sponsorship chair. Sponsorship details will be posted when available.
+Conference Organising Committee
+Steering Committee
+Dan Dongseong Kim (University of Queensland, Chair)
+Gernot Heiser (University of New South Wales)
+Yennun Huang (Academia Sinica)
+Nobuyasu Kanekawa (Hitachi Ltd.)
+Jin Song Dong (National University of Singapore)
+Karthik Pattabiraman (University of British Columbia)
+Gernot Heiser (University of New South Wales)
+Sy-Yen Kuo (National Taiwan University)
+Zhi Jin (Peking University)
+Jin Hong (University of Western Australia)
+Hyoungshick Kim (Sungkyunkwan University)
+Honorary Chairs
+Jin Song Dong (National University of Singapore)
+David Basin (ETH Zurich)
+General Chair
+Guangdong Bai (City University of Hong Kong)
+Finance Chair
+Zhe Hou (Griffith University)
+PC Co-chairs
+Xiaofei Xie (Singapore Management University)
+Kailong Wang (National University of Singapore)
+Stamatia Bibi (University of Western Macedonia)
+Publicity Co-chairs
+Ahmad Salehi Shahraki (La Trobe University)
+Hao Guan (Nankai University)
+Ibéria Medeiros (University of Lisboa)
+Seonghoon Jeong (Sookmyung Women’s University)
+Web Chair
+Hao Guan (Nankai University)
+Publication Chair
+Mengyao Ma (University of New South Wales)
+Doctoral Symposium Chair
+Chuan Yan (City University of Hong Kong)
+Program Committee
+Xiaofei Xie (Singapore Management University)
+Toshiaki Aoki (Japan Advanced Institute of Science and Technology)
+Lewis Tseng (University of Massachusetts Lowell)
+Kenji Kono (Keio University)
+Alex Orailoglu (University of California, San Diego)
+Huy Kang Kim (Korea University)
+Nobuyasu Kanekawa (Hitachi Ltd.)
+Masato Kitakami (Chiba University)
+Guanpeng Li (University of Florida)
+Tadashi Dohi (Hiroshima University)
+Jyh-haw Yeh (Boise State University)
+Fumio Machida (University of Tsukuba)
+Barbara Gallina (Mälardalen University)
+Hyunjae Kang (University of Queensland)
+Sungjae Hwang (Sungkyunkwan University)
+Katinka Wolter (Free University of Berlin)
+Hyunwoo Choi (Sungshin Women’s University)
+Valerio Schiavoni (University of Neuchâtel)
+Xiaolin Chang (Beijing Jiaotong University)
+Dan Dongseong Kim (University of Queensland)
+Tatsuhiro Tsuchiya (University of Osaka)
+Yiheng Xiong (Singapore Management University)
+Kenichi Kourai (Kyushu Institute of Technology)
+Sun-Yuan Hsieh (National Cheng Kung University)
+Byeongdo Hong (The Affiliated Institute of ETRI)
+Oliver Theel (Carl von Ossietzky University of Oldenburg)
+Zbigniew Kalbarczyk (University of Illinois Urbana-Champaign)
+Yufan Cai (National University of Singapore)
+Haiming Chen (Ningbo University)
+Luigi De Simone (Università degli Studi di Napoli Federico II)

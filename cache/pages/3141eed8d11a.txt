@@ -1,0 +1,220 @@
+| 10:30 - 11:00 | Coffee Break Catering at Communal area outside LTJ
+| | |
+| 11:00 - 12:30 | ATVA Spotlights of Verification - Session 2 ATVA Research Papers at LTJ Chair(s): Jieung Kim Yonsei University
+| | |
+| 11:00 15m Talk | | Verifying repeat-until-success protocols using automata ATVA Research Papers Yu-Fang Chen Academia Sinica , Jyun-Ao Lin National Taipei University of Technology , Jakub Havlík Brno University of Technology , Ondřej Lengál Brno University of Technology , Fang-Yi Lo Academia Sinica , Wei-Lun Tsai Academia Sinica , You-Jie Wu National Taipei University of Technology
+| 11:18 15m Talk | | String Diagrams for Probabilistic Computation: From Completeness to Verification ATVA Research Papers Robin Piedeleu University of Oxford , Mateo Torres-Ruiz University College London , Alexandra Silva Cornell University , Fabio Zanasi University College London
+| 11:36 15m Talk | | Verifying Quantum Programs: Quantum Markov Chains and Beyond ATVA Research Papers Ji Guan Institute of Software, Chinese Academy of Sciences
+| 11:54 15m Talk | | SuperDP: Differential Privacy Refutation via Supermartingales ATVA Research Papers Krishnendu Chatterjee IST Austria , Ehsan Kafshdar Goharshady IST Austria , Đorđe Žikelić Nanyang Technological University
+| 12:12 15m Talk | | Model Checking Matrix Product States Against Linear Chain Logic ATVA Research Papers Ming Xu East China Normal University , Yihao Chen East China Normal University, China , Ji Guan Institute of Software, Chinese Academy of Sciences
+| 12:30 - 14:00 | Lunch Catering at UniBistro and Bar
+| | |
+| 14:00 - 15:30 | ATVA Spotlights of Verification - Session 3 ATVA Research Papers at LTJ Chair(s): Ji Guan Institute of Software, Chinese Academy of Sciences
+| | |
+| 14:00 15m Talk | | Verifying the Rust Standard Library ATVA Research Papers Felipe R. Monteiro Amazon Link to publication DOI Pre-print Media Attached
+| 14:18 15m Talk | | Data-Aware and Scalable Sensitivity Analysis for Decision Tree Ensembles ATVA Research Papers Namrita Varshney IIT Bombay , Ashutosh Gupta , Arhaan Ahmad IIT Bombay , Tanay V. Tayal IIT Bombay , S. Akshay Indian Institute of Technology, Bombay, India
+| 14:36 15m Talk | | Verification of Competition-Level Algorithmic Programs with LLM ATVA Research Papers Lixiang Wang Shanghai Jiao Tong University , Xiwei Wu Shanghai Jiao Tong University , Zitong Ni Shanghai Jiao Tong University , Lihan Xie Shanghai Jiao Tong University , Shushu Wu Shanghai Jiao Tong University , Qinxiang Cao Shanghai Jiao Tong University
+| 14:54 15m Talk | | Complementing Emerson-Lei Elevator Automata ATVA Research Papers Ondrej Alexaj Brno University of Technology , Vojtěch Havlena Brno University of Technology , Ondřej Lengál Brno University of Technology , Yong Li Institute of Software, Chinese Academy of Sciences , Nicolas Mazzocchi Slovak University of Technology in Bratislava
+| 15:12 15m Talk | | Reachability-Based Formal Verification of Graph Neural Networks with Node and Edge Features ATVA Research Papers Anne M. Tumlin Vanderbilt University , Ben Wooding Vanderbilt University , Zhenxuan Shao Vanderbilt University , Diego Manzanas Lopez Vanderbilt University , Tyler Derr Vanderbilt University , Taylor T Johnson Vanderbilt University
+| 15:30 - 16:00 | Coffee Break Catering at Communal area outside LTJ
+| | |
+| 09:30 - 10:30 | Joint APLAS/ATVA Keynote APLAS Research Papers / ATVA Research Papers / Keynotes at LTB Chair(s): Bruno C. d. S. Oliveira University of Hong Kong
+| | |
+| 09:30 60m Keynote | | Relational Program Logics for Probabilistic and Quantum Computations Keynotes Gilles Barthe MPI-SP; IMDEA Software Institute
+| 10:30 - 11:00 | Coffee Break Catering at Communal area outside LTJ
+| | |
+| 11:00 - 12:30 | Automata ATVA Research Papers at LTB Chair(s): Benedikt Ahrens Delft University of Technology
+| | |
+| 11:00 30m Talk | | Prove: A Runtime Monitor of Linear Temporal Properties over Partial Order Executions ATVA Research Papers Moran Omer Bar Ilan University, Israel , Doron Peled Bar Ilan University , Borzoo Bonakdarpour Michigan State University , Anik Momtaz Michigan State University
+| 11:30 30m Talk | | The Emptiness Problem for Quantum Finite Automata with Classical States ATVA Research Papers Di-De Yen Academia Sinica , Patrick Totzke University of Liverpool , Yun Chen Tsai National Institute of Informatics, Japan , Jyun-Ao Lin National Taipei University of Technology
+| 12:00 30m Talk | | Universality of 1-Variable Automata is Decidable ATVA Research Papers Franziska Alber University of Regensburg , Philipp Rümmer University of Regensburg and Uppsala University
+| 12:30 - 14:00 | Lunch Catering at China Gardens
+| | |
+| 15:30 - 16:00 | Coffee Break Catering at Communal area outside LTJ
+| | |
+| 16:00 - 17:30 | Games and synthesis ATVA Research Papers at LTB Chair(s): Di Wang Peking University
+| | |
+| 16:00 30m Talk | | From Fixed to Reconfigurable Communication: Bisimulation-Based Distributed Realization ATVA Research Papers Yehia Abd Alrahman The University of Gothenburg and Chalmers University of Technology , Nir Piterman University of Gothenburg and Chalmers University of Technology
+| 16:30 30m Talk | | Towards Actionable Strategy Certificates in Stochastic Parity Games ATVA Research Papers Christel Baier TU Dresden, Germany , Diane Cauquil TU Dresden / ENS Paris-Saclay , Calvin Chau TU Dresden , Sascha Klüppelholz TU Dresden , Anne-Kathrin Schmuck Max Planck Institute for Software Systems
+| 09:30 - 10:30 | ATVA Keynote APLAS Research Papers / ATVA Research Papers / Keynotes at LTB Chair(s): Doron Peled Bar Ilan University
+| | |
+| 09:30 60m Keynote | | Shielded Reinforcement Learning for Safe and Optimal Cyber-Physical Systems Keynotes Kim Larsen Aalborg University
+| 09:30 - 10:30 | APLAS Keynote APLAS Research Papers / ATVA Research Papers / Keynotes at LTK Chair(s): Lionel Parreaux Hong Kong University of Science and Technology
+| | |
+| 09:30 60m Keynote | | Lean as a Multi-Modal Meta-Verifier Keynotes Ilya Sergey National University of Singapore
+| 10:30 - 11:00 | Coffee Break Catering at Communal area outside LTJ
+| | |
+| 11:00 - 12:30 | Probabilistic systems ATVA Research Papers at LTB Chair(s): Satoshi Kura Waseda University
+| | |
+| 11:00 30m Talk | | Extending PRCTL with conditional expected reward operators ATVA Research Papers Eshita Zaman Utah Valley University , Gianfranco Ciardo Iowa State University , Andrew S. Miner Iowa State University
+| 11:30 30m Talk | | Ragtimer 1.0: Rapid Rare-Event Partial State Space Construction for Stochastic VAS ATVA Research Papers Landon Taylor Utah State University , Joshua Jeppson Utah State University , Bingqing Hu Utah State University , Lukas Buecherl Utah State University , Zhen Zhang Utah State University
+| 12:00 30m Talk | | Supermartingale Certificates for Parametric MDPs ATVA Research Papers Kaushik Mallik IMDEA Software Institute , Đorđe Žikelić Nanyang Technological University
+| 12:30 - 14:00 | Lunch Catering at China Gardens
+| | |
+| 15:30 - 16:00 | Coffee Break Catering at Communal area outside LTJ
+| | |
+| 16:00 - 17:30 | Software I ATVA Research Papers at LTB Chair(s): Yehia Abd Alrahman The University of Gothenburg and Chalmers University of Technology
+| | |
+| 16:00 30m Talk | | Synthesizing Probabilistic Saturating Counters with Differentially Private Formal Guarantees ATVA Research Papers Zhiming Chi Institute of Software, Chinese Academy of Sciences , Lutan Zhao Institute of Information Engineering, CAS , Depeng Liu Institute of Software, Chinese Academy of Sciences , Yong Li Institute of Software, Chinese Academy of Sciences , Pengfei Yang Institute of Software at Chinese Academy of Sciences, China , Bow-Yaw Wang , Rui Hou Institute of Information Engineering, CAS , Cheng-Chao Huang Nanjing Institute of Software Technology, ISCAS , Andrea Turrini Institute of Software, Chinese Academy of Sciences , Lijun Zhang Institute of Software, Chinese Academy of Sciences , Naijun Zhan
+| 16:30 30m Talk | | SyOpt: Constrained Genetic Algorithm for Near-Optimal Resilient Routing Synthesis ATVA Research Papers Csaba Györgyi University of Vienna , Kim Larsen Aalborg University , Stefan Schmid TU Berlin, Germany , Jiri Srba Aalborg University
+| 18:00 - 21:00 | Banquet Catering at Hung Kee Seafood Restaurant
+| | |
+| 09:30 - 10:30 | ATVA Keynote APLAS Research Papers / ATVA Research Papers / Keynotes at LTB Chair(s): Lei Bu Nanjing University
+| | |
+| 09:30 60m Keynote | | Agentic Theorem Proving for Rigorous Real-Time System Design Keynotes Nan Guan City University of Hong Kong
+| 10:30 - 11:00 | Coffee Break Catering at Communal area outside LTJ
+| | |
+| 11:00 - 12:30 | Software II ATVA Research Papers at LTB Chair(s): Yu-Fang Chen Academia Sinica
+| | |
+| 11:00 30m Talk | | Bit-Precise CHC Satisfiability Using Theory-Modular Reasoning ATVA Research Papers Omer Rappoport Technion - Israel Institute of Technology , Orna Grumberg Technion – Israel Institute of Technology , Yakir Vizel Technion—Israel Institute of Technology
+| 11:30 30m Talk | | How Often Does Your Program Fail? Distinguished Paper ATVA Research Papers Arnab Ray Indian Statistical Institute , Aalok Thakkar Ashoka University
+| 12:00 30m Talk | | Spectral - Translating Specifications for Deductive Verification into LLVM-IR ATVA Research Papers Robert Mensing University of Twente , Marieke Huisman University of Twente
+| 12:30 - 14:00 | Lunch Catering at UniBistro and Bar
+| | |
+| 14:00 - 15:30 | Verifying ML models ATVA Research Papers at LTB Chair(s): Matthew L. Daggitt University of Western Australia
+| | |
+| 14:00 30m Talk | | NNV3: Expanding Neural Network Verification to New Architectures and Domains ATVA Research Papers Anne M. Tumlin Vanderbilt University , Samuel Sasaki Vanderbilt University , Ben Wooding Vanderbilt University , Diego Manzanas Lopez Vanderbilt University , Muhammad Usama Zubair The University of Texas at Dallas , Navid Hashemi Vanderbilt University , Hongchao Zhang Vanderbilt University , Waseem Abbas The University of Texas at Dallas , Ipek Oguz Vanderbilt University , Meiyi Ma Vanderbilt University , Taylor T Johnson Vanderbilt University
+| 14:30 30m Talk | | Verification of Dimension-Squeezed Neural Networks via Latent Quantization ATVA Research Papers Semaan Douglas Wehbe Stony Brook University , Andrew Mata Stony Brook University , Alireza Aghaei Stony Brook University , Stanley Bak Stony Brook University
+| 15:00 30m Talk | | Verifying Glitches in Decision Tree Ensembles Distinguished Paper ATVA Research Papers Satyankar Chandra IIT Bombay , Harsh Chaurasia IIT Bombay , Ashutosh Gupta Indian Institute of Technology Bombay , Kaushik Mallik IMDEA Software Institute , Shankaranarayanan Krishna IIT Bombay , Namrita Varshney IIT Bombay
+| 15:30 - 16:00 | Coffee Break Catering at Communal area outside LTJ
+| | |
+| 16:00 - 17:30 | Explainability ATVA Research Papers at LTB Chair(s): Lei Bu Nanjing University
+| | |
+| 16:00 30m Talk | | Neuron Activation-based Computation of Logical Explanations for Deep Neural Networks ATVA Research Papers Tomáš Kolárik University of Lugano , Faezeh Labbaf University of Lugano , Fabrizio Leopardi University of Lugano , Grigory Fedyukovich Florida State University , Michael Wand Dalle Molle Institute for Artificial Intelligence USI-SUPSI , Natasha Sharygina USI Lugano, Switzerland Link to publication DOI Pre-print
+| 16:30 30m Talk | | Sufficient Reasons and Explanations for Reactive Systems ATVA Research Papers Hadar Frenkel Bar Ilan University , Nadav Rutman Moshe Bar Ilan University
+| Title
+| Bit-Precise CHC Satisfiability Using Theory-Modular Reasoning ATVA Research Papers Omer Rappoport , Orna Grumberg , Yakir Vizel
+| Complementing Emerson-Lei Elevator Automata ATVA Research Papers Ondrej Alexaj , Vojtěch Havlena , Ondřej Lengál , Yong Li , Nicolas Mazzocchi
+| Data-Aware and Scalable Sensitivity Analysis for Decision Tree Ensembles ATVA Research Papers Namrita Varshney , Ashutosh Gupta , Arhaan Ahmad , Tanay V. Tayal , S. Akshay
+| Extending PRCTL with conditional expected reward operators ATVA Research Papers Eshita Zaman , Gianfranco Ciardo , Andrew S. Miner
+| From Fixed to Reconfigurable Communication: Bisimulation-Based Distributed Realization ATVA Research Papers Yehia Abd Alrahman , Nir Piterman
+| How Often Does Your Program Fail? Distinguished Paper ATVA Research Papers Arnab Ray , Aalok Thakkar
+| Model Checking Matrix Product States Against Linear Chain Logic ATVA Research Papers Ming Xu , Yihao Chen , Ji Guan
+| Neuron Activation-based Computation of Logical Explanations for Deep Neural Networks ATVA Research Papers Tomáš Kolárik , Faezeh Labbaf , Fabrizio Leopardi , Grigory Fedyukovich , Michael Wand , Natasha Sharygina Link to publication DOI Pre-print
+| NNV3: Expanding Neural Network Verification to New Architectures and Domains ATVA Research Papers Anne M. Tumlin , Samuel Sasaki , Ben Wooding , Diego Manzanas Lopez , Muhammad Usama Zubair , Navid Hashemi , Hongchao Zhang , Waseem Abbas , Ipek Oguz , Meiyi Ma , Taylor T Johnson
+| Prove: A Runtime Monitor of Linear Temporal Properties over Partial Order Executions ATVA Research Papers Moran Omer , Doron Peled , Borzoo Bonakdarpour , Anik Momtaz
+| Ragtimer 1.0: Rapid Rare-Event Partial State Space Construction for Stochastic VAS ATVA Research Papers Landon Taylor , Joshua Jeppson , Bingqing Hu , Lukas Buecherl , Zhen Zhang
+| Reachability-Based Formal Verification of Graph Neural Networks with Node and Edge Features ATVA Research Papers Anne M. Tumlin , Ben Wooding , Zhenxuan Shao , Diego Manzanas Lopez , Tyler Derr , Taylor T Johnson
+| Spectral - Translating Specifications for Deductive Verification into LLVM-IR ATVA Research Papers Robert Mensing , Marieke Huisman
+| String Diagrams for Probabilistic Computation: From Completeness to Verification ATVA Research Papers Robin Piedeleu , Mateo Torres-Ruiz , Alexandra Silva , Fabio Zanasi
+| Sufficient Reasons and Explanations for Reactive Systems ATVA Research Papers Hadar Frenkel , Nadav Rutman Moshe
+| SuperDP: Differential Privacy Refutation via Supermartingales ATVA Research Papers Krishnendu Chatterjee , Ehsan Kafshdar Goharshady , Đorđe Žikelić
+| Supermartingale Certificates for Parametric MDPs ATVA Research Papers Kaushik Mallik , Đorđe Žikelić
+| Synthesizing Probabilistic Saturating Counters with Differentially Private Formal Guarantees ATVA Research Papers Zhiming Chi , Lutan Zhao , Depeng Liu , Yong Li , Pengfei Yang , Bow-Yaw Wang , Rui Hou , Cheng-Chao Huang , Andrea Turrini , Lijun Zhang , Naijun Zhan
+| SyOpt: Constrained Genetic Algorithm for Near-Optimal Resilient Routing Synthesis ATVA Research Papers Csaba Györgyi , Kim Larsen , Stefan Schmid , Jiri Srba
+| The Emptiness Problem for Quantum Finite Automata with Classical States ATVA Research Papers Di-De Yen , Patrick Totzke , Yun Chen Tsai , Jyun-Ao Lin
+| Towards Actionable Strategy Certificates in Stochastic Parity Games ATVA Research Papers Christel Baier , Diane Cauquil , Calvin Chau , Sascha Klüppelholz , Anne-Kathrin Schmuck
+| Universality of 1-Variable Automata is Decidable ATVA Research Papers Franziska Alber , Philipp Rümmer
+| Verification of Competition-Level Algorithmic Programs with LLM ATVA Research Papers Lixiang Wang , Xiwei Wu , Zitong Ni , Lihan Xie , Shushu Wu , Qinxiang Cao
+| Verification of Dimension-Squeezed Neural Networks via Latent Quantization ATVA Research Papers Semaan Douglas Wehbe , Andrew Mata , Alireza Aghaei , Stanley Bak
+| Verifying Glitches in Decision Tree Ensembles Distinguished Paper ATVA Research Papers Satyankar Chandra , Harsh Chaurasia , Ashutosh Gupta , Kaushik Mallik , Shankaranarayanan Krishna , Namrita Varshney
+| Verifying Quantum Programs: Quantum Markov Chains and Beyond ATVA Research Papers Ji Guan
+| Verifying repeat-until-success protocols using automata ATVA Research Papers Yu-Fang Chen , Jyun-Ao Lin , Jakub Havlík , Ondřej Lengál , Fang-Yi Lo , Wei-Lun Tsai , You-Jie Wu
+| Verifying the Rust Standard Library ATVA Research Papers Felipe R. Monteiro Link to publication DOI Pre-print Media Attached
+Important Dates
+All deadlines are in 2026 and in the “ Anywhere on Earth ” (AoE) time zone.
+For tool papers (mandatory):
+Artifact submission: Thursday, May 28
+Smoke test notification: Thursday, June 11
+Submission of revised artifacts (for issues identified during the smoke test): Wednesday, June 17
+Artifact notification: Thursday, July 23
+For accepted regular papers (optional artifact submission):
+Artifact submission: Thursday, August 6
+Smoke test notification and updates of artifacts for which issues were identified: if and as needed in August
+Artifact notification: Tuesday, September 8
+Important Dates
+Abstract submission deadline | October 15 (extended) | atva26.hotcrp.com (“New Spotlights submission”)
+Notification | October 22 |
+Spotlights event | December 1, co-located with ATVA |
+Important Dates (all in 2026, all AoE)
+Abstract + Titles due | May 19, 2026 | atva26.hotcrp.com (“New submission”)
+Full paper due | May 21, 2026 |
+Tool paper artifact submission deadline | May 28, 2026 | – submission not yet open –
+Early-rejection notification | mid June, 2026 |
+Author response period | July 2 – 9, 2026 |
+Paper notification | July 23, 2026 |
+Regular paper artifact submission deadline | ~ 2 weeks after notification |
+Camera-ready deadline | September 10, 2026 |
+Tutorials and Workshops | TBA |
+Main conference | December 1 – 4, 2026 |
+Tue 1 - Fri 4 Dec 2026 Main conference
+Thu 15 Oct 2026 Spotlights Submission
+Thu 10 Sep 2026 Camera ready
+Thu 23 Jul 2026 Paper notification
+Thu 2 - Thu 9 Jul 2026 Author response period
+Thu 11 Jun 2026 Early-rejection notification
+Thu 28 May 2026 Tool paper artifact submission
+Thu 21 May 2026 Full papers due
+Tue 19 May 2026 Titles + Abstracts due
+Tue 1 - Fri 4 December 2026 Hong Kong SAR China
+Toggle navigation
+Venue: The Hong Kong University of Science and Technology
+Registration
+Visa and Invitation Letter
+Accommodation Information
+Local Information
+APLAS & ATVA Program
+Your Program
+Tue 1 Dec
+Wed 2 Dec
+Thu 3 Dec
+Fri 4 Dec
+APLAS & ATVA 2026
+NIER
+Keynotes
+APLAS Research Papers
+ATVA Research Papers
+SRC and Posters
+APLAS & ATVA 2026 Committees
+ATVA2026 Steering Committee
+Organizing Committee
+Track Committees
+NIER
+Organizing Committee
+Program Committee
+Program Committee
+ATVA Steering Committee
+Artifact Evaluation Committee
+Selection Committee
+Judges
+Contributors
+People Index
+Search
+Series
+APLAS & ATVA 2026
+APLAS 2025
+APLAS 2024
+APLAS 2023
+APLAS 2022
+APLAS 2021
+APLAS 2020
+APLAS 2019
+Sign in
+Sign up
+HK
+Description
+HK
+Description
+HK
+Description
+HK
+Description
+HKU
+Description
+HKUST
+Description
+The 24th International Symposium on Automated Technology for Verification and Analysis APLAS & ATVA 2026
+About
+Program
+Accepted Papers
+Artifact Evaluation
+Call for Papers
+Spotlights of Verification – Call for Presentations
+Welcome to the website of the ATVA 2026 conference, held this year in Hong Kong.
+ATVA 2026 is the 24th edition of the International Symposium on Automated Technology for Verification and Analysis, The conference is dedicated to the promotion of research on theoretical and practical aspects of automated analysis, verification, and synthesis, by providing a forum for interaction between international research communities and industry in the field. Previous events were held in Taiwan (2003-2005), Beijing (2006), Tokyo (2007), Seoul (2008), Macao (2009), Singapore (2010), Taiwan (2011), Thiruvananthapuram (2012), Hanoi (2013), Sydney (2014), Shanghai (2015), Chiba (2016), Pune (2017), Los Angeles (2018), Taiwan (2019), Hanoi (2020), Gold Coast (2021), Beijing (2022), Singapore (2023), Kyoto (2024) and India (2025).
+ATVA 2026 will take place during 1st to 4th December 2026. This year’s conference is co-located with the 24th Asian Symposium on Programming Languages and Systems (APLAS 2026).
+Dates
+Plenary
+Program Display Configuration
+Time Zone
+(GMT-12:00) AoE (Anywhere On Earth) (GMT-11:00) Midway Island, Samoa (GMT-10:00) Hawaii-Aleutian (GMT-10:00) Hawaii (GMT-09

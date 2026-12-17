@@ -1,0 +1,117 @@
+Special Issues of SCI Journals
+Authors of top-quality papers will be invited to submit their extended versions to special issues of selected SCI journals.
+Important Dates
+April 1, 2027
+April 10, 2027
+April 15, 2027
+April 25, 2027
+May 1, 2027
+May 1, 2027
+May 15
+-
+16, 2027
+Quick Download
+ISSSR 2027 Call for Paper (565 KB)
+General Inquiries
+ISSSR Secretariat
+Home
+Registration
+Submission
+Regular & Short Papers
+Industry Track
+Fast Abstracts
+Workshops
+Conference Proceedings
+Best Paper
+Sponsor Opportunity
+Hotel Reservation
+About Kunming
+Organizing Committee
+Program Committee
+Steering Committee
+Series
+Welcome to ISSSR 2027
+Stone Forest
+Welcome to ISSSR 2027
+Dianchi Lake
+Welcome to ISSSR 2027
+Jiuxiang Scenic Region
+Welcome to ISSSR 2027
+Dongchuan Red Land
+Welcome to ISSSR 2027
+Western Hills Forest Park
+Welcome to ISSSR 2027
+Guandu Ancient Town
+International Symposium on System Security, Safety, and Reliability
+Welcome
+Security, safety, and reliability are fundamental attributes
+of dependable systems, particularly for mission- and safety-critical applications where
+failures, vulnerabilities, or unsafe behavior can have serious consequences. While security
+protects systems against attacks, safety prevents hazardous system behavior, and reliability
+ensures failure-free operation under specified conditions. These attributes are increasingly
+interconnected and must be considered together throughout the system life cycle.
+As systems become more complex, interconnected, intelligent, and autonomous, ensuring their
+security, safety, and reliability requires both advances in existing technologies and innovative
+new solutions. Emerging artificial intelligence (AI) technologies, including machine learning (ML),
+deep learning (DL), and large language models (LLMs), offer significant opportunities to support
+these advances, while also introducing new challenges to the trustworthiness and dependability of
+AI-enabled systems.
+ISSSR provides a forum for researchers and practitioners from academia and industry to present
+their latest work, share experiences, and exchange ideas on technologies and solutions for secure,
+safe, and reliable systems. It also promotes academia-industry collaboration by connecting research
+advances with real-world needs and challenges.
+ISSSR 2027 will be held on May 15-16, 2027, in Kunming, China.
+News & Announcements
+2026-09-15
+Conference website launched
+Keynote Speakers
+Keynote 1:
+TBA
+Read More
+Keynote 2:
+TBA
+Read More
+Keynote 3:
+TBA
+Read More
+Topics of Interest
+Application of Artificial Intelligence, Machine Learning, and Deep Learning-based Techniques
+Large Language Models-based Applications
+Requirements, Architecture, and Design
+Measurement, Estimation, and Prediction
+Modeling and Optimization
+Analysis, Simulation, and Validation
+Formalization and Verification
+Prognostics and Health Management
+Testing and Quality Assurance
+Fault Tolerance and Diagnosis
+Process Improvement and Maintenance
+Redundancy and Performance Evaluation
+Data-Driven Techniques
+Benchmark and Tools
+Industrial Applications and Empirical Studies
+Technical Sponsor
+Conference Patrons
+Contact Us
+ISSSR Secretariat
+ISSSR 2027
+Home
+Registration
+Submission
+Best Paper
+Series
+Tracks
+Regular & Short Papers
+Workshops
+Industry Track
+Fast Abstracts
+Conference Proceedings
+Attending
+Hotel Reservation
+Committees
+Organizing Committee
+Program Committee
+Steering Committee
+Technical Sponsor
+Conference Patrons
+Copyright © ISSSR Conference 2027 All rights reserved.

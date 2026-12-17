@@ -1,0 +1,250 @@
+Important Dates (AoE)
+IMPORTANT: All deadlines are 23:59 AoE (Anywhere on Earth, UTC-12)
+Full paper (+ abstract) submission: ~~June 8~~ June 22, 2026
+Acceptance notification: August 8, 2026
+Camera-ready version: September 7, 2026
+Conference dates: November 17–20, 2026
+Home
+Scope
+Register
+Venue
+Program
+Workshop
+Important Dates
+Submit
+Committee
+The 27 th International Conference on Formal Engineering
+Methods
+17 - 20 November 2026 - Southampton, UK
+Welcome to the website of the 27 th International Conference
+on Formal Engineering Methods (ICFEM 2026)
+ICFEM is an internationally leading conference series in formal methods and software engineering.
+Since 1997, ICFEM has served as an international forum for researchers and practitioners
+who have been seriously applying formal methods to practical applications.
+Researchers and practitioners from industry, academia, and government are encouraged to attend,
+present their research, and help advance the state of the art.
+ICFEM is interested in work that has been incorporated into real production systems,
+as well as in theoretical work that promises to bring practical and tangible benefits.
+ICFEM has been hosted in many countries around the world.
+This year, the 27th International Conference on Formal Engineering Methods will be held in Southampton, UK. ICFEM2026 welcomes submissions from researchers
+and practitioners worldwide to advance the field of formal methods and software engineering.
+Scope and Topics
+Authors are invited to submit high-quality technical papers describing original and unpublished work in all theoretical aspects of software engineering. Topics of interest include, but are not limited to:
+Formal specification and modeling
+Formal approaches to fault prevention and detection
+Abstraction, refinement, and evolution
+Formal verification and validation
+Integration of formal methods and testing
+Integration of formal methods and review
+SAT/SMT solvers for software analysis and testing
+Practical formal methods
+Applications of formal methods
+Formal approaches to software maintenance
+Formal approaches to safety-critical system development
+Supporting tools for formal methods
+Formal methods for agile development
+Formal methods for human-machine pair programming
+Formal methods for and with AI
+Formal methods for Cyber-physical systems and IoT
+Formal methods for security
+Formal certification of products
+Industrial case studies
+Proceedings
+LNCS 17170 is now available online and can be downloaded
+here .
+Registration
+Registration Policy
+Accepted papers should have at least one registration.
+Registration link
+Register now for ICFEM2026 + FMAS2026
+Register now for FMAS2026 only
+Invitation Letter
+Your name must be listed exactly as it appears on your passport . Any differences between the name on your passport and the name on your invitation letter or other documentation could lead to a delay and/or denial of your visa.
+Please note that the ICFEM 2026 organizers are not responsible for assisting with your visa application . On your email request, we will provide you with an Invitation Letter, which you can use as part of your application process.
+It takes around one month for the Embassy to process the VISA application, so please ensure you have enough time for your visa application.
+For invitation letters, please contact Son Hoang at T.S.Hoang@soton.ac.uk .
+Venue and Accommodation
+The 27th International Conference on Formal Engineering Methods (ICFEM2026) will be held at
+Leonardo Royal Grand Harbour Hotel, Southampton
+( 87 West Quay Road, SO15 1AG, United Kingdom ).
+Southampton, a vibrant port city on England's south coast, sits where the River Itchen meets Southampton Water, with leafy parks and
+waterside walks woven through the city. From medieval walls and historic Old Towns to the modern waterfront and cultural venues, it offers an appealing mix of heritage
+and energy for visitors.
+Program
+Download the program here .
+Overview
+The detailed schedule is being finalised.
+Tuesday 17th of November (09:00-18:00) FMAS2026
+Wednesday 18th of November (09:00-18:00) FMAS2026 + ICFEM2026, 19:00-20:00 Drink reception
+Thursday 19th of November (09:00-15:00) ICFEM2026, 15:00-21:00 Excursion + ICFEM Conference Dinner
+Friday 20th of November (09:00-18:00) ICFEM2026
+Keynote Speakers
+Title: Proving correctness of distributed algorithms thanks to parameterized verification
+Speaker: Prof. Nathalie Bertrand
+is a senior researcher at Inria, based in Rennes (France). Her research interests are centered on formal methods for the verification and synthesis of complex systems. She focuses on model-checking algorithms, games for synthesis and model-based testing. In recent years, she has been interested in applying formal methods to prove the correctness of distributed algorithms.
+Abstract:
+Distributed and concurrent systems lie at the core of modern digital applications, devices, and infrastructures. Since errors in cloud computing, e-commerce platforms, or transportation systems can have dramatic consequences, rigorous methods for their verification are essential. Distributed algorithms underpin
+these systems, beginning with protocols for core tasks such as consensus, leader
+election, and data consistency–elements critical to ensuring proper functioning.
+In this invited talk, we present model-checking techniques to prove the correctness of distributed algorithms with a round-based structure. The executions
+of such algorithms are unbounded in two dimensions: the number of processes
+or threads they involve, and the number of rounds they undergo. Correctness
+of distributed algorithms must, however, be ensured in all cases. Automated
+verification of round-based distributed algorithms is therefore challenging, as it
+amounts to verifying unboundedly many infinite-state systems simultaneously.
+Unsurprisingly, it can be shown that, for natural modeling formalisms, the corresponding parameterized model-checking problem is undecidable.
+To overcome this impossibility result, we developed two sound–thus unavoidably incomplete– approaches, both leveraging the notion of abstractions. In our first contribution, we reduced, in a sound and complete manner, the
+semantics of round-based distributed algorithms to that of a counter system with
+infinitely many counters. To verify this abstraction, we developed a customized
+CEGAR(counter-example guided abstraction refinement) loop that analyzes the
+resulting counter system using efficient SMT solvers. Our prototype implementation exhibits promising results, as it enables efficient verification of the desired
+correctness properties for standard consensus algorithms.
+We then extended the range of algorithms we could handle by proposing a more
+general model for round-based distributed algorithms, for which we provided a
+sound and complete reduction to a counter system with finitely many counters.
+Abstracting to this well-known class of models enables the use of mature symbolic
+model checkers, such as nuXmv, to verify the resulting abstraction. For this
+second approach, experiments demonstrate that correctness of consensus and
+leader election protocols can be verified within seconds.
+The key takeaway of this line of work is that, despite the undecidability of the parameterized model-checking problem, the verification of round-based distributed algorithms’ correctness is practically achievable.
+Title: Lying with Truths: From Multi-Agent Belief Manipulation to Grounded Continuation
+Speaker: Prof. Xiaowei Huang
+is based at the University of Liverpool, UK, where he is currently the Head of Artificial Intelligence within the School of Computer Science and Informatics. At Liverpool, he founded the Trustworthy Autonomous Cyber-Physical Systems Lab, and works on AI algorithms with a focus on developing rigorous methods to improve the safety, security, and trustworthiness of deep learning models. He has published over 120 papers, most of which appear in top venues of artificial intelligence (such as NeurIPS, ICML, CVPR, AAAI, IJCAI) or software engineering (ICSE, ASE, TACAS, CAV). He has been the PI for projects valued £10m+, and co-I for £20m+. He currently coordinates an EU Horizon project RobustifAI, which aims to develop rigorous methodologies for designing and deploying robust Generative AI systems.
+Abstract:
+Large language models increasingly act as autonomous agents that collect and combine information from multiple participants. This creates an unexpected vulnerability: an agent may be manipulated without receiving any individually false statement. In the first part of this talk, I will present Lying with Truths, which introduces Generative Montage, an open-channel collusion attack in which multiple agents publish carefully selected truthful fragments that lead a victim model to infer and propagate a false conclusion. Experiments across 14 LLM families reveal widespread susceptibility, with stronger reasoning models sometimes proving more vulnerable because they construct plausible connections between otherwise insufficient pieces of evidence.
+The second part asks what formal mechanism could expose this failure. I will present grounded continuation, a semantics for tracking what a conversation still supports. The conversational state is represented as a warrant-labelled support hypergraph whose nodes record claims and admitted evidence, and whose hyperedges capture the premises and warrants used to justify conclusions. A claim is grounded only when every branch of a supporting certificate terminates in standing evidence and every inferential step is licensed. This distinguishes merely tracing a conclusion to truthful sources from establishing that those sources jointly support it. Typed conversational events update the state as information is contributed, justified, corrected, or withdrawn, while a fixed-point computation identifies the conclusions that must be reconsidered after revision.
+Together, the two studies connect an emerging multi-agent threat with a formal foundation for detecting unsupported inference in evolving LLM conversations.
+Title: Specification is All You Need
+Speaker: Prof. Ekaterina Komendantskaya
+is a professor at Heriot-Watt and Southampton universities. Her research is dedicated to neuro-symbolic methods; most recently — to applications of formal methods in verification of machine learning and of complex systems with machine learning components. She has published over 100 papers in international venues, including CAV, ESOP, ITP, AAAI, ICLP, PPDP, ICFP, POPL; has given dozens of invited talks, including most recently at ICFP'25, FSCD'25, Edinburgh Center for Robotics, and Newton Institute Cambridge. She has been in the PC of main Logic and Programming Language conferences (POPL, LICS, ITP, CAV, ESOP, ICFP, ICLP, FLOPS, PPDP, PADL), and has been serving as a PC chair of PPDP19, PADL'20, MPC'22, FLOPS'26, ITP'26. She has held individual and collaborative research grants to the total value of £ 16 million. Currently, she is an ``ARIA Creator" in the Mathematics for Safe AI project run by ARIA, the Advanced Research and Innovation Agency. She is a CoI and lead of Verification training in the CDT on Dependable and Deployable AI for Robotics, Edinburgh, UK.
+Abstract:
+Neural networks are now routinely deployed in cyber-physical systems,
+yet they frequently fail to learn critical safety and correctness properties from data
+alone, and so must be formally verified before deployment. Verification, however,
+only reports unsafe behaviour; it cannot repair the network. Repair requires
+training methods that integrate logical specifications directly into the optimisation
+objective. Adversarial training does this for a single property, robustness to small
+perturbations within 𝜖-cubes, whereas cyber-physical and control systems need it for
+arbitrary safety specifications. Over the past decade a number of approaches to this
+generalisation have been proposed, and many of them have now been incorporated
+into Vehicle, a domain-specific language for specifying neural networks. Vehicle
+offers a readable syntax for specifications and a compiler that type-checks them
+and translates each specification into loss functions for training in Python, into
+queries for neural network verifiers, and into definitions for interactive theorem
+provers. Because one specification drives training, verification and integration
+alike, Vehicle has been adopted for teaching and research into safe autonomous
+systems at postgraduate level, notably in a course of the UKRI Centre for Doctoral
+Training in Dependable and Deployable AI for Robotics in Edinburgh. In this
+invited paper we distil the experience of several PhD students who were among the
+first users of specification-driven training in Vehicle, through three case studies:
+the ACAS Xu collision-avoidance networks, a neural controller for a gliding drone,
+and neural controllers for drug dosing. Our aim is to persuade the reader to try,
+and eventually adopt, Vehicle for similar projects across robotics and autonomous
+systems.
+Title: Formal is Fast: Cryptographic code in the age of AI
+Speaker: Dr. Rod Chapman is a Senior Principal Applied Scientist at Amazon Web Services.
+Abstract:
+This talk will go over our approach to the development and verification of
+post-quantum cryptographic code at AWS. It will cover our approach to assembly-language
+verification, and how we are verifying C code within AWS LibCrypto.
+Proof also enables "fearless optimization" of crypto code, where proofs of
+correctness and/or equivalence preserve functional behaviour while allowing
+and inspiring non-trivial performance improvements.
+We'll go on to talk about how AI agents are transforming our productivity
+and developer engagement without compromising our stratospheric quality bar.
+Our approach combines automated reasoning guardrails that constrain AI behaviour
+to known-good outcomes with aggressive use of agents to find proofs and optimizations
+of our most critical code.
+Workshop
+FMAS 2026 : The Eighth International Workshop on Formal Methods for Autonomous Systems, FMAS will be peer-reviewed international workshop that brings together researchers working on a range of techniques for the formal verification of autonomous systems, to present recent work in the area, discuss key challenges, and stimulate collaboration between autonomous systems and formal methods researchers. Previous editions are listed on
+DBLP .
+Attractions
+Welcome to Southampton, a lively waterfront city shaped by its maritime past and known today for its culture, shopping and easy access to the coast and countryside. From historic walls and museums to modern marinas and parks, there is plenty to explore at a comfortable pace.
+Hahnchen
+Wikimedia Commons
+CC BY-SA 3.0
+SeaCity Museum (Southampton) .
+If you want a quick, engaging way into Southampton's past, start here.
+The museum is well put together, easy to follow, and does a great job of telling the city’s port story through real people and real lives.
+Peter Trimming
+Wikimedia Commons
+CC BY-SA 2.0
+Tudor House & Garden (Southampton) .
+This is the kind of place that makes history feel close.
+The house has been standing for centuries, and as you move through the rooms, you can see how each generation left its mark: different uses, different styles, different needs.
+The little garden is a bonus: it’s calm, tucked away, and a surprisingly nice break from the city.
+Solent Sky Museum .
+Even if you are not an aviation expert, this museum is genuinely fun. It focuses on Southampton's links to flight: big ideas, bold engineering, and the people behind it all.
+There's enough detail to keep enthusiasts happy, but it's also approachable with clear stories.
+Antony McCallum
+Wikimedia Commons
+CC BY-SA 3.0
+Winchester Cathedral (Winchester) .
+Winchester Cathedral is huge, beautiful, and full of small details you can easily miss if you rush: arches, memorials, and quiet corners that feel almost timeless.
+Give yourself time to wander and look up; it’s worth it.
+Martin Kraft
+Wikimedia Commons
+CC BY-SA 3.0
+The Great Hall & King Arthur's Round Table (Winchester) .
+A classic Winchester stop, and for good reason. The Great Hall has that proper medieval atmosphere, and the Round Table is one of those sights that's both iconic and surreal in person.
+Whether you're into legends or just like a good story, it's an easy, memorable visit right in the centre of town.
+Jim Champion
+Wikimedia Commons
+CC BY-SA 2.0
+New Forest National Park (New Forest) .
+The New Forest is an ideal destination for those seeking open landscapes and a quiter pace. Visitors can expect ancient woodland, broad heathland, and ponies grazing freely throughout the area.
+It is well suited to a relaxed day out, with a range of walking routes and welcoming villages such as Lyndhurst or Brockenhurst for a café stop along the way.
+Conference Paper Submission and Publication
+Submission should be done through the ICFEM2026 submission page. Please select the appropriate track when submitting your paper.
+Access submission portal
+General Information
+As in previous years, the proceedings will be published in the Springer Lecture Notes in Computer Science series.
+Papers should be written in English in the Springer's LNCS format. Formatting style files and further guidelines for formatting can be found at the Springer website (more details here ).
+We encourage authors to add line numbers to their submissions. This can be done, for example, using the lineno LaTeX package.
+Even though there will be no artifact evaluation at ICFEM this year, we encourage authors to upload their artifacts to an archive such as Zenodo or GitHub to ensure reproducibility and availability.
+Submissions should not exceed 16 pages (excluding references and appendix) in Springer's LNCS format. Each submission will undergo a rigorous single-blind peer-review process by at least three experts.
+Please make sure that your contribution follows the minimum standards as set out in the Springer Nature Code of Conduct for Book Authors.
+★
+Authors of selected papers will be invited to submit an extended version of their work to a special issue with Formal Aspects of Computing after the conference.
+Conference Organizing Committee
+Steering Committee
+David Basin , ETH Zurich, Switzerland
+Michael Butler , University of Southampton, UK
+Jin Song Dong , National University of Singapore, Singapore
+Jifeng He , Chinese Academy of Sciences, China
+Mike Hinchey , University of Limerick, Ireland
+Shaoying Liu , East China Normal University, China (Chair)
+Kazuhiro Ogata , Japan Advanced Institute of Science and Technology, Japan
+Shengchao Qin , Xidian University, China
+General Chair
+Michael Butler , University of Southampton, UK
+Program Co-Chairs
+Son Hoang , University of Southampton, UK
+Étienne André , Nantes Université, France
+Qin Li , East China Normal University, China
+Publicity Chairs
+Asieh Salehi Fathabadi , University of Southampton, UK
+Chenyang Zhu , Changzhou University, China
+Workshop Chair
+Reza Rezazadeh , University of Southampton, UK
+Web Chair
+Steve Johnson , University of Southampton, UK
+Program Committee (partial, constitution in progress)
+Yongxin Zhao , East China Normal University, China
+Peixin Wang , East China Normal University, China
+Shenghao Yuan , Zhejiang University, China
+Wang Lin , Zhejiang Sci-Tech University, China
+Yilong Yang , Beihang University, China
+Guillaume Dupont , Institut de Recherche en Informatique de Toulouse, France
+Laetitia Laversa , EPITA's Research Lab (LRE), France
+Zhiwu Xu , Shenzhen University, China
+Min Zhang , East China Normal University, China
+Jun Niu , Ningbo University, China
+Naipeng Dong , University of Queensland, Australia
+Yufan Cai , National University of Singapore, Singapore
+Lei Bu , Nanjing University, China
+Fu Song , Chinese Academy of Sciences, China
+Cong Tian , Xidian University, China
+Thao Dang , French National Center for Scientific Research, France
+Jun Pang , University of Luxembourg, Luxembourg
+Regine Laleau , Paris Es
