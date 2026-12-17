@@ -1,3 +1,5 @@
+Sun 10 - Sat 16 January 2027 Mexico City, Mexico
+Venue: Hilton Mexico City Reforma
 Important Dates
 When | Track | What
 Fri 1 Jan 2027 | PLanQC | Travel Support Application Deadline
@@ -62,10 +64,8 @@ Mon 7 Sep 2026 | Artifact Evaluation | Artifiact Committee Deadline for Nominati
 Tue 4 Aug 2026 | Workshops and Co-located Events | Notification of Acceptance
 Fri 24 Jul 2026 | Workshops and Co-located Events | Submission Deadline
 Thu 9 Jul 2026 | POPL | Paper submission deadline
-x Thu 17 Dec 06:14
-Sun 10 - Sat 16 January 2027 Mexico City, Mexico
+x Thu 17 Dec 14:14
 Toggle navigation
-Venue: Hilton Mexico City Reforma
 Supporting POPL
 Code of Conduct
 POPL Program

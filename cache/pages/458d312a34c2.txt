@@ -1,3 +1,5 @@
+Mon 12 - Fri 16 July 2027 Shenzhen, China
+Venue: Shenzhen, China
 Important Dates
 When | Track | What
 Mon 14 - Fri 18 Dec 2026 | Research Papers | Author response period
@@ -31,10 +33,8 @@ Mon 12 - Fri 16 Jul 2027 | Journal-First Paper | Conference
 Fri 13 Nov 2026 | Workshops | Deadline for notification
 Thu 15 Oct 2026 | Workshops | Deadline for workshop proposals submission
 Fri 2 Oct 2026 | Research Papers | Full paper submission
-x Thu 17 Dec 06:06
-Mon 12 - Fri 16 July 2027 Shenzhen, China
+x Thu 17 Dec 14:13
 Toggle navigation
-Venue: Shenzhen, China
 FSE 2027
 Doctoral Symposium
 FSE-AIWare Joint Competition

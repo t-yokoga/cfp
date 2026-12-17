@@ -1,3 +1,4 @@
+Tue 7 - Fri 10 September 2027 Singapore
 Important Dates
 When | Track | What
 Fri 8 Jan 2027 | Research Papers | Mandatory Abstract submission
@@ -7,8 +8,7 @@ Tue 20 Apr 2027 | Research Papers | Initial Notification (Including Early Reject
 Thu 20 May 2027 | Research Papers | Major Revision Submission
 Thu 17 Jun 2027 | Research Papers | Final Notification
 Thu 22 Jul 2027 | Research Papers | Camera Ready
-x Thu 17 Dec 06:06
-Tue 7 - Fri 10 September 2027 Singapore
+x Thu 17 Dec 14:13
 Toggle navigation
 Sponsorship
 ISSTA 2027

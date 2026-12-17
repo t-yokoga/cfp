@@ -1,7 +1,7 @@
+Sun 25 April - Sat 1 May 2027 Dublin, Ireland
+Venue: The Convention Centre Dublin (CCD)
 Important Dates
 When | Track | What
-Wed 16 Dec 2026 | CASE2Space | Workshop Papers Acceptance Notification
-Wed 16 Dec 2026 | ICSE 2027 Competitions | Reviewer response for solution papers and organiser reports
 Thu 17 Dec 2026 | GREENS | Notification
 Fri 18 Dec 2026 | WSESE | Notification updated
 Fri 18 Dec 2026 | Software Engineering Education and Training (SEET) | SEET Acceptance Notification
@@ -16,7 +16,7 @@ Fri 18 Dec 2026 | Research Track | Final decision (of major revision papers)
 Fri 18 Dec 2026 | SE in Society (SEIS) | Acceptance notification
 Fri 18 Dec 2026 | ReCode | Acceptance Notifications
 Fri 18 Dec 2026 | DTwiSE | Acceptance notification
-Fri 18 Dec 2026 | UISE | Notification updated
+Fri 18 Dec 2026 | UISE | Notification
 Fri 18 Dec 2026 | SWEBOK | Paper acceptance notification (extended) updated
 Fri 18 Dec 2026 | Designing | Paper notification updated
 Fri 18 Dec 2026 | ICPC Replications and Negative Results (RENE) | Paper Submission Deadline
@@ -171,6 +171,8 @@ Sat 1 May 2027 | SWEBOK | Summit day
 Sat 1 May 2027 | SE4ALL | SE4All 2027 workshop day, Dublin
 Sat 1 May 2027 | CASE2Space | Workshop Date
 Thu 30 Sep 2027 | MSR Registered Reports | Full Paper Submission to EMSE
+Wed 16 Dec 2026 | CASE2Space | Workshop Papers Acceptance Notification
+Wed 16 Dec 2026 | ICSE 2027 Competitions | Reviewer response for solution papers and organiser reports
 Tue 15 Dec 2026 | Workshops | Workshop Papers info to ICSE Proceedings Chairs
 Wed 9 - Sun 13 Dec 2026 | MSR Technical Papers | Author Response Period
 Sun 13 Dec 2026 | HUGS | Workshop Papers Acceptance Notification updated
@@ -303,10 +305,8 @@ Tue 30 Jun 2026 | Research Track | Submission
 Fri 26 Jun 2026 | ICSE 2027 Competitions | Submission of competition proposals
 Tue 23 Jun 2026 | Research Track | (Mandatory) Abstract
 Fri 12 Jun 2026 | Workshops | Workshop Proposal Submissions Deadline
-x Thu 17 Dec 06:06
-Sun 25 April - Sat 1 May 2027 Dublin, Ireland
+x Thu 17 Dec 14:13
 Toggle navigation
-Venue: The Convention Centre Dublin (CCD)
 Registration
 Visa and Travel Authorisation
 Equity, Diversity and Inclusion Plan – ICSE 2027
@@ -323,4 +323,4 @@ Research Track
 Software Engineering Education and Training (SEET)
 SE in Practice (SEIP)
 SE in Society (SEIS)
-New Ideas and Emerging Res
+New Ideas and Emerging Results (NI

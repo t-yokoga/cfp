@@ -89,8 +89,9 @@ DTEND;VALUE=DATE:20271029
 DTSTAMP:20261217T070620Z
 UID:ase-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2027-10-24 – 2027-10-28\nSun 24 - Thu 28 October 2027 El Pas
- o\, Texas\, United States\nhttps://conf.researchr.org/dates/ase-2027
+DESCRIPTION:2027-10-24 – 2027-10-28\nASE 2027 will take place from Octob
+ er 24 to October 28\, 2027\, at the El Paso Convention Center\, in Texas\,
+  USA.\nhttps://conf.researchr.org/home/ase-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ASE 2027] Notification (unconfirmed)
@@ -249,8 +250,8 @@ DTEND;VALUE=DATE:20270626
 DTSTAMP:20261217T070620Z
 UID:dsn-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2027-06-22 – 2027-06-25\nJune 22–25\, 2027\nhttps://dsn202
- 7-berlin.github.io/
+DESCRIPTION:2027-06-22 – 2027-06-25\nBerlin\, Germany\, June 22–25\, 2
+ 027\nhttps://dsn2027-berlin.github.io/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[EASE 2026] Abstract deadline (AoE) (unconfirmed)
@@ -333,14 +334,44 @@ DESCRIPTION:2027-01-22T23:59:59-12:00\nAoE\nFri 22 Jan 2027 | Research Pap
  刻補完 23:59:59\nTZ補完 AoE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[EDCC 2027] Abstract deadline (AoE) (extended) (unconfirmed)
+DTSTART:20261017T115959Z
+DTSTAMP:20261217T131245Z
+UID:edcc-2027-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-10-16T23:59:59-12:00\nAoE\nAbstract Submission | ~~Octobe
+ r 2 nd \, 2026~~ → October 16 th \, 2026\nhttps://edcc2027.idi.ntnu.no/c
+ all-for-papers/\n時刻補完 23:59:59
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[EDCC 2027] Conference (unconfirmed)
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270410
-DTSTAMP:20261217T070620Z
+DTSTAMP:20261217T131245Z
 UID:edcc-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-04-06 – 2027-04-09\n6-9 April 2027\nhttps://edcc2027.id
  i.ntnu.no/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EDCC 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261217T131245Z
+UID:edcc-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-12-11\nAuthor Notification | December 11 th \, 2026\nhttp
+ s://edcc2027.idi.ntnu.no/call-for-papers/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[EDCC 2027] Paper deadline (AoE) (extended) (unconfirmed)
+DTSTART:20261024T115959Z
+DTSTAMP:20261217T131245Z
+UID:edcc-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-10-23T23:59:59-12:00\nAoE\nFull Paper Submission | ~~Octo
+ ber 9 th \, 2026~~ → October 23 rd \, 2026\nhttps://edcc2027.idi.ntnu.no
+ /call-for-papers/\n時刻補完 23:59:59
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ESEM 2026] Abstract deadline (AoE) (unconfirmed)
@@ -550,8 +581,10 @@ DTEND;VALUE=DATE:20270502
 DTSTAMP:20261217T070620Z
 UID:icse-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2027-04-25 – 2027-05-01\nSun 25 April - Sat 1 May 2027 Dubli
- n\, Ireland\nhttps://conf.researchr.org/dates/icse-2027
+DESCRIPTION:2027-04-25 – 2027-05-01\nICSE\, the IEEE/ACM International C
+ onference on Software Engineering\, is the premier software engineering co
+ nference. It will be held Sun 25th April – Sat 1st May in Dublin\, Irela
+ nd at the Convention C\nhttps://conf.researchr.org/home/icse-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ICSE 2027] Notification (unconfirmed)
@@ -650,8 +683,9 @@ DTEND;VALUE=DATE:20271023
 DTSTAMP:20261217T070620Z
 UID:issre-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2027-10-19 – 2027-10-22\nTue 19 - Fri 22 October 2027 Taipa
- \, Macao SAR China\nhttps://conf.researchr.org/dates/issre-2027
+DESCRIPTION:2027-10-19 – 2027-10-22\nISSRE 2027 will be held in Macau fr
+ om October 19th to 22nd\, 2027.\nhttps://conf.researchr.org/home/issre-202
+ 7
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ISSRE 2027] Notification (unconfirmed)
@@ -821,8 +855,10 @@ DTEND;VALUE=DATE:20271002
 DTSTAMP:20261217T070620Z
 UID:models-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2027-09-26 – 2027-10-01\nSun 26 September - Fri 1 October 20
- 27 Budapest\, Hungary\nhttps://conf.researchr.org/dates/models-2027
+DESCRIPTION:2027-09-26 – 2027-10-01\nMODELS 2027 will be held in Budapes
+ t\, Hungary \, from 26th September to 1st October (Sunday–Friday). The c
+ onference will be hosted at Danubius Hotel Helia .\nhttps://conf.researchr
+ .org/home/models-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[MODELS 2027] Notification (unconfirmed)
@@ -891,8 +927,9 @@ DTEND;VALUE=DATE:20270117
 DTSTAMP:20261217T070620Z
 UID:popl-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2027-01-10 – 2027-01-16\nSun 10 - Sat 16 January 2027 Mexico
-  City\, Mexico\nhttps://conf.researchr.org/dates/POPL-2027
+DESCRIPTION:2027-01-10 – 2027-01-16\nThe 2027 conference and associated 
+ workshops will take place in Mexico City at the Hilton Mexico City Reforma
+  from January 10 to January 16.\nhttps://conf.researchr.org/home/POPL-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[POPL 2027] Notification (unconfirmed)
@@ -1117,8 +1154,8 @@ DTEND;VALUE=DATE:20270416
 DTSTAMP:20261217T070620Z
 UID:tacas-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2027-04-12 – 2027-04-15\nMAIN CONFERENCES (April 12–15\, 2
- 027)\nhttps://etaps.org/2027/cfp/
+DESCRIPTION:2027-04-12 – 2027-04-15\nMain Conference: April 12–15\, 20
+ 27\nhttps://etaps.org/2027/cfp/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[TACAS 2027] Notification (unconfirmed)
