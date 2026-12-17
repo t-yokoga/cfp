@@ -1,0 +1,666 @@
+{
+  "schema_version": 4,
+  "series": [
+    {
+      "acronym": "ISSRE",
+      "active": true,
+      "categories": [
+        "SE",
+        "DEP"
+      ],
+      "cycle_hints": null,
+      "full_name": "IEEE International Symposium on Software Reliability Engineering",
+      "note": "2026年は researchr 外（cyprusconferences.org）で開催。年によりホストが変わることがある",
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "issre",
+      "track_hint": "Research",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/issre-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "DSA",
+      "active": true,
+      "categories": [
+        "DEP"
+      ],
+      "cycle_hints": null,
+      "full_name": "International Conference on Dependable Systems and Their Applications",
+      "note": "要確認：パターンは2022年の dsa22.techconf.org からの推測。シリーズのポータルは https://dsa.techconf.org/",
+      "page_candidates": [
+        "",
+        "cfp/",
+        "call-for-papers/",
+        "important-dates/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "dsa",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://dsa{yy}.techconf.org/",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "ISSTA",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "issta",
+      "track_hint": "Research",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/issta-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "QRS",
+      "active": true,
+      "categories": [
+        "SE",
+        "DEP",
+        "SEC"
+      ],
+      "cycle_hints": null,
+      "full_name": "IEEE International Conference on Software Quality, Reliability and Security",
+      "note": null,
+      "page_candidates": [
+        "",
+        "submission"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "qrs",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://qrs{yy}.techconf.org/",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "COMPSAC",
+      "active": true,
+      "categories": [
+        "SE",
+        "OTHER"
+      ],
+      "cycle_hints": null,
+      "full_name": "IEEE International Conference on Computers, Software, and Applications",
+      "note": "要確認：2027年の会議サイト（ieeecompsac.computer.org/2027/）は未確認のため、2027年は IEEE CS のCFPページを登録",
+      "page_candidates": [
+        "",
+        "cfp/",
+        "call-for-papers/",
+        "important-dates/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "compsac",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://ieeecompsac.computer.org/{year}/",
+      "urls_by_year": {
+        "2027": [
+          "https://www.computer.org/conferences/cfp-ieee-compsac-2027"
+        ]
+      }
+    },
+    {
+      "acronym": "FSE",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "ACM International Conference on the Foundations of Software Engineering",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fse",
+      "track_hint": "Research",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/fse-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "DSN",
+      "active": true,
+      "categories": [
+        "DEP",
+        "SYS",
+        "SEC"
+      ],
+      "cycle_hints": null,
+      "full_name": "IEEE/IFIP International Conference on Dependable Systems and Networks",
+      "note": "要確認：2027年のURLは第三者サイト経由で判明。ドメインが年ごとに不規則（2026年は dsn2026.github.io）なので毎年登録する",
+      "page_candidates": [
+        "",
+        "cfp/",
+        "call-for-papers/",
+        "important-dates/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "dsn",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": null,
+      "urls_by_year": {
+        "2027": [
+          "https://dsn2027-berlin.github.io/"
+        ]
+      }
+    },
+    {
+      "acronym": "ICST",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "IEEE International Conference on Software Testing, Verification and Validation",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "icst",
+      "track_hint": "Research",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/icst-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "ISSSR",
+      "active": true,
+      "categories": [
+        "DEP",
+        "SEC"
+      ],
+      "cycle_hints": null,
+      "full_name": "International Symposium on System Security, Safety, and Reliability",
+      "note": "要確認：パターンは2022年の isssr22.techconf.org からの推測。シリーズのポータルは https://isssr.techconf.org/",
+      "page_candidates": [
+        "",
+        "cfp/",
+        "call-for-papers/",
+        "important-dates/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "isssr",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://isssr{yy}.techconf.org/",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "ICSE",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "IEEE/ACM International Conference on Software Engineering",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "icse",
+      "track_hint": "Research Track",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/icse-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "EDCC",
+      "active": true,
+      "categories": [
+        "DEP"
+      ],
+      "cycle_hints": null,
+      "full_name": "European Dependable Computing Conference",
+      "note": "開催大学のサイトで毎年ドメインが変わるので毎年登録する",
+      "page_candidates": [
+        "",
+        "cfp/",
+        "call-for-papers/",
+        "important-dates/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "edcc",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": null,
+      "urls_by_year": {
+        "2027": [
+          "https://edcc2027.idi.ntnu.no/",
+          "https://edcc2027.idi.ntnu.no/call-for-papers/"
+        ]
+      }
+    },
+    {
+      "acronym": "FM",
+      "active": true,
+      "categories": [
+        "FM"
+      ],
+      "cycle_hints": null,
+      "full_name": "International Symposium on Formal Methods",
+      "note": "2027年から毎年秋の開催",
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fm",
+      "track_hint": "Research",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/fm-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "CAV",
+      "active": true,
+      "categories": [
+        "FM"
+      ],
+      "cycle_hints": null,
+      "full_name": "International Conference on Computer Aided Verification",
+      "note": null,
+      "page_candidates": [
+        "cfp/",
+        ""
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "cav",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conferences.i-cav.org/{year}/",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "ICFEM",
+      "active": true,
+      "categories": [
+        "FM",
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "International Conference on Formal Engineering Methods",
+      "note": "要確認：パターンは2026年（icfem2026.github.io）の1例からの推測",
+      "page_candidates": [
+        "",
+        "cfp/",
+        "call-for-papers/",
+        "important-dates/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "icfem",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://icfem{year}.github.io/",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "ASE",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "IEEE/ACM International Conference on Automated Software Engineering",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ase",
+      "track_hint": "Research",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/ase-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "ATVA",
+      "active": true,
+      "categories": [
+        "FM"
+      ],
+      "cycle_hints": null,
+      "full_name": "International Symposium on Automated Technology for Verification and Analysis",
+      "note": "researchr のスラッグが年により異なる（atva-2025 / aplas-atva-2026）ので毎年登録する。2027年は未公開",
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "atva",
+      "track_hint": "ATVA",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": null,
+      "urls_by_year": {
+        "2026": [
+          "https://conf.researchr.org/dates/aplas-atva-2026",
+          "https://conf.researchr.org/track/aplas-atva-2026/atva-2026"
+        ]
+      }
+    },
+    {
+      "acronym": "PRDC",
+      "active": true,
+      "categories": [
+        "DEP"
+      ],
+      "cycle_hints": null,
+      "full_name": "IEEE Pacific Rim International Symposium on Dependable Computing",
+      "note": "要確認：2026年から prdc-symposium.org。2025年以前は prdc.dependability.org/PRDC{year}/",
+      "page_candidates": [
+        "",
+        "cfp/",
+        "call-for-papers/",
+        "important-dates/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "prdc",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://prdc-symposium.org/{year}/",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "APSEC",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "Asia-Pacific Software Engineering Conference",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "apsec",
+      "track_hint": "Technical",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/apsec-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "ESEM",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "ACM/IEEE International Symposium on Empirical Software Engineering and Measurement",
+      "note": "要確認：ESEM は ESEIW の一部として researchr で開催（2026年は eseiw-2026）。2027年のサイトは未確認",
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "esem",
+      "track_hint": "ESEM - Technical",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/eseiw-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "EASE",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "International Conference on Evaluation and Assessment in Software Engineering",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ease",
+      "track_hint": "Research",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/ease-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "SEAA",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "Euromicro Conference on Software Engineering and Advanced Applications",
+      "note": null,
+      "page_candidates": [
+        "",
+        "cfp/",
+        "call-for-papers/",
+        "important-dates/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "seaa",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://dsd-seaa.com/seaa{year}/",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "TACAS",
+      "active": true,
+      "categories": [
+        "FM"
+      ],
+      "cycle_hints": null,
+      "full_name": "International Conference on Tools and Algorithms for the Construction and Analysis of Systems",
+      "note": "ETAPS の一部。日程は ETAPS 合同CFPの表（会議ごとに列が分かれた形式）に載る",
+      "page_candidates": [
+        "cfp",
+        "conferences/tacas/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "tacas",
+      "track_hint": "TACAS",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://etaps.org/{year}/",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "POPL",
+      "active": true,
+      "categories": [
+        "PL"
+      ],
+      "cycle_hints": null,
+      "full_name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "note": "要確認：日程表のトラック名を実ページで確認して track_hint を設定する。公開サイトは popl{yy}.sigplan.org",
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "popl",
+      "track_hint": null,
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/POPL-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "MODELS",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "models",
+      "track_hint": "Research",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/models-{year}",
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "SANER",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "full_name": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "saner",
+      "track_hint": "Research",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "updated_by": "initial-import",
+      "url_pattern": "https://conf.researchr.org/dates/saner-{year}",
+      "urls_by_year": {}
+    }
+  ]
+}

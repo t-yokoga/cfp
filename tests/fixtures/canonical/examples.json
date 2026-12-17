@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "z": null,
+      "a": "ガ"
+    },
+    "canonical": "{\"a\":\"ガ\",\"z\":null}",
+    "sha256": "f43b7b7d782e46a15eec807ffaf000b7867f86b1845477e8e60b458f810c6822"
+  },
+  {
+    "input": {
+      "a": "ガ",
+      "z": null
+    },
+    "canonical": "{\"a\":\"ガ\",\"z\":null}",
+    "sha256": "f43b7b7d782e46a15eec807ffaf000b7867f86b1845477e8e60b458f810c6822"
+  },
+  {
+    "input": {
+      "deadlines": {
+        "paper": null,
+        "notification": null,
+        "abstract": null
+      },
+      "conference_dates": null
+    },
+    "canonical": "{\"conference_dates\":null,\"deadlines\":{\"abstract\":null,\"notification\":null,\"paper\":null}}",
+    "sha256": "ac5a0a2a3ea32e69297e2fd6d3e86160cc11570ebd796344a3f14258c8608969"
+  }
+]

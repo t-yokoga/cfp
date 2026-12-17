@@ -1,0 +1,111 @@
+name: Update conferences
+
+on:
+  schedule:
+    - cron: "17 18 * * *" # 03:17 JST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "web/**"
+      - "data/watchlist.json"
+      - "data/overrides.json"
+      - "scripts/**"
+      - "requirements.txt"
+      - ".github/workflows/update.yml"
+
+permissions: {}
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Collect conference dates
+        env:
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_PROVIDERS: ${{ vars.LLM_PROVIDERS || 'gemini' }}
+          COMPATIBLE_URL: ${{ vars.COMPATIBLE_URL }}
+          COMPATIBLE_MODEL: ${{ vars.COMPATIBLE_MODEL }}
+          COMPATIBLE_API_KEY: ${{ secrets.COMPATIBLE_API_KEY }}
+        run: python -m scripts.main
+
+      - name: Test Python and JavaScript
+        run: |
+          pytest -q
+          if [[ -d tests_js ]]; then
+            node --test tests_js/*.test.js
+          fi
+
+      - name: Commit generated files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/conferences.json data/calendar.ics data/status.json cache/
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Update conference dates and calendar"
+          for attempt in 1 2 3 4; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            if [[ "$attempt" == 4 ]]; then
+              exit 1
+            fi
+            base=$(git rev-parse HEAD^)
+            git pull --rebase origin main
+            # A newer main run will rebuild from changed inputs.
+            if ! git diff --quiet "$base" origin/main -- scripts web data/watchlist.json data/overrides.json requirements.txt .github/workflows/update.yml; then
+              echo "::error::Collection inputs changed. Use the queued main run."
+              exit 1
+            fi
+          done
+
+      - name: Assemble Pages site
+        run: |
+          mkdir -p _site
+          cp -R web/. _site/
+          cp -R data _site/data
+          test -s _site/data/conferences.json
+          test -s _site/data/calendar.ics
+          test -s _site/data/status.json
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

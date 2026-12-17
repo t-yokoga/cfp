@@ -1,0 +1,73 @@
+{
+  "categories": [
+    "FM",
+    "SE",
+    "PL",
+    "DEP",
+    "AI",
+    "ML",
+    "SEC",
+    "SYS",
+    "OTHER"
+  ],
+  "deadline_fields": [
+    "abstract",
+    "paper",
+    "notification"
+  ],
+  "platforms": [
+    "researchr",
+    "generic"
+  ],
+  "sources": [
+    "override",
+    "researchr",
+    "generic",
+    "llm"
+  ],
+  "tz_labels": [
+    {
+      "label": "AoE",
+      "offset": "-12:00"
+    },
+    {
+      "label": "UTC",
+      "offset": "+00:00"
+    },
+    {
+      "iana": "America/Los_Angeles",
+      "label": "PT"
+    },
+    {
+      "iana": "America/New_York",
+      "label": "ET"
+    },
+    {
+      "iana": "Europe/Paris",
+      "label": "CET"
+    },
+    {
+      "label": "JST",
+      "offset": "+09:00"
+    }
+  ],
+  "warning_codes": {
+    "AMBIGUOUS_TRACK": "warn",
+    "CONFLICTING_PAGES": "warn",
+    "JS_RENDERED": "warn",
+    "LLM_EVIDENCE_REJECTED": "info",
+    "LLM_VALUE": "warn",
+    "ORDER_VIOLATION": "warn",
+    "OUT_OF_RANGE": "warn",
+    "OVERRIDE_DIFFERS": "info",
+    "PLACE_CHANGED": "info",
+    "REPROCESSED_CHANGE": "warn",
+    "SOURCE_SWITCH_CHANGE": "warn",
+    "STALE_SOURCE": "warn",
+    "TIME_ASSUMED": "info",
+    "TZ_ASSUMED": "warn",
+    "VALUE_DISAPPEARED": "warn",
+    "YEAR_AMBIGUOUS": "warn",
+    "YEAR_MISMATCH": "warn"
+  }
+}

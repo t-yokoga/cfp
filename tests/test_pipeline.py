@@ -1,0 +1,216 @@
+import json
+from datetime import UTC, datetime, timedelta
+from pathlib import Path
+
+import pytest
+import responses
+from bs4 import BeautifulSoup
+from icalendar import Calendar
+
+from scripts.config import DATA
+from scripts.extract_section import extract
+from scripts.generate_ics import generate
+from scripts.http import Client, record
+from scripts.main import Pipeline, extraction_key
+from scripts.parsers.generic import parse, choose
+from scripts.resolve_urls import matches_year, urls, probe_years, eligible
+from scripts.schemas import Series
+
+NOW = datetime(2026, 12, 17, tzinfo=UTC)
+URL = "https://example.org/2027/"
+FIXTURES = Path(__file__).parent / "fixtures/html"
+
+
+def fixture(name):
+    return (FIXTURES / f"synthetic_{name}.html").read_text()
+
+
+def series(**kwargs):
+    data = json.loads((DATA / "watchlist.json").read_bytes())["series"][0]
+    data.update(series_id="sample", url_pattern=None, urls_by_year={"2027":[URL]},
+                platform="generic", track_hint=None)
+    data.update(kwargs)
+    return Series.model_validate_json(json.dumps(data))
+
+
+def parsed(name, item, cycle=None):
+    text, short = extract(BeautifulSoup(fixture(name), "lxml"))
+    return parse(text, item, 2027, cycle, URL)
+
+
+def test_tables():
+    item = series(platform="researchr", track_hint="Research")
+    values, _ = parsed("researchr", item, "first cycle")
+    assert values["deadlines.paper"]["value"] == "2027-04-16T23:59:59-12:00"
+    assert not values["deadlines.paper"]["tz_assumed"]
+    assert parsed("researchr", item)[1][0][0] == "AMBIGUOUS_TRACK"
+    joint, _ = parsed("joint", series(track_hint="Target"))
+    assert joint["deadlines.paper"]["value"].startswith("2027-01-07")
+    assert extraction_key(item, 2027, "x", None) != extraction_key(series(), 2027, "x", None)
+
+
+def test_urls():
+    item = series(url_pattern="https://abc{yy}.example.org/{year}/")
+    assert urls(item, 2026) == ["https://abc26.example.org/2026/"]
+    assert urls(item, 2027) == [URL]
+    soup = BeautifulSoup("<title>Example 2026</title>", "lxml")
+    assert not matches_year(soup, URL, 2027, False, set())
+    assert not matches_year(soup, URL, 2026, False, set())
+    assert not matches_year(soup, "https://abc27.example.org", 2026, True, set())
+    assert not matches_year(soup, URL, 2027, False, {URL})
+    probes = {}
+    assert list(probe_years(NOW, probes)) == [2026, 2027, 2028]
+    assert len(list(probe_years(NOW, probes))) == 2
+    assert len(list(probe_years(NOW + timedelta(days=7), probes))) == 3
+    old = {"conference_dates":{"end":"2026-12-16"}}
+    assert not eligible(old, NOW.date())
+    assert eligible(old, NOW.date(), True)
+    assert not eligible(old, NOW.date() + timedelta(days=365), True)
+
+
+def test_failures():
+    page = dict(ever_succeeded=False)
+    for status in ("not_published", "transient", "transient"):
+        record(page, NOW.isoformat(), status)
+    assert page["consecutive_transient"] == 2
+    record(page, NOW.isoformat(), "ok")
+    record(page, NOW.isoformat(), "not_published")
+    assert page["last_status"] == "failed"
+    assert page["consecutive_transient"] == 0
+
+
+@pytest.fixture
+def project(tmp_path, monkeypatch):
+    monkeypatch.setattr("scripts.http.time.sleep", lambda _: None)
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "watchlist.json").write_text(json.dumps(
+        dict(schema_version=4, series=[series().model_dump(mode="json")])))
+    (data / "overrides.json").write_bytes((DATA / "overrides.json").read_bytes())
+    return tmp_path
+
+
+def run(root, n, body=None, status=200, dry=False):
+    with responses.RequestsMock() as mock:
+        mock.get("https://example.org/robots.txt", status=404)
+        mock.get(URL, body=body or fixture("dates"), status=status, content_type="text/html")
+        pipeline = Pipeline(root, NOW + timedelta(days=n), Client(), False)
+        report = pipeline.run(dry_run=dry)
+        if status == 200:
+            assert not report["errors"]
+        return pipeline.editions["sample-2027"], report
+
+
+def test_pipeline(project):
+    first, _ = run(project, 0, dry=True)
+    assert not (project / "cache").exists()
+    assert len(first["deadline_history"]) == 1
+    assert first["conference_dates"]["end"] == "2027-07-23"
+    first, _ = run(project, 0)
+    second, _ = run(project, 1)
+    assert len(second["deadline_history"]) == 1
+    assert generate([first]) == generate([second])
+    events = Calendar.from_ical(generate([first])).walk("VEVENT")
+    assert len(events) == 4
+    paper = next(e for e in events if "-paper@" in e["UID"])
+    assert "DTEND" not in paper and "DURATION" not in paper
+    assert paper.decoded("DTSTART") == datetime(2027, 1, 23, 11, 59, 59, tzinfo=UTC)
+    changed, report = run(project, 2, fixture("dates").replace("22,", "29,"))
+    assert len(changed["deadline_history"]) == 2
+    assert any(q["kind"] == "page_changed" for q in report["review_queue"])
+    for n in range(3, 6):
+        failed, report = run(project, n, status=503)
+        assert failed["deadlines"] == changed["deadlines"]
+    assert any(q["kind"] == "fetch_failing" for q in report["review_queue"])
+
+
+def test_override(project):
+    original, _ = run(project, 0)
+    path = project / "data/overrides.json"
+    edit = dict(input=None, by="test", at=NOW.isoformat())
+    override = dict(series_id="sample", year=2027, cycle=None, create=False,
+                    fields={"deadlines.paper":edit})
+    path.write_text(json.dumps(dict(schema_version=4, editions={"sample-2027": override})))
+    cleared, _ = run(project, 1)
+    assert cleared["deadlines"]["paper"] is None
+    path.write_bytes((DATA / "overrides.json").read_bytes())
+    restored, _ = run(project, 2)
+    assert restored["deadlines"] == original["deadlines"]
+    assert restored["deadline_history"] == original["deadline_history"]
+
+
+def test_conflict():
+    item = parsed("dates", series())[0]["deadlines.paper"]
+    later = dict(item, value="2027-02-03T23:59:59-12:00")
+    assert choose([item, later]) == later
+    later["_extended"] = False
+    assert choose([item, later]) is None
+
+
+def test_joint_table_takes_priority_over_other_conference_prose():
+    text = """Event | Other | Target
+Submission | Other May 28 | Target Oct 15
+Notification | Other Aug 6 | Target Dec 22
+Submission deadline for Other: May 28, 2026
+Main conferences (April 12–15, 2027)
+All the dates are AoE."""
+    values, warnings = parse(text, series(track_hint="Target"), 2027, None, URL)
+    assert not warnings
+    assert values["deadlines.paper"]["value"] == "2026-10-15T23:59:59-12:00"
+    assert values["deadlines.notification"]["value"] == "2026-12-22"
+
+
+def test_pause_and_delete(project):
+    first, _ = run(project, 0)
+    path = project / "data/watchlist.json"
+    watch = json.loads(path.read_bytes())
+    watch["series"][0]["active"] = False
+    path.write_text(json.dumps(watch))
+    with responses.RequestsMock():
+        pipeline = Pipeline(project, NOW + timedelta(days=20), Client(), False)
+        status = pipeline.run()
+        assert not status["errors"] and not status["review_queue"]
+        paused = pipeline.editions["sample-2027"]
+        assert paused["deadlines"] == first["deadlines"]
+        assert not paused["meta"]["monitoring"]
+        assert not Calendar.from_ical(generate([paused])).walk("VEVENT")
+        watch["series"] = []
+        path.write_text(json.dumps(watch))
+        assert Pipeline(project, NOW, Client(), False).run()["counts"]["editions"] == 0
+
+
+def test_manual_edition(project):
+    path = project / "data/overrides.json"
+    edit = dict(input=dict(date="2026-12-20", time="17:00", tz_label="JST"),
+                by="test", at=NOW.isoformat())
+    item = dict(series_id="sample", year=2027, cycle=None, create=True,
+                fields={"deadlines.paper":edit})
+    path.write_text(json.dumps(dict(schema_version=4, editions={"sample-2027":item})))
+    edition, report = run(project, 0, status=404)
+    assert edition["deadlines"]["paper"]["value"].endswith("+09:00")
+    assert any(q["kind"] == "unconfirmed" for q in report["review_queue"])
+
+
+def test_robots(project):
+    with responses.RequestsMock() as mock:
+        mock.get("https://example.org/robots.txt", body="User-agent: *\nDisallow: /2027/")
+        status = Pipeline(project, NOW, Client(), False).run()
+        assert len(mock.calls) == 1
+        assert status["counts"]["editions"] == 0
+        assert status["errors"][0]["stage"] == "fetch"
+
+
+def test_stale(project):
+    run(project, 0)
+    edition, _ = run(project, 15, status=503)
+    assert any(w["code"] == "STALE_SOURCE" for w in edition["meta"]["validation_warnings"])
+
+
+def test_transient(project):
+    for n in range(7):
+        with responses.RequestsMock() as mock:
+            mock.get("https://example.org/robots.txt", status=404)
+            mock.get(URL, status=503)
+            status = Pipeline(project, NOW + timedelta(days=n), Client(), False).run()
+            assert len(mock.calls) == 3
+            assert any(q["kind"] == "fetch_transient" for q in status["review_queue"]) == (n == 6)
