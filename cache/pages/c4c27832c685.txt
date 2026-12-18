@@ -147,16 +147,16 @@ Schedule Overview
 Highlights
 Organising Knowledge and the Future of (PL) Research
 Rupak Majumdar
-Verifying Everything with AI
-Swarat Chaudhuri
 Keynote: Alexandra Silva
 Alexandra Silva
+Verifying Everything with AI
+Swarat Chaudhuri
 POPL 2027 Tracks
 Artifact Evaluation | POPL Research Papers | Student Research Competition | Student Volunteers | Tutorials | Workshops and Co-located Events
 Show all tracks
 Important Dates up till Tue 12 Jan 2027
 Supporters
-x Fri 18 Dec 05:19
+x Fri 18 Dec 05:26
 POPL 2027
 contact form
 Tracks
