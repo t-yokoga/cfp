@@ -1,5 +1,32 @@
 {
   "editions": {
+    "fmics-2027": {
+      "create": true,
+      "cycle": null,
+      "fields": {
+        "city": {
+          "at": "2026-12-18T04:35:17.784Z",
+          "by": "t-yokoga",
+          "input": "Athens"
+        },
+        "conference_dates": {
+          "at": "2026-12-18T04:35:17.784Z",
+          "by": "t-yokoga",
+          "input": {
+            "end": "2027-10-22",
+            "start": "2027-10-18"
+          }
+        },
+        "country": {
+          "at": "2026-12-18T04:35:17.784Z",
+          "by": "t-yokoga",
+          "input": "Greece"
+        }
+      },
+      "note": null,
+      "series_id": "fmics",
+      "year": 2027
+    },
     "formats-2027": {
       "create": true,
       "cycle": null,
