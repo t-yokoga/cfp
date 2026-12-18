@@ -31,6 +31,9 @@ All important dates
 Toggle navigation
 Supporting POPL
 Code of Conduct
+Information for Presenters
+Information for Session Chairs
+Information for Attendees
 POPL Program
 Your Program
 Sun 10 Jan
@@ -136,6 +139,7 @@ City park across the street from the conference hotel
 Photo by Armando Solar-Lezama
 Avenida 5 de Mayo
 POPL 2027
+A scam travel company is contacting participants. They are NOT affiliated with POPL in any way. Please be careful and contact the organizers if you have any doubts.
 Registration is now open for POPL 2027 ; be sure to register before December 10th to get the early registration price ( full price list is available here ). The list of accepted papers is also now available ; the full program will be available soon.
 The annual Symposium on Principles of Programming Languages is the premier forum for the discussion of all aspects of programming languages and programming systems. Our community has produced foundational ideas that have shaped computing for decades, including type systems, program synthesis, theorem proving, static analysis, and verified systems.
 The 2027 conference and associated workshops will take place in Mexico City at the Hilton Mexico City Reforma from January 10 to January 16.
@@ -147,16 +151,16 @@ Schedule Overview
 Highlights
 Organising Knowledge and the Future of (PL) Research
 Rupak Majumdar
-Verifying Everything with AI
-Swarat Chaudhuri
 Keynote: Alexandra Silva
 Alexandra Silva
+Verifying Everything with AI
+Swarat Chaudhuri
 POPL 2027 Tracks
 Artifact Evaluation | POPL Research Papers | Student Research Competition | Student Volunteers | Tutorials | Workshops and Co-located Events
 Show all tracks
 Important Dates up till Tue 12 Jan 2027
 Supporters
-x Fri 18 Dec 05:43
+x Fri 18 Dec 23:00
 POPL 2027
 contact form
 Tracks

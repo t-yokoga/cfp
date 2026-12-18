@@ -1,220 +1,30 @@
-Mon 11 - Tue 12 January 2027 Mexico City, Mexico
-Venue: Hilton Mexico City Reforma
-| 09:00 - 10:00 | Invited Talk VMCAI 2027 at Diego 2
-| | |
-| 09:00 60m Keynote | | From Ideal Properties to Computable Guarantees: Abstract Interpretation for Modeling and Verifying Program Properties VMCAI 2027 Isabella Mastroeni University of Verona
-| 10:30 - 12:10 | Program Verification VMCAI 2027 at Diego 2
-| | |
-| 10:30 30m Talk | | Incremental Invariant Synthesis via Closed Forms VMCAI 2027 Malachi McInvale , Grigory Fedyukovich Florida State University
-| 11:00 30m Talk | | PaSTTeL: Parallel analysiS framework for Termination and non-Termination of Lasso programs VMCAI 2027 Anissa Kheireddine LRDE , Souheib Baarir , Hugo DE SA PEREIRA PINTO Dowsers
-| 11:30 30m Talk | | Verifying Fault Robustness by Type Checking: A Verified Information-Flow Approach VMCAI 2027 Vadim Zaliva Tufts University, USA , Valerii Huhnin , Jeffrey S. Foster Tufts University
-| 12:30 - 14:00 | Lunch POPL Catering at Alberto 1
-| | |
-| 12:30 90m Lunch | | Lunch POPL Catering
-| 14:10 - 15:30 | Abstract Interpretation & Data Flow VMCAI 2027 at Diego 2
-| | |
-| 14:10 30m Talk | | Algebraic and Relational Abstractions for Fixed Size Memory Blocks VMCAI 2027 Matthieu Lemerre Université Paris-Saclay - CEA LIST , Julien Simonnet Université Paris-Saclay - CEA LIST , Mihaela Sighireanu University Paris-Saclay, ENS Paris-Saclay, CNRS, LMF
-| 14:40 30m Talk | | Taint Analysis via Heap-Aware Propagation VMCAI 2027 Yusen Su University of Waterloo; Black Duck Software , Jorge A. Navas Amazon Web Services , Arie Gurfinkel University of Waterloo
-| 15:10 20m Meeting | | Business Meeting VMCAI 2027 C: Caterina Urban Inria - École Normale Supérieure , C: Dominik Klumpp LIX, CNRS, Ecole Polytechnique
-| 16:00 - 18:00 | Quantum & Probability VMCAI 2027 at Diego 2
-| | |
-| 16:00 30m Talk | | (In)completeness of Quantum Abstract Interpretation VMCAI 2027 Sattwik Das , Roberto Giacobazzi University of Arizona , Nicola Assolini Quantinuum
-| 16:30 30m Talk | | Modal Characterization of Conditional-Effect Bisimulation and Minimum-Depth Witnesses VMCAI 2027 Anran Cui , Yuxin Deng Shanghai University of Finance and Economics
-| 17:00 30m Talk | | Scenario-Based Risk Certificates for Multi-Property Vulnerability Discovery in Parametric MDPs VMCAI 2027 Zhiming Chi Institute of Software, Chinese Academy of Sciences , Andrea Turrini Institute of Software, Chinese Academy of Sciences , Yong Li Institute of Software, Chinese Academy of Sciences , Lijun Zhang Institute of Software, Chinese Academy of Sciences
-| 17:30 30m Talk | | Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs VMCAI 2027 Ishara Mawelle Kankanamge , Joshua Jeppson Utah State University , Bingqing Hu Utah State University , Landon Taylor Utah State University , Zhen Zhang Utah State University , Yihao Sun , Steve Petruzza
-| 09:00 - 10:00 | Invited Talk VMCAI 2027 at Diego 2
-| | |
-| 09:00 60m Keynote | | Correctness of Compaction in Apache Iceberg VMCAI 2027 Cezara Drăgoi AWS / ENS
-| 10:30 - 12:10 | Invited Talk & Automata Learning VMCAI 2027 at Diego 2
-| | |
-| 10:30 60m Talk | | TBA VMCAI 2027 Umang Mathur National University of Singapore
-| 11:30 30m Talk | | Leveraging Restrictions to Optimize Register Automata Learning VMCAI 2027 Paul Fiterau-Brostean Uppsala University , Bengt Jonsson Uppsala University , Konstantinos (Kostis) Sagonas Uppsala University and Nat. Tech. Univ. of Athens , Fredrik Tåquist Uppsala University
-| 12:30 - 14:00 | Lunch POPL Catering at Alberto 1
-| | |
-| 12:30 90m Lunch | | Lunch POPL Catering
-| 14:10 - 15:30 | Artificial Intelligence VMCAI 2027 at Diego 2
-| | |
-| 14:10 30m Talk | | Counterexample-Guided Branching via Directional Relaxation Gaps for Neural Network Verification VMCAI 2027 Jingyang Li Shanghai Jiao Tong University , Fu Song Institute of Software at Chinese Academy of Sciences; University of Chinese Academy of Sciences; Nanjing Institute of Software Technology , Guoqiang Li Shanghai Jiao Tong University
-| 14:40 30m Talk | | Human-Gated AI Assistance for Reusable C Verification: A Case Study on mini-gmp and Numerical C Programs VMCAI 2027 Hanyang Wang , Xiwei Wu Shanghai Jiao Tong University , Zhexi Liu , Lixiang Wang Shanghai Jiao Tong University , Shushu Wu Shanghai Jiao Tong University , Lihan Xie Shanghai Jiao Tong University , Guoqiang Li Shanghai Jiao Tong University , Qinxiang Cao Shanghai Jiao Tong University
-| 16:00 - 18:00 | Theorem Proving, Decision Procedures & SMT VMCAI 2027 at Diego 2
-| | |
-| 16:00 30m Talk | | A polynomial time algorithm for {\bf F}-QLP feasibility over Horn constraint systems VMCAI 2027 Piotr Wojciechowski West Virginia University, USA , A. Subramani , K. Subramani
-| 16:30 30m Talk | | Hashing Theorems Modulo Rewrites and Binder Permutation Enables Equivalence Search over 200k Mathlib Theorems VMCAI 2027 Samuel Leßmann , Simon Henniger Harvard University , Gabriel Poesia , Nada Amin Harvard University
-| 17:00 30m Talk | | Scalable Offloading Feasibility Verification for Mobile Edge Computing via Spatiotemporal Abstraction VMCAI 2027 SangEun Park DGIST , Chung-Wei Lin National Taiwan University , BaekGyu Kim DGIST
-| Title
-| Algebraic and Relational Abstractions for Fixed Size Memory Blocks VMCAI 2027 Matthieu Lemerre , Julien Simonnet , Mihaela Sighireanu
-| A polynomial time algorithm for {\bf F}-QLP feasibility over Horn constraint systems VMCAI 2027 Piotr Wojciechowski , A. Subramani , K. Subramani
-| Counterexample-Guided Branching via Directional Relaxation Gaps for Neural Network Verification VMCAI 2027 Jingyang Li , Fu Song , Guoqiang Li
-| Hashing Theorems Modulo Rewrites and Binder Permutation Enables Equivalence Search over 200k Mathlib Theorems VMCAI 2027 Samuel Leßmann , Simon Henniger , Gabriel Poesia , Nada Amin
-| Human-Gated AI Assistance for Reusable C Verification: A Case Study on mini-gmp and Numerical C Programs VMCAI 2027 Hanyang Wang , Xiwei Wu , Zhexi Liu , Lixiang Wang , Shushu Wu , Lihan Xie , Guoqiang Li , Qinxiang Cao
-| (In)completeness of Quantum Abstract Interpretation VMCAI 2027 Sattwik Das , Roberto Giacobazzi , Nicola Assolini
-| Incremental Invariant Synthesis via Closed Forms VMCAI 2027 Malachi McInvale , Grigory Fedyukovich
-| Leveraging Restrictions to Optimize Register Automata Learning VMCAI 2027 Paul Fiterau-Brostean , Bengt Jonsson , Konstantinos (Kostis) Sagonas , Fredrik Tåquist
-| Modal Characterization of Conditional-Effect Bisimulation and Minimum-Depth Witnesses VMCAI 2027 Anran Cui , Yuxin Deng
-| PaSTTeL: Parallel analysiS framework for Termination and non-Termination of Lasso programs VMCAI 2027 Anissa Kheireddine , Souheib Baarir , Hugo DE SA PEREIRA PINTO
-| Scalable Offloading Feasibility Verification for Mobile Edge Computing via Spatiotemporal Abstraction VMCAI 2027 SangEun Park , Chung-Wei Lin , BaekGyu Kim
-| Scenario-Based Risk Certificates for Multi-Property Vulnerability Discovery in Parametric MDPs VMCAI 2027 Zhiming Chi , Andrea Turrini , Yong Li , Lijun Zhang
-| Taint Analysis via Heap-Aware Propagation VMCAI 2027 Yusen Su , Jorge A. Navas , Arie Gurfinkel
-| Verifying Fault Robustness by Type Checking: A Verified Information-Flow Approach VMCAI 2027 Vadim Zaliva , Valerii Huhnin , Jeffrey S. Foster
-| Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs VMCAI 2027 Ishara Mawelle Kankanamge , Joshua Jeppson , Bingqing Hu , Landon Taylor , Zhen Zhang , Yihao Sun , Steve Petruzza
-Category | Page limit*
-Regular papers | 20 pages
-Tool papers | 12 pages
-Case studies | 20 pages
-Important Dates AoE (UTC-12)
-The artifact evaluation will be done in parallel with the evaluation of the submitted paper. Since VMCAI has a tight schedule, we ask authors who intend to submit their artifact to register it in advance, so that the smoke test phase may begin immediately on the artifact submission deadline. The registration amounts to creating the submission in EasyChair.
-What | When
-Artifact registration | ~~September 18, 2026~~ September 25, 2026
-Artifact submission deadline | ~~September 23, 2026~~ September 30, 2026
-Artifact smoke test phase notification | ~~September 29, 2026~~ October 7, 2026
-Artifact end of response period | ~~October 2, 2026~~ October 10, 2026
-Artifact notification | November 6, 2026
-Each artifact will be reviewed by at least two members of the artifact evaluation committee. Reviewers will read the paper and explore the artifact to evaluate how well it supports the claims and results of the paper. The evaluation is based on the following questions.
-Is the artifact consistent with the paper and the claims made by the paper?
-Are the results of the paper replicable through the artifact?
-Is the artifact complete, i.e., how many of the results of the paper are replicable?
-Is the artifact well-documented?
-Is the artifact easy to use?
-The artifact evaluation is performed in the following two phases.
-In the smoke test phase, reviewers will download the artifact, read the instructions, set up the artifact on their machines, and attempt to run the provided smoke tests (see below for Submission contents). In this phase, reviewers will look for setup problems (e.g., corrupted or missing files, crashes on simple examples, etc.), and inform the authors about any detected problems. If problems are encountered, the authors will only get 3 days to respond to the reviews and possibly update the artifact. Since this fixing period is rather short, we highly recommend the authors to test their artifact thoroughly before sending the submission, possibly on different machines.
-In the full review phase, reviewers will read the paper and try to reproduce any experiments and evaluate the artifact w.r.t. the questions detailed above.
-| Early Rate | Standard Rate
-Student Registration | $500 | $600
-Regular Registration | $600 | $700
-Fri 20 Nov 2026 Camera Ready
-Fri 6 Nov 2026 Notification
-Sat 10 Oct 2026 Artifact Smoke Test Response
-Wed 7 Oct 2026 Artifact Smoke Test Notification
-Wed 30 Sep 2026 Artifact Submission
-Wed 30 Sep 2026 Paper Submission
-Fri 25 Sep 2026 Artifact Registration
-Wed 23 Sep 2026 Paper Registration
-co-located with POPL 2027
-Toggle navigation
-VMCAI Program
-Your Program
-Mon 11 Jan
-Tue 12 Jan
-Track/Call
-VMCAI 2027 Committees
-Track Committees
-Organizing Committee
-Steering Committee
-Program Committee
-Artifact Evaluation Committee
-Contributors
-People Index
-Search
-Series
-VMCAI 2027
-VMCAI 2026
-VMCAI 2025
-VMCAI 2024
-VMCAI 2023
-VMCAI 2022
-VMCAI 2021
-VMCAI 2020
-VMCAI 2019
-VMCAI 2018
-VMCAI 2017
-VMCAI
-Sign in
-Sign up
-28th International Conference on Verification, Model Checking, and Abstract Interpretation (VMCAI 2027) VMCAI 2027
-About
+Important Dates
+Date | Event
+January 21, 2027 | Abstract submission deadline
+January 28, 2027 | Paper submission deadline
+February 04, 2027 | Artifact submission deadline
+March 05, 2027 | Notification of acceptance
+April 14–15, 2027 | Symposium
+All deadlines are AoE (anywhere on Earth).
+Home
+Committees
 Program
-Accepted Papers
-Registration
-Call for Artifacts
 Call for Papers
-Welcome to the website of the 28th International Conference on Verification, Model Checking, and Abstract Interpretation (VMCAI 2027).
-VMCAI provides a forum for researchers from the communities of Verification, Model Checking, and Abstract Interpretation, facilitating interaction, cross-fertilization, and advancement of hybrid methods that combine these and related areas. VMCAI 2027 will be the 28th edition in the series. VMCAI 2027 will take place during January 11-12, 2027 as a physical (in-person) event in Mexico City, Mexico, co-located with POPL 2027.
-Sponsorship
-VMCAI is welcoming diamond, silver and bronze sponsors.
+Artifact Evaluation
 Invited Speakers
-TBA
-Umang Mathur
-From Ideal Properties to Computable Guarantees: Abstract Interpretation for Modeling and Verifying Program Properties
-Isabella Mastroeni
-Correctness of Compaction in Apache Iceberg
-Cezara Drăgoi
-Dates
-Plenary
-This program is tentative and subject to change.
-Program Display Configuration
-Time Zone
-(GMT-12:00) AoE (Anywhere On Earth) (GMT-11:00) Midway Island, Samoa (GMT-10:00) Hawaii-Aleutian (GMT-10:00) Hawaii (GMT-09:30) Marquesas Islands (GMT-09:00) Gambier Islands (GMT-09:00) Alaska (GMT-08:00) Tijuana, Baja California (GMT-08:00) Pitcairn Islands (GMT-08:00) Pacific Time (US & Canada) (GMT-07:00) Mountain Time (US & Canada) (GMT-06:00) Chihuahua, La Paz, Mazatlan (GMT-07:00) Arizona (GMT-06:00) Saskatchewan, Central America (GMT-06:00) Guadalajara, Mexico City, Monterrey (GMT-05:00) Easter Island (GMT-05:00) Cancun (GMT-06:00) Central Time (US & Canada) (GMT-05:00) Eastern Time (US & Canada) (GMT-04:00) Cuba (GMT-05:00) Bogota, Lima, Quito, Rio Branco (GMT-04:00) Caracas (GMT-03:00) Santiago (GMT-04:00) La Paz (GMT-03:00) Faukland Islands (GMT-04:00) Manaus, Amazonas, Brazil (GMT-04:00) Atlantic Time (Goose Bay) (GMT-04:00) Atlantic Time (Canada) (GMT-03:30) Newfoundland (GMT-03:00) UTC-3 (GMT-03:00) Montevideo (GMT-03:00) Miquelon, St. Pierre (GMT-02:00) Greenland (GMT-03:00) Buenos Aires (GMT-03:00) Brasilia, Distrito Federal, Brazil (GMT-02:00) Mid-Atlantic (GMT-01:00) Cape Verde Is. (GMT-01:00) Azores (UTC) Coordinated Universal Time (GMT) Belfast (GMT) Dublin (GMT) Lisbon (GMT) London (GMT) Monrovia, Reykjavik (GMT+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna (GMT+01:00) Belgrade, Bratislava, Budapest, Ljubljana, Prague (GMT+01:00) Brussels, Copenhagen, Madrid, Paris (GMT+01:00) West Central Africa (GMT+02:00) Windhoek (GMT+02:00) Athens (GMT+02:00) Beirut (GMT+02:00) Cairo (GMT+02:00) Gaza (GMT+02:00) Harare, Pretoria (GMT+02:00) Jerusalem (GMT+03:00) Minsk (GMT+03:00) Syria (GMT+03:00) Moscow, St. Petersburg, Volgograd (GMT+03:00) Nairobi (GMT+03:30) Tehran (GMT+04:00) Abu Dhabi, Muscat (GMT+04:00) Yerevan (GMT+04:30) Kabul (GMT+05:00) Ekaterinburg (GMT+05:00) Tashkent (GMT+05:30) Chennai, Kolkata, Mumbai, New Delhi (GMT+05:45) Kathmandu (GMT+06:00) Astana, Dhaka (GMT+07:00) Novosibirsk (GMT+06:30) Yangon (Rangoon) (GMT+07:00) Bangkok, Hanoi, Jakarta (GMT+07:00) Krasnoyarsk (GMT+08:00) Beijing, Chongqing, Hong Kong, Urumqi (GMT+08:00) Irkutsk, Ulaan Bataar (GMT+08:00) Perth (GMT+08:45) Eucla (GMT+09:00) Osaka, Sapporo, Tokyo (GMT+09:00) Seoul (GMT+09:00) Yakutsk (GMT+10:30) Adelaide (GMT+09:30) Darwin (GMT+10:00) Brisbane (GMT+11:00) Hobart (GMT+10:00) Vladivostok (GMT+11:00) Lord Howe Island (GMT+11:00) Solomon Is., New Caledonia (GMT+11:00) Magadan (GMT+12:00) Norfolk Island (GMT+12:00) Anadyr, Kamchatka (GMT+13:00) Auckland, Wellington (GMT+12:00) Fiji, Kamchatka, Marshall Is. (GMT+13:45) Chatham Islands (GMT+13:00) Nuku'alofa (GMT+14:00) Kiritimati
-Time Band
--
-Save
-Close
-× You're viewing the program in a time zone which is different from your device's time zone change time zone
-Mon 11 Jan
-Displayed time zone: Guadalajara, Mexico City, Monterrey change
-Tue 12 Jan
-Displayed time zone: Guadalajara, Mexico City, Monterrey change
-Accepted Papers
-Accepted Papers
-Call for Papers
-VMCAI provides a forum for researchers from the communities of Verification, Model Checking, and Abstract Interpretation , facilitating interaction, cross-fertilization, and advancement of hybrid methods that combine these and related areas. VMCAI 2027 will be the 28th edition in the series.
-VMCAI 2027 will take place on January 11–12, 2027 as a physical (in-person) event in Mexico City, Mexico , co-located with POPL 2027 . For each accepted paper, at least one author is required to register for the conference and present the paper in person.
-List of Topics
-The program will consist of refereed research papers as well as invited talks. Research contributions may report new results, experimental evaluations, and comparisons of existing techniques.
-Topics include, but are not limited to:
-program verification
-model checking
-abstract interpretation
-abstract domains
-program synthesis
-static analysis
-type systems
-deductive methods
-program logics
-first-order theories
-decision procedures
-interpolation
-Horn clause solving
-program certification
-separation logic
-probabilistic programming and analysis
-error diagnosis
-detection of bugs and security vulnerabilities
-program transformations
-hybrid and cyber-physical systems
-concurrent and distributed systems
-verification for quantum computation
-analysis of numerical properties
-analysis of smart contracts
-analysis of neural networks
-case studies on all of the above topics
-Submission Guidelines
-Submissions must follow the Springer LNCS format . Please refer to Springer’s author instructions and templates .
-Submission is via EasyChair .
-All accepted papers will be published in Springer’s Lecture Notes in Computer Science (LNCS) series. The corresponding author of each accepted paper must complete and sign a License-to-Publish form when submitting the camera-ready version.
-Paper Categories
-*Page limits exclude references.
-Regular Papers
-Regular papers should clearly identify and justify an advance in the field of verification, abstract interpretation, or model checking . Where applicable, they should be supported by experimental validation.
-Regular papers should contain original research and sufficient detail to assess the merits and relevance of the contribution. They will be evaluated on the basis of a combination of correctness, technical depth, significance, novelty, clarity, and elegance .
-Tool Papers
-Tool papers should present a new tool, a new tool component, or novel extensions to an existing tool . They should provide a short description of the theoretical foundations with relevant citations and emphasize design and implementation concerns, including software architecture and core data structures.
-A tool paper should give a clear account of the tool’s functionality, discuss its practical capabilities with reference to the type and size of problems it can handle, describe experience with realistic case studies, and, where applicable, provide a rigorous experimental evaluation.
-Papers presenting extensions to existing tools should clearly focus on the improvements or extensions with respect to previously published versions, preferably substantiated by data on enhancements in terms of resources and capabilities.
-Authors are strongly encouraged to make their tools publicly available and submit an artifact.
-Case Studies
-Case studies are expected to describe the use of verification, model checking, and abstract interpretation techniques in new application domains or industrial settings.
-Papers in this category do not necessarily need to present original research results but are expected to contain novel applications of formal methods techniques as well as an evaluation of these techniques in the chosen application domain.
-Such papers are encouraged to discuss the unique challenges of transferring research ideas to a real-world setting and reflect on lessons learned from this technology transfer experience. Shorter case study papers are also welcome.
-Review Process
-Regular paper submissions will undergo a double-blind review process.
-Authors submitting regular papers should ensure that their manuscripts are properly anonymized.
-Artifacts
-VMCAI 2027 offers authors the option to submit an artifact alongside their paper. Artifacts include any additional material that substantiates the claims made in the paper and, ideally, enables the reported results to be fully reproducible.
-Artifact evaluation is conducted alongside the paper review , and its outcome may influence the final acceptance decision .
-Authors of tool papers are strongly encouraged to make their tools publicly available and submit an artifact.
-Additional Information
-References do not count toward the page limit.
-Authors may include a clearly marked appendix after the references. Appendices are not subject to the page limit , but reviewers are not required to read them .
-Simultaneous submissions to other conferences with proceedings, or submissions of material that has already been published elsewhere, are not permitted .
-Call for Artifacts
-VMCAI 2027 makes available the option to submit an artifact along with a paper. Artifacts are any additional material that substantiates the claims made in the paper, and ideally makes them fully replicable. For some papers, these artifacts are as important as the paper itself because they provide cruc
+Venue
+About SPIN
+SPIN 2027
+33rd International Symposium on Model Checking Software
+Co-located with ETAPS 2027 in Copenhagen, Denmark.
+April 14–15, 2027.
+The 33rd International SPIN symposium on Model Checking of Software (SPIN 2027) will be held in Copenhagen, Denmark, on 14 and 15 April 2027. SPIN 2027 is the latest in a successful series of workshops and symposia for practitioners and researchers interested in symbolic and state space-based techniques for the validation and analysis of software systems. Techniques and empirical evaluations based on explicit representations of state spaces, as implemented in the SPIN model checker or other tools, or techniques based on the combination of explicit representations with other representations, are the focus of this symposium.
+SPIN 2027 will be co-located with the 30th European Joint Conferences on Theory and Practice of Software ( ETAPS 2027 ).
+Committees
+Program Chairs : Carlos E. Budde and Emily Yu
+Artifact Evaluation Chairs : Laura Bussi and Katalin Fazekas
+Program Committee : See the Committees page for the full list of Program Committee members.
+See the Committees page for organizer contact details.
+Sponsors
+Back to top
+Header photo: Nyhavn-panorama by Scythian, CC BY-SA 3.0 . Cropped to fit.
