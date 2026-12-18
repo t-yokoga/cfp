@@ -41,6 +41,8 @@ class Series(Model):
     categories: list[Literal[*ENUMS["categories"]]] = Field(min_length=1)
     active: bool
     auto_metadata: bool = False
+    track_catalogs: bool = False
+    conffinder_by_year: dict[Annotated[str, Field(pattern=r"^\d{4}$")], URL] = Field(default_factory=dict)
     rankings: Rankings
     platform: Literal[*ENUMS["platforms"]]
     url_pattern: str | None
@@ -51,6 +53,14 @@ class Series(Model):
     note: str | None
     updated_at: AwareDatetime
     updated_by: Text
+
+    @field_validator("conffinder_by_year")
+    @classmethod
+    def conference_listings(cls, value):
+        from .catalogs import is_conffinder
+        if not all(is_conffinder(url) for url in value.values()):
+            raise ValueError("Expected ConfFinder conference detail URLs")
+        return value
 
     @field_validator("url_pattern")
     @classmethod

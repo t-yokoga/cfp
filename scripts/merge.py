@@ -7,7 +7,7 @@ from .timeutil import deadline
 from .validate import validate, warning
 
 LOCATION_FIELDS = ("place", "venue", "city", "country")
-PRIORITY = ["researchr", "generic", "llm"]
+PRIORITY = ["researchr", "generic", "llm", "catalog"]
 
 
 def manual(key, value):

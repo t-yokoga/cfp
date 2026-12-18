@@ -71,5 +71,5 @@ export class GitHub {
 
 export function automatic(state,id,key) {
   const entries = state.auto_values[id]?.[key];
-  return entries?.researchr?.value ?? entries?.generic?.value ?? entries?.llm?.value ?? null;
+  return entries?.researchr?.value ?? entries?.generic?.value ?? entries?.llm?.value ?? entries?.catalog?.value ?? null;
 }

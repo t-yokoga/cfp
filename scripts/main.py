@@ -13,6 +13,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from . import config
+from .catalogs import Catalogs, official_url
 from .extract_section import extract
 from .generate_ics import generate
 from .http import Client, record, unpublished
@@ -66,6 +67,7 @@ class Pipeline:
         self.now = now
         self.stamp = now.isoformat()
         self.client = client
+        self.catalogs = Catalogs(client)
         self.force = force
         self.files = {}
         self.errors = []
@@ -86,7 +88,7 @@ class Pipeline:
         self.editions = {}
         self.overrides = Overrides.model_validate_json((root / "data/overrides.json").read_bytes()).editions
 
-    def fetch(self, series, year, url):
+    def fetch(self, series, year, url, *, discovered=False):
         key = hashlib.sha1(url.encode()).hexdigest()[:12]
         page = self.state["pages"].setdefault(url, dict(
             key=key, final_url=None, content_hash=None, prev_hash=None,
@@ -109,6 +111,13 @@ class Pipeline:
                 not matches_year(soup, response.url, year, short, others)):
             record(page, self.stamp, "not_published")
             return None
+        if discovered:
+            heading = " ".join(node.get_text(" ", strip=True) for node in soup.select("title,h1,h2"))
+            same_year = re.search(rf"(?<!\d){year}(?!\d)", response.url + " " + heading)
+            short_key = re.escape(series.acronym) + rf"[-_]?{year % 100:02}(?!\d)"
+            if not official_url(response.url) or not (same_year or re.search(short_key, response.url, re.I)):
+                record(page, self.stamp, "not_published")
+                return None
         self.finals[response.url] = year
         if series.auto_metadata and (metadata := extract_metadata(soup)):
             known = self.state.setdefault("series_metadata", {}).setdefault(series.series_id, {})
@@ -145,6 +154,34 @@ class Pipeline:
         unresolved = [issue for issue in issues if issue[1] not in additions]
         return (values, unresolved + rejected), True
 
+    def collection_pages(self, series, year, cycles, candidates, fallback):
+        known = list(candidates)
+        if series.track_catalogs or str(year) in series.conffinder_by_year:
+            for key in cycles:
+                stored = self.state["auto_values"].get(key, {}).get("urls.home", {}).get("generic", {})
+                previous = stored.get("value", {})
+                discovered = previous.get("value") if previous.get("_catalog_discovered") else None
+                if official_url(discovered) and discovered not in known:
+                    known.append(discovered)
+        found = False
+        for url in known:
+            discovered = url not in candidates
+            if result := self.fetch(series, year, url, discovered=discovered):
+                found = True
+                yield url, result, discovered
+        if found or not (series.track_catalogs or str(year) in series.conffinder_by_year):
+            return
+        values, links, failures = self.catalogs.lookup(series, year)
+        self.errors.extend(dict(series_id=series.series_id, stage="catalog", url=url, message=message)
+                           for url, message in failures)
+        for url in links:
+            if url in known:
+                continue
+            if result := self.fetch(series, year, url, discovered=True):
+                yield url, result, True
+                return
+        fallback.update(values)
+
     def collect(self, series, year, cycles):
         self.scans[series.series_id, year] = {}
         candidates = urls(series, year)
@@ -154,11 +191,14 @@ class Pipeline:
         cache = self.state["extractions"]
         deadlines_found = False
         home_verified = False
-        for url in candidates:
-            result = self.fetch(series, year, url)
-            if result is None:
-                continue
+        fallback = {}
+        switched_home = None
+        official_origin = None
+        for url, result, discovered in self.collection_pages(series, year, cycles, candidates, fallback):
             text, short, content_hash, final = result
+            official_origin = official_origin or final
+            if discovered:
+                switched_home = final
             if url == home:
                 home_verified = True
             researchr_landing = url == home and researchr_home(url) == url and (
@@ -189,12 +229,17 @@ class Pipeline:
                 pages[key].append(values)
             deadlines_found = all("deadlines.paper" in items[-1] for items in pages.values())
         for key, items in pages.items():
-            if items:
+            if fallback:
+                items.append(deepcopy(fallback))
+            if official_origin:
                 source = next((page["deadlines.paper"] for page in items if "deadlines.paper" in page), None)
                 origin = source["source_url"] if source else next(
-                    (value["source_url"] for page in items for value in page.values()), candidates[0])
+                    (value["source_url"] for page in items for value in page.values()), official_origin)
                 items[0]["urls.cfp"] = dict(value=origin, source="generic", source_url=origin)
-                if home and (researchr_home(home) is None or home_verified):
+                if switched_home:
+                    items[0]["urls.home"] = dict(value=switched_home, source="generic", source_url=switched_home,
+                                                 _catalog_discovered=True)
+                elif home and (researchr_home(home) is None or home_verified):
                     items[0]["urls.home"] = dict(value=home, source="generic", source_url=home)
         return pages, warnings
 
@@ -204,7 +249,9 @@ class Pipeline:
         targets = {}
         if series.active:
             probes = self.state["probes"].setdefault(sid, {})
-            for year in probe_years(self.now, probes):
+            years = set(probe_years(self.now, probes))
+            years.update(int(year) for year in series.conffinder_by_year if int(year) >= today.year)
+            for year in sorted(years):
                 for number, hint in enumerate(series.cycle_hints or [None], 1):
                     cycle = number if series.cycle_hints else None
                     key = f"{sid}-{year}" + (f"-c{cycle}" if cycle else "")

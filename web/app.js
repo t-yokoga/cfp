@@ -89,6 +89,7 @@ function venueDetails(e) {
     location.append(anchor);
   }
   if (region.length) location.append(el('span', region.join(', ')));
+  else if (!e.venue && e.place) location.append(el('span', e.place));
   return location;
 }
 
@@ -98,6 +99,7 @@ function showDates(e) {
   if (e.urls.home) detail.append(link(e.urls.home, e.urls.home));
   const event = el('section');
   event.append(el('h3', '会期・開催地'), el('strong', periodText(e.conference_dates)), venueDetails(e));
+  if (e.meta.sources?.includes('catalog') && !e.urls.home) event.append(el('p', '会期・開催地の参考情報。公式サイトは確認待ちです。'));
   if (e.conference_dates?.source_url) {
     event.append(link(e.conference_dates.source_url, '会期の出典'));
   }

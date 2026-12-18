@@ -307,3 +307,58 @@ def test_deadlines_from_description_list_and_ordinal_dates():
     assert values["deadlines.abstract"]["value"] == "2027-02-15T23:59:59-12:00"
     assert values["deadlines.paper"]["value"] == "2027-02-22T23:59:59-12:00"
     assert values["deadlines.notification"]["value"] == "2027-04-20"
+
+
+@responses.activate
+def test_catalog_tracking_switches_to_verified_official_page(project):
+    from scripts.catalogs import CCFDDL
+
+    finder = "https://conffinder.com/conference/sample-2027"
+    official = "https://sample.example.org/2027/"
+    item = series(acronym="SAMPLE", track_catalogs=True, conffinder_by_year={"2027":finder}, urls_by_year={})
+    (project / "data/watchlist.json").write_text(json.dumps(
+        dict(schema_version=4, series=[item.model_dump(mode="json")])))
+
+    def catalogs(link=None):
+        responses.get("https://conffinder.com/robots.txt", status=404)
+        responses.get("https://ccfddl.com/robots.txt", status=404)
+        responses.get(CCFDDL, json=[dict(title="SAMPLE", confs=[
+            dict(year=2027, date="July 5–9, 2027", place="Helsinki, Finland", link=link)])])
+        event = {"@type":"Event", "startDate":"2027-07-05", "endDate":"2027-07-09",
+                 "location":{"address":{"addressLocality":"Helsinki","addressCountry":"Finland"}}}
+        responses.get(finder, body='<script type="application/ld+json">'+json.dumps(event)+'</script>')
+
+    catalogs()
+    first = Pipeline(project, NOW, Client(), False, no_llm=True)
+    first.run()
+    pending = first.editions["sample-2027"]
+    assert pending["urls"] == {"home":None, "cfp":None}
+    assert pending["conference_dates"]["source"] == "catalog"
+    assert pending["conference_dates"]["source_url"] == finder
+    assert (pending["city"], pending["country"]) == ("Helsinki", "Finland")
+    assert pending["deadlines"]["paper"] is None
+
+    responses.reset()
+    catalogs(official)
+    responses.get("https://sample.example.org/robots.txt", status=404)
+    responses.get(official, body="""<h1>Sample 2027</h1>
+        <p>Conference dates: July 6–9, 2027</p>
+        <p>Paper submission: May 10, 2027 AoE</p>""")
+    second = Pipeline(project, NOW + timedelta(days=1), Client(), False, no_llm=True)
+    second.run()
+    switched = second.editions["sample-2027"]
+    assert switched["urls"]["home"] == official
+    assert switched["conference_dates"]["start"] == "2027-07-06"
+    assert switched["conference_dates"]["source"] == "generic"
+    assert switched["deadlines"]["paper"]["source_url"] == official
+
+    responses.reset()
+    responses.get("https://ccfddl.com/robots.txt", status=404)
+    responses.get(CCFDDL, json=[])
+    responses.get("https://sample.example.org/robots.txt", status=404)
+    responses.get(official, body="""<h1>Sample 2027</h1>
+        <p>Paper submission: May 10, 2027 AoE</p>""")
+    third = Pipeline(project, NOW + timedelta(days=2), Client(), False, no_llm=True)
+    third.run()
+    assert third.editions["sample-2027"]["urls"]["home"] == official
+    assert all(call.request.url != finder for call in responses.calls)

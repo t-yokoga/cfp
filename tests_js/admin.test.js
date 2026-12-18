@@ -81,4 +81,8 @@ test('new series can be registered with only an acronym and conference URL', () 
   assert.deepEqual(Object.keys(researchr.urls_by_year), ['2028']);
   assert.deepEqual(Object.keys(registration('Example', 'https://example.org/', 2026).urls_by_year), ['2026']);
   assert.throws(() => registration('Example', 'ftp://example.org/', 2026));
+  assert.equal(registration('Example', '', 2026).track_catalogs, true);
+  const listing = registration('Example', 'https://conffinder.com/conference/example-2027', 2026);
+  assert.deepEqual(listing.urls_by_year, {});
+  assert.equal(listing.conffinder_by_year['2027'], 'https://conffinder.com/conference/example-2027');
 });

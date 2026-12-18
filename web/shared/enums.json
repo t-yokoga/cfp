@@ -23,7 +23,8 @@
     "override",
     "researchr",
     "generic",
-    "llm"
+    "llm",
+    "catalog"
   ],
   "tz_labels": [
     {

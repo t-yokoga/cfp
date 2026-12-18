@@ -1,5 +1,5 @@
 import {main,el,box,panel,input,label,button,link,select,safe,nowYear} from './ui.js';
-import {registration} from './register-series.js';
+import {isConfFinder,registration} from './register-series.js';
 
 function addSeries(app, back) {
   const acronym = input();
@@ -16,8 +16,8 @@ function addSeries(app, back) {
     }, back);
   }, 'primary');
   main.replaceChildren(box(button('← シリーズ', back), el('h2', 'シリーズを追加')),
-    panel(null, label('略称', acronym), label('URL', url),
-      el('p', '登録後は、次回の定期収集を待つか、シリーズ一覧から収集を手動実行できます。URLから開催年を読み取れない場合は今年の開催回として登録します。', 'hint')),
+    panel(null, label('略称', acronym), label('公式サイトまたはConfFinderのURL（任意）', url),
+      el('p', '公式サイトが未定なら、ConfFinderの会議詳細URLを入力するか、空欄でCCFDDLを追跡できます。URLから開催年を読み取れない場合は今年の開催回として登録します。', 'hint')),
     box(save));
   acronym.focus();
 }
@@ -65,6 +65,19 @@ export function editSeries(app, old, focusYear) {
     preview.replaceChildren(...[nowYear,nowYear+1].map(year=>link(expand(year))));
   };
   pattern.oninput();
+  const trackCatalogs = input(s.track_catalogs,'checkbox');
+  const listings = el('div');
+  function addListing(year='', url='') {
+    const y = input(year,'number'), address = input(url,'url');
+    const row = box(label('開催年',y),label('ConfFinder会議詳細URL',address));
+    if (app.user) row.append(button('行を削除',()=>row.remove()));
+    listings.append(row);
+    return address;
+  }
+  for (const [year,url] of Object.entries(s.conffinder_by_year || {})) addListing(year,url);
+  const tracking = panel('公式サイトが未定の会議',
+    label('CCFDDLで略称と開催年を追跡する',trackCatalogs),listings);
+  if (app.user) tracking.append(button('＋ ConfFinderのURLを追加',()=>addListing().focus()));
   const byYear = panel('年ごとのURL',urls);
   if (app.user) byYear.append(button('＋ URLを追加',()=>addUrl().focus()));
   main.append(panel('基本情報',box(label('略称',acronym),label('シリーズID',id),label('監視する',active)),
@@ -74,7 +87,7 @@ export function editSeries(app, old, focusYear) {
       ...published.categories, ...(published.tags || [])].join(' · '), 'hint')] : []),
     box(label('ICORE',icore),label('CCF',ccf),label('プラットフォーム',platform))),
     panel('取得先',label('URLパターン（{year} または {yy}）',pattern),preview,
-      label('試すパス（1行に1件、空行はトップページ）',paths)),byYear,
+      label('試すパス（1行に1件、空行はトップページ）',paths)),byYear,tracking,
     panel('抽出条件',label('トラックの手がかり',track),label('サイクルの手がかり（カンマ区切り）',cycles),label('メモ',note)));
   if (!app.user) {
     main.querySelectorAll('input,textarea,select').forEach(n=>n.disabled=true);
@@ -104,13 +117,23 @@ export function editSeries(app, old, focusYear) {
       if (!/^\d{4}$/.test(y.value) || !safe(url.value)) throw Error('年別URLには4桁の年と http(s) URL が必要です');
       (years[y.value] ??= []).push(url.value.trim());
     }
+    const confFinderByYear = {};
+    for (const row of listings.children) {
+      const [y,url] = row.querySelectorAll('input');
+      if (!y.value && !url.value) continue;
+      if (!/^\d{4}$/.test(y.value) || !safe(url.value) || !isConfFinder(new URL(url.value))) {
+        throw Error('開催年とConfFinderの会議詳細URLを入力してください');
+      }
+      if (confFinderByYear[y.value]) throw Error('ConfFinderのURLは開催年ごとに1件登録できます');
+      confFinderByYear[y.value] = url.value.trim();
+    }
     const tags = [...new Set(tagInput.value.split(/[,、]/).map(v=>v.trim().normalize()).filter(Boolean))];
     if (tags.some(tag=>Array.from(tag).length>40)) throw Error('タグは1件40文字以内で入力してください');
     const hints = cycles.value.split(',').map(v=>v.trim()).filter(Boolean);
     const item = {...s,series_id:id.value,acronym:acronym.value.trim(),full_name:full.value.trim(),
       categories:selected,tags,active:active.checked,auto_metadata:autoMetadata.checked,rankings:{icore:icore.value||null,ccf:ccf.value||null},
       platform:platform.value,url_pattern:pattern.value.trim()||null,page_candidates:paths.value.split('\n').map(v=>v.trim()),
-      urls_by_year:years,track_hint:track.value.trim()||null,cycle_hints:hints.length?hints:null,
+      urls_by_year:years,track_catalogs:trackCatalogs.checked,conffinder_by_year:confFinderByYear,track_hint:track.value.trim()||null,cycle_hints:hints.length?hints:null,
       note:note.value||null,updated_at:new Date().toISOString(),updated_by:app.user};
     await app.save('watchlist.json',item.series_id,data=>{
       const index = data.series.findIndex(x=>x.series_id===item.series_id);
