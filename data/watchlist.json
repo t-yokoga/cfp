@@ -661,6 +661,38 @@
       "updated_by": "initial-import",
       "url_pattern": "https://conf.researchr.org/dates/saner-{year}",
       "urls_by_year": {}
+    },
+    {
+      "acronym": "SAT",
+      "active": true,
+      "auto_metadata": true,
+      "categories": [
+        "OTHER"
+      ],
+      "cycle_hints": null,
+      "full_name": "SAT",
+      "note": null,
+      "page_candidates": [
+        "",
+        "cfp/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "sat",
+      "tags": [],
+      "track_hint": null,
+      "updated_at": "2026-12-18T03:12:30.201Z",
+      "updated_by": "t-yokoga",
+      "url_pattern": null,
+      "urls_by_year": {
+        "2026": [
+          "https://satisfiability.org/SAT27/"
+        ]
+      }
     }
   ]
 }
