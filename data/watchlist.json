@@ -866,6 +866,7 @@
       "categories": [
         "OTHER"
       ],
+      "conffinder_by_year": {},
       "cycle_hints": null,
       "full_name": "FORMATS",
       "note": null,
@@ -881,12 +882,13 @@
       },
       "series_id": "formats",
       "tags": [],
+      "track_catalogs": true,
       "track_hint": null,
-      "updated_at": "2026-12-18T03:49:27.551Z",
+      "updated_at": "2026-12-18T04:14:43.680Z",
       "updated_by": "t-yokoga",
       "url_pattern": null,
       "urls_by_year": {
-        "2026": [
+        "2027": [
           "https://www.qest-formats.org/"
         ]
       }
