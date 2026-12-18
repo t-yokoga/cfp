@@ -832,6 +832,7 @@
       "categories": [
         "OTHER"
       ],
+      "conffinder_by_year": {},
       "cycle_hints": null,
       "full_name": "FMICS",
       "note": null,
@@ -847,8 +848,9 @@
       },
       "series_id": "fmics",
       "tags": [],
+      "track_catalogs": true,
       "track_hint": null,
-      "updated_at": "2026-12-18T03:49:10.097Z",
+      "updated_at": "2026-12-18T04:11:43.496Z",
       "updated_by": "t-yokoga",
       "url_pattern": null,
       "urls_by_year": {
