@@ -1,28 +1,21 @@
 {
   "counts": {
-    "changed_pages": 28,
+    "changed_pages": 24,
     "editions": 48,
     "series": 25,
-    "warnings": 72
+    "warnings": 73
   },
   "errors": [],
-  "last_run": "2026-12-18T02:55:55.350159+00:00",
+  "last_run": "2026-12-18T03:09:44.172497+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
-      "gemini": 15
+      "gemini": 11
     },
     "rate_limited": [],
     "skipped_pages": 0
   },
   "review_queue": [
-    {
-      "edition_id": "cav-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "cav",
-      "year": 2027
-    },
     {
       "edition_id": "compsac-2028",
       "kind": "warnings",
@@ -136,45 +129,59 @@
       "year": 2027
     },
     {
-      "edition_id": "issta-2027",
+      "edition_id": "prdc-2027",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2027
+    },
+    {
+      "edition_id": "prdc-2027",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2027
+    },
+    {
+      "edition_id": "prdc-2027",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2027
+    },
+    {
+      "edition_id": "prdc-2027",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2027
+    },
+    {
+      "edition_id": "prdc-2027",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2027
+    },
+    {
+      "edition_id": "saner-2027",
       "kind": "conflicts",
       "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "issta",
+      "series_id": "saner",
       "year": 2027
     },
     {
-      "edition_id": "prdc-2027",
-      "kind": "warnings",
-      "reason": "JavaScript で描画されている可能性がある",
-      "series_id": "prdc",
+      "edition_id": "saner-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "saner",
       "year": 2027
     },
     {
-      "edition_id": "prdc-2027",
-      "kind": "warnings",
-      "reason": "JavaScript で描画されている可能性がある",
-      "series_id": "prdc",
-      "year": 2027
-    },
-    {
-      "edition_id": "prdc-2027",
-      "kind": "warnings",
-      "reason": "JavaScript で描画されている可能性がある",
-      "series_id": "prdc",
-      "year": 2027
-    },
-    {
-      "edition_id": "prdc-2027",
-      "kind": "warnings",
-      "reason": "JavaScript で描画されている可能性がある",
-      "series_id": "prdc",
-      "year": 2027
-    },
-    {
-      "edition_id": "prdc-2027",
-      "kind": "warnings",
-      "reason": "JavaScript で描画されている可能性がある",
-      "series_id": "prdc",
+      "edition_id": "saner-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "saner",
       "year": 2027
     },
     {
@@ -192,13 +199,6 @@
       "year": 2027
     },
     {
-      "key": "51791708a358",
-      "kind": "page_changed",
-      "series_id": "dsa",
-      "url": "https://dsa27.techconf.org/",
-      "year": 2027
-    },
-    {
       "key": "778ab29580be",
       "kind": "page_changed",
       "series_id": "issta",
@@ -210,20 +210,6 @@
       "kind": "page_changed",
       "series_id": "issta",
       "url": "https://conf.researchr.org/home/issta-2027",
-      "year": 2027
-    },
-    {
-      "key": "00390aef5e16",
-      "kind": "page_changed",
-      "series_id": "qrs",
-      "url": "https://qrs27.techconf.org/",
-      "year": 2027
-    },
-    {
-      "key": "e666eeaa1162",
-      "kind": "page_changed",
-      "series_id": "compsac",
-      "url": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
       "year": 2027
     },
     {
@@ -252,13 +238,6 @@
       "kind": "page_changed",
       "series_id": "icst",
       "url": "https://conf.researchr.org/home/icst-2027",
-      "year": 2027
-    },
-    {
-      "key": "3ae54742ca6d",
-      "kind": "page_changed",
-      "series_id": "isssr",
-      "url": "https://isssr27.techconf.org/",
       "year": 2027
     },
     {
@@ -374,5 +353,5 @@
       "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50213173630"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50214942582"
 }
