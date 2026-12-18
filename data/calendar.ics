@@ -170,8 +170,8 @@ DTSTART:20270121T115959Z
 DTSTAMP:20261217T070620Z
 UID:cav-2027-paper@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2027-01-20T23:59:59-12:00\nAoE\nWednesday\, January 20\, 2027
- \, 23:59 AoE\nhttps://conferences.i-cav.org/2027/cfp/
+DESCRIPTION:2027-01-20T23:59:59-12:00\nAoE\nFull papers due | Wed\, 20 Jan
+  2027\nhttps://conferences.i-cav.org/2027/cfp/\n時刻補完 23:59:59
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[COMPSAC 2026] Conference (unconfirmed)
@@ -237,11 +237,31 @@ BEGIN:VEVENT
 SUMMARY:[DSA 2027] Conference (unconfirmed)
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271004
-DTSTAMP:20261217T070620Z
+DTSTAMP:20261218T025555Z
 UID:dsa-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-10-02 – 2027-10-03\nDSA 2027 will be held in Istanbul\,
   Turkey\, on October 2-3\, 2027.\nhttps://dsa27.techconf.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DSA 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+DTSTAMP:20261218T025555Z
+UID:dsa-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-09-05\nSeptember 5\, 2027 Author notification\nhttps://ds
+ a27.techconf.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DSA 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20270809T115959Z
+DTSTAMP:20261218T025555Z
+UID:dsa-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-08-08T23:59:59-12:00\nAoE\nAugust 8\, 2027 Regular & Shor
+ t Papers due\nhttps://dsa27.techconf.org/\n時刻補完 23:59:59\nTZ補完
+  AoE
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[DSN 2027] Conference (unconfirmed)
@@ -517,7 +537,7 @@ BEGIN:VEVENT
 SUMMARY:[FSE 2027] Conference (unconfirmed)
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270717
-DTSTAMP:20261218T023445Z
+DTSTAMP:20261218T025555Z
 UID:fse-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-07-12 – 2027-07-16\nMon 12 - Fri 16 July 2027 Shenzhen
@@ -525,18 +545,18 @@ DESCRIPTION:2027-07-12 – 2027-07-16\nMon 12 - Fri 16 July 2027 Shenzhen
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[FSE 2027] Notification (unconfirmed)
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-DTSTAMP:20261218T023445Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DTSTAMP:20261218T025555Z
 UID:fse-2027-notification@t-yokoga.github.io
-SEQUENCE:3
-DESCRIPTION:2027-03-31\nWed 31 Mar 2027 | Research Papers | Final notifica
- tion\nhttps://conf.researchr.org/dates/fse-2027
+SEQUENCE:4
+DESCRIPTION:2027-01-22\nFri 22 Jan 2027 | Research Papers | Initial notifi
+ cation\nhttps://conf.researchr.org/dates/fse-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[FSE 2027] Paper deadline (AoE) (unconfirmed)
 DTSTART:20261003T115959Z
-DTSTAMP:20261218T023445Z
+DTSTAMP:20261218T025555Z
 UID:fse-2027-paper@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2026-10-02T23:59:59-12:00\nAoE\nFri 2 Oct 2026 | Research Pape
@@ -722,11 +742,31 @@ BEGIN:VEVENT
 SUMMARY:[ISSSR 2027] Conference (unconfirmed)
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270517
-DTSTAMP:20261217T070620Z
+DTSTAMP:20261218T025555Z
 UID:isssr-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-05-15 – 2027-05-16\nISSSR 2027 will be held on May 15-1
  6\, 2027\, in Kunming\, China.\nhttps://isssr27.techconf.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ISSSR 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+DTSTAMP:20261218T025555Z
+UID:isssr-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-04-25\nApril 25\, 2027 Author notification\nhttps://isssr
+ 27.techconf.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ISSSR 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20270402T115959Z
+DTSTAMP:20261218T025555Z
+UID:isssr-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-04-01T23:59:59-12:00\nAoE\nApril 1\, 2027 Regular & Short
+  Papers due\nhttps://isssr27.techconf.org/\n時刻補完 23:59:59\nTZ補
+ 完 AoE
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ISSTA 2026] Conference (unconfirmed)
@@ -984,14 +1024,43 @@ DESCRIPTION:2026-07-20 – 2026-07-22\nCSEE&T 2026 (The 38th International
  ated at the same venue from July 20-22.\nhttps://qrs26.techconf.org/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[QRS 2027] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20270407T115959Z
+DTSTAMP:20261218T025555Z
+UID:qrs-2027-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-04-06T23:59:59-12:00\nAoE\nApril 6\, 2027 Abstract due\nh
+ ttps://qrs27.techconf.org/\n時刻補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[QRS 2027] Conference (unconfirmed)
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270723
-DTSTAMP:20261217T070620Z
+DTSTAMP:20261218T025555Z
 UID:qrs-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-07-20 – 2027-07-22\nThe 27th QRS conference will be hel
  d from July 20-22\, 2027 in Paris\, France.\nhttps://qrs27.techconf.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[QRS 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+DTSTAMP:20261218T025555Z
+UID:qrs-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-05-30\nMay 30\, 2027 Author notification (regular and sho
+ rt papers)\nhttps://qrs27.techconf.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[QRS 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20270421T115959Z
+DTSTAMP:20261218T025555Z
+UID:qrs-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-04-20T23:59:59-12:00\nAoE\nApril 20\, 2027 Regular and Sh
+ ort papers due\nhttps://qrs27.techconf.org/\n時刻補完 23:59:59\nTZ補
+ 完 AoE
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SANER 2026] Abstract deadline (AoE) (unconfirmed)

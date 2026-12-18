@@ -244,7 +244,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -430,11 +430,11 @@
           "value": "2027-04-23"
         },
         "paper": {
-          "evidence": "Wednesday, January 20, 2027, 23:59 AoE",
+          "evidence": "Full papers due | Wed, 20 Jan 2027",
           "precision": "datetime",
-          "source": "llm",
+          "source": "generic",
           "source_url": "https://conferences.i-cav.org/2027/cfp/",
-          "time_assumed": false,
+          "time_assumed": true,
           "tz_assumed": false,
           "tz_label": "AoE",
           "value": "2027-01-20T23:59:59-12:00"
@@ -456,14 +456,27 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
           "llm"
         ],
         "status": "announced",
-        "validation_warnings": []
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
       },
       "place": "Amsterdam",
       "place_source": "llm",
@@ -598,7 +611,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -769,8 +782,23 @@
       "deadline_history": [],
       "deadlines": {
         "abstract": null,
-        "notification": null,
-        "paper": null
+        "notification": {
+          "evidence": "September 5, 2027 Author notification",
+          "precision": "date",
+          "source": "generic",
+          "source_url": "https://dsa27.techconf.org/",
+          "value": "2027-09-05"
+        },
+        "paper": {
+          "evidence": "August 8, 2027 Regular & Short Papers due",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://dsa27.techconf.org/",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-08-08T23:59:59-12:00"
+        }
       },
       "full_name": "International Conference on Dependable Systems and Their Applications",
       "id": "dsa-2027",
@@ -782,17 +810,26 @@
           "conference_dates": 1,
           "country": 1,
           "home": 1,
+          "notification": 1,
+          "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_changed": "2026-12-18T02:55:55.350159+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
           "llm"
         ],
-        "status": "tba",
-        "validation_warnings": []
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
       },
       "place": "Istanbul, Turkey",
       "place_source": "llm",
@@ -845,7 +882,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1028,7 +1065,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1145,7 +1182,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T13:12:45.802379+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1317,7 +1354,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -1473,7 +1510,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1616,11 +1653,11 @@
       "deadlines": {
         "abstract": null,
         "notification": {
-          "evidence": "Wed 31 Mar 2027 | Research Papers | Final notification",
+          "evidence": "Fri 22 Jan 2027 | Research Papers | Initial notification",
           "precision": "date",
           "source": "llm",
           "source_url": "https://conf.researchr.org/dates/fse-2027",
-          "value": "2027-03-31"
+          "value": "2027-01-22"
         },
         "paper": {
           "evidence": "Fri 2 Oct 2026 | Research Papers | Full paper submission",
@@ -1643,12 +1680,12 @@
           "conference_dates": 1,
           "country": 1,
           "home": 2,
-          "notification": 3,
+          "notification": 4,
           "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-18T02:34:45.858595+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_changed": "2026-12-18T02:55:55.350159+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1897,7 +1934,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2192,7 +2229,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2287,7 +2324,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2296,6 +2333,12 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.abstract",
@@ -2404,8 +2447,23 @@
       "deadline_history": [],
       "deadlines": {
         "abstract": null,
-        "notification": null,
-        "paper": null
+        "notification": {
+          "evidence": "April 25, 2027 Author notification",
+          "precision": "date",
+          "source": "generic",
+          "source_url": "https://isssr27.techconf.org/",
+          "value": "2027-04-25"
+        },
+        "paper": {
+          "evidence": "April 1, 2027 Regular & Short Papers due",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://isssr27.techconf.org/",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-04-01T23:59:59-12:00"
+        }
       },
       "full_name": "International Symposium on System Security, Safety, and Reliability",
       "id": "isssr-2027",
@@ -2417,17 +2475,26 @@
           "conference_dates": 1,
           "country": 1,
           "home": 1,
+          "notification": 1,
+          "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_changed": "2026-12-18T02:55:55.350159+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
           "llm"
         ],
-        "status": "tba",
-        "validation_warnings": []
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
       },
       "place": "Kunming, China",
       "place_source": "llm",
@@ -2588,7 +2655,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2597,6 +2664,12 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.abstract",
@@ -2788,7 +2861,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2983,7 +3056,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3113,7 +3186,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3294,31 +3367,71 @@
       "cycle": null,
       "deadline_history": [],
       "deadlines": {
-        "abstract": null,
-        "notification": null,
-        "paper": null
+        "abstract": {
+          "evidence": "April 6, 2027 Abstract due",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://qrs27.techconf.org/",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-04-06T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "May 30, 2027 Author notification (regular and short papers)",
+          "precision": "date",
+          "source": "generic",
+          "source_url": "https://qrs27.techconf.org/",
+          "value": "2027-05-30"
+        },
+        "paper": {
+          "evidence": "April 20, 2027 Regular and Short papers due",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://qrs27.techconf.org/",
+          "time_assumed": true,
+          "tz_assumed": true,
+          "tz_label": "AoE",
+          "value": "2027-04-20T23:59:59-12:00"
+        }
       },
       "full_name": "IEEE International Conference on Software Quality, Reliability and Security",
       "id": "qrs-2027",
       "meta": {
         "confirmed": false,
         "field_versions": {
+          "abstract": 1,
           "cfp": 1,
           "city": 1,
           "conference_dates": 1,
           "country": 1,
           "home": 1,
+          "notification": 1,
+          "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_changed": "2026-12-18T02:55:55.350159+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
           "llm"
         ],
-        "status": "tba",
-        "validation_warnings": []
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
       },
       "place": "Paris, France",
       "place_source": "llm",
@@ -3496,7 +3609,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3651,7 +3764,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3810,7 +3923,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:55:55.350159+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3841,6 +3954,6 @@
       "year": 2027
     }
   ],
-  "generated_at": "2026-12-18T02:34:45.858595+00:00",
+  "generated_at": "2026-12-18T02:55:55.350159+00:00",
   "schema_version": 4
 }

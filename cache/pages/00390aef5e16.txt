@@ -3,18 +3,16 @@ Authors of top-quality papers will be invited to submit their extended versions 
 Frontiers of Computer Science (Springer)
 More SCI journals will be announced
 Important Dates
-April 6, 2027
-April 20, 2027
-May 13, 2027
-May 30, 2027
-June 1, 2027
-June 1, 2027
-June 13, 2027
-June 23, 2027
-June 23, 2027
-July 20
--
-22, 2027
+April 6, 2027 Abstract due
+April 20, 2027 Regular and Short papers due
+May 13, 2027 Workshop and Special Track papers due
+May 30, 2027 Author notification (regular and short papers)
+June 1, 2027 Fast Abstracts & Industry Track due
+June 1, 2027 Poster Track due
+June 13, 2027 Author notification (except for regular and short papers)
+June 23, 2027 Camera-ready due
+June 23, 2027 Author registration due
+July 20 - 22, 2027 Conference dates
 Quick Download
 QRS 2027 Call for Paper
 General Inquiries

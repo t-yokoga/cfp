@@ -1,0 +1,149 @@
+Special Issues of SCI Journals
+Authors of top-quality papers will be invited to submit their extended versions to the following SCI journals:
+Frontiers of Computer Science (Springer)
+More SCI journals will be announced
+Important Dates
+April 6, 2027
+April 20, 2027
+May 13, 2027
+May 30, 2027
+June 1, 2027
+June 1, 2027
+June 13, 2027
+June 23, 2027
+June 23, 2027
+July 20
+-
+22, 2027
+Quick Download
+QRS 2027 Call for Paper
+General Inquiries
+QRS Secretariat
+Home
+Submission
+Regular & Short Papers
+Workshops
+Industry Track
+Fast Abstracts
+Posters
+International Symposium on Creative Computing
+Special Track on Advanced Computing and Intelligent Services
+Special Track on Dependable IoT and Edge Software Systems
+Most Influential Paper Award
+Best Paper Award
+Best Presentation Award
+Special Recognition Award
+Conference Proceedings
+Sponsor Opportunity
+Conference Venue
+Hotel Reservation
+About Paris
+Organizing Committee
+Program Committee
+Steering Committee
+Advisory Committee
+Series
+Policy
+Welcome to QRS 2027
+Arc de Triomphe
+Welcome to QRS 2027
+Eiffel Tower
+Welcome to QRS 2027
+Notre-Dame Cathedral
+Welcome to QRS 2027
+The Louvre Museum
+Welcome to QRS 2027
+Musée d'Orsay
+Welcome to QRS 2027
+Sainte-Chapelle
+Welcome to QRS 2027
+Palace of Versailles
+Welcome to QRS 2027
+Pont Alexandre III
+About QRS
+This year is the 27th anniversary of the QRS Conference.
+The first edition of the conference was held in Hong Kong, China in 2000 under the name of Asia-Pacific Conference on Quality Software.
+Since then, the conference has grown significantly.
+In 2015, the SERE conference (International Conference on Software Security and Reliability) and the QSIC conference (International Conference on Quality Software) were combined into a single conference, QRS, with Q representing Quality , R for Reliability , and S for Security .
+This conference gives engineers and scientists from both industry and academia a platform to present their ongoing work, relate their research outcomes and experiences, and discuss the best and most efficient techniques for the development of reliable, secure, and trustworthy systems.
+It also represents an excellent opportunity for the academic community to become more aware of subject areas critical to the software industry as practitioners bring their needs to the table.
+The 27th QRS conference will be held from July 20-22, 2027 in Paris, France.
+News & Announcements
+2026-12-06
+Reliability Engineering Association of Japan (REAJ)
+IEEE Reliability Society Japan Joint Chapter
+National Electronics and Computer Technology Center (NECTEC), Thailand
+Thailand Hub of Talent in Cybersecurity Research (HTCR)
+2026-12-02
+Number of submissions
+303 for 2021 (243 regular papers and 60 short papers)
+303 for 2022 (273 regular papers and 30 short papers)
+272 for 2023 (230 regular papers and 42 short papers)
+210 for 2024 (189 regular papers and 21 short papers)
+269 for 2025
+278 for 2026
+Acceptance rate of regular papers
+25.10% for 2021 (61/243)
+27.47% for 2022 (75/273)
+23.47% for 2023 (54/230)
+26.45% for 2024 (50/189)
+24.16% for 2025 (65/269)
+25.54% for 2026 (71/278)
+2026-11-12
+Conference website launched
+Platinum Sponsor
+Huawei Technologies Co., Ltd.
+Keynote Speakers & Plenary Panels
+TBA
+Topics of Interest
+Reliability, Security, Availability, and Safety of Software Systems
+AI-based Techniques for Software Quality, Reliability, and Security
+Machine Learning and Deep Learning Models and Systems
+Natural Language Processing and Large Language Models
+Knowledge-based Techniques for Software Quality, Reliability, and Security
+Software Testing, Verification, and Validation
+Program Debugging and Comprehension
+Information and Software Quality Assurance
+Fault Tolerance for Software Reliability Improvement
+Modeling, Prediction, Simulation, and Evaluation
+Metrics, Measurements, and Analysis
+Software Penetration and Protection
+Software Vulnerabilities
+Formal Methods
+Malware Detection and Analysis
+Intrusion Detection and Prevention
+Operating System Security and Reliability
+IoT, Fuzzy Systems, Cyber-Physical Systems, and Industry 4.0
+Mobile and Smartphone Applications
+Cloud Computing and Smart City
+Information and Knowledge Management
+Secure and Reliable Storage
+Benchmark, Tools, Industrial Applications, and Empirical Studies
+Conference Patrons (Tentative)
+Contact Us
+QRS Secretariat
+QRS 2027
+Home
+Submission
+Series
+PC Login
+Tracks
+Regular & Short Papers
+Workshops
+Industry Track
+Fast Abstracts
+Posters
+Conference Proceedings
+Attending
+Conference Venue
+Hotel Reservation
+About Paris
+Committees
+Organizing Committee
+Program Committee
+Steering Committee
+Advisory Committee
+Collaborative Partner
+Organizer
+Conference Patrons (Tentative)
+Copyright © QRS Conference 2027 All rights reserved.
