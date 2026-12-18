@@ -494,6 +494,17 @@ DESCRIPTION:2027-10-18 – 2027-10-22\nMon 18 - Fri 22 October 2027 Athens
  \, Greece\nhttps://conf.researchr.org/dates/fm-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[FMCAD 2027] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271031
+DTSTAMP:20261218T032442Z
+UID:fmcad-2027-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-10-26 – 2027-10-30\nFMCAD 2027 will be held in New York
+  City at Columbia University from October 26 to October 30\, 2027 .\nhttps
+ ://fmcad.forsyte.at/FMCAD27/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[FSE 2026] Abstract deadline (AoE) (unconfirmed)
 DTSTART:20250905T115959Z
 DTSTAMP:20261217T070620Z
@@ -537,7 +548,7 @@ BEGIN:VEVENT
 SUMMARY:[FSE 2027] Conference (unconfirmed)
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270717
-DTSTAMP:20261218T031433Z
+DTSTAMP:20261218T032442Z
 UID:fse-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-07-12 – 2027-07-16\nMon 12 - Fri 16 July 2027 Shenzhen
@@ -545,18 +556,18 @@ DESCRIPTION:2027-07-12 – 2027-07-16\nMon 12 - Fri 16 July 2027 Shenzhen
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[FSE 2027] Notification (unconfirmed)
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-DTSTAMP:20261218T031433Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+DTSTAMP:20261218T032442Z
 UID:fse-2027-notification@t-yokoga.github.io
-SEQUENCE:6
-DESCRIPTION:2027-01-22\nFri 22 Jan 2027 | Research Papers | Initial notifi
- cation\nhttps://conf.researchr.org/dates/fse-2027
+SEQUENCE:7
+DESCRIPTION:2027-03-31\nWed 31 Mar 2027 | Research Papers | Final notifica
+ tion\nhttps://conf.researchr.org/dates/fse-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[FSE 2027] Paper deadline (AoE) (unconfirmed)
 DTSTART:20261003T115959Z
-DTSTAMP:20261218T031433Z
+DTSTAMP:20261218T032442Z
 UID:fse-2027-paper@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2026-10-02T23:59:59-12:00\nAoE\nFri 2 Oct 2026 | Research Pape
@@ -1141,6 +1152,44 @@ SEQUENCE:1
 DESCRIPTION:2026-09-25T23:59:59-12:00\nAoE\nFri 25 Sep 2026 | Research Tra
  ck | Paper submission\nhttps://conf.researchr.org/dates/saner-2027\n時刻
  補完 23:59:59\nTZ補完 AoE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SAT 2027] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20270216T115959Z
+DTSTAMP:20261218T032442Z
+UID:sat-2027-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-02-15T23:59:59-12:00\nAoE\nAbstract submission | February
+  15\, 2027 (AoE)\nhttps://satisfiability.org/SAT27/\n時刻補完 23:59:59
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SAT 2027] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+DTSTAMP:20261218T032442Z
+UID:sat-2027-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-07-05 – 2027-07-09\nConference | July 5–9\, 2027\nhtt
+ ps://satisfiability.org/SAT27/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SAT 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+DTSTAMP:20261218T032442Z
+UID:sat-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-04-20\nAuthor notification | April 20th\, 2027\nhttps://s
+ atisfiability.org/SAT27/pages/dates.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SAT 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20270223T115959Z
+DTSTAMP:20261218T032442Z
+UID:sat-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-02-22T23:59:59-12:00\nAoE\nPaper submission | February 22
+ \, 2027 (AoE)\nhttps://satisfiability.org/SAT27/\n時刻補完 23:59:59
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SEAA 2026] Conference (unconfirmed)
