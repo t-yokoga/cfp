@@ -693,6 +693,38 @@
           "https://satisfiability.org/SAT27/"
         ]
       }
+    },
+    {
+      "acronym": "SEFM",
+      "active": true,
+      "auto_metadata": true,
+      "categories": [
+        "OTHER"
+      ],
+      "cycle_hints": null,
+      "full_name": "SEFM",
+      "note": null,
+      "page_candidates": [
+        "",
+        "cfp/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "sefm",
+      "tags": [],
+      "track_hint": null,
+      "updated_at": "2026-12-18T03:12:47.517Z",
+      "updated_by": "t-yokoga",
+      "url_pattern": null,
+      "urls_by_year": {
+        "2026": [
+          "https://sefm-conference.github.io/2026/"
+        ]
+      }
     }
   ]
 }
