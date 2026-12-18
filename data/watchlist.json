@@ -766,8 +766,10 @@
       "active": true,
       "auto_metadata": true,
       "categories": [
-        "OTHER"
+        "SE",
+        "PL"
       ],
+      "conffinder_by_year": {},
       "cycle_hints": null,
       "full_name": "SLE",
       "note": null,
@@ -783,8 +785,9 @@
       },
       "series_id": "sle",
       "tags": [],
+      "track_catalogs": false,
       "track_hint": null,
-      "updated_at": "2026-12-18T03:13:21.006Z",
+      "updated_at": "2026-12-18T04:17:12.686Z",
       "updated_by": "t-yokoga",
       "url_pattern": null,
       "urls_by_year": {
