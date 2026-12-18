@@ -822,6 +822,38 @@
           "https://fmcad.forsyte.at/FMCAD27/"
         ]
       }
+    },
+    {
+      "acronym": "FMICS",
+      "active": true,
+      "auto_metadata": true,
+      "categories": [
+        "OTHER"
+      ],
+      "cycle_hints": null,
+      "full_name": "FMICS",
+      "note": null,
+      "page_candidates": [
+        "",
+        "cfp/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fmics",
+      "tags": [],
+      "track_hint": null,
+      "updated_at": "2026-12-18T03:49:10.097Z",
+      "updated_by": "t-yokoga",
+      "url_pattern": null,
+      "urls_by_year": {
+        "2026": [
+          "https://confest-2026.github.io/fmics/"
+        ]
+      }
     }
   ]
 }
