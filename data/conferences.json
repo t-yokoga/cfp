@@ -244,7 +244,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -456,7 +456,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -605,7 +605,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -809,7 +809,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -876,7 +876,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1059,7 +1059,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1176,7 +1176,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T13:12:45.802379+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1358,7 +1358,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T04:00:09.658279+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1367,10 +1367,10 @@
         "status": "announced",
         "validation_warnings": [
           {
-            "code": "LLM_VALUE",
+            "code": "VALUE_DISAPPEARED",
             "field": "deadlines.paper",
             "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
+            "message": "以前あった値がページから消えた"
           }
         ]
       },
@@ -1522,7 +1522,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1549,7 +1549,7 @@
     {
       "acronym": "FMCAD",
       "categories": [
-        "OTHER"
+        "FM"
       ],
       "city": "New York City",
       "conference_dates": {
@@ -1580,7 +1580,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1677,22 +1677,10 @@
             "message": "時刻を補った"
           },
           {
-            "code": "LLM_VALUE",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -1710,6 +1698,84 @@
       },
       "venue": null,
       "year": 2026
+    },
+    {
+      "acronym": "FORMATS",
+      "categories": [
+        "OTHER"
+      ],
+      "city": "Lucca",
+      "conference_dates": {
+        "end": "2027-09-10",
+        "evidence": null,
+        "source": "override",
+        "source_url": null,
+        "start": "2027-09-06"
+      },
+      "country": "Italy",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "FORMATS",
+      "id": "formats-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1
+        },
+        "last_changed": "2026-12-18T04:18:09.137432+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "llm",
+          "override"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "LLM_EVIDENCE_REJECTED",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "LLM の出力を根拠の検証で捨てた"
+          },
+          {
+            "code": "OVERRIDE_DIFFERS",
+            "field": "urls.home",
+            "level": "info",
+            "message": "上書きの値と自動取得の値が違う"
+          }
+        ]
+      },
+      "place": "Lucca, Italy",
+      "place_source": "llm",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "formats",
+      "tags": [],
+      "urls": {
+        "cfp": "https://www.qest-formats.org/",
+        "home": "https://www.qest-formats.org"
+      },
+      "venue": null,
+      "year": 2027
     },
     {
       "acronym": "FSE",
@@ -1862,7 +1928,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T03:38:47.980922+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1870,6 +1936,24 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
@@ -2105,7 +2189,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2400,7 +2484,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2409,12 +2493,6 @@
         ],
         "status": "announced",
         "validation_warnings": [
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
@@ -2501,7 +2579,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2651,7 +2729,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2826,7 +2904,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3026,7 +3104,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3221,7 +3299,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3351,7 +3429,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3576,7 +3654,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3774,7 +3852,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3814,7 +3892,7 @@
     {
       "acronym": "SAT",
       "categories": [
-        "OTHER"
+        "FM"
       ],
       "city": "Barcelona",
       "conference_dates": {
@@ -3871,7 +3949,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4025,7 +4103,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:38:47.980922+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4180,7 +4258,8 @@
     {
       "acronym": "SLE",
       "categories": [
-        "OTHER"
+        "SE",
+        "PL"
       ],
       "city": "How to get to INRIA Center",
       "conference_dates": {
@@ -4397,7 +4476,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4479,7 +4558,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:14:33.648501+00:00",
-        "last_checked": "2026-12-18T04:00:09.658279+00:00",
+        "last_checked": "2026-12-18T04:18:09.137432+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4510,6 +4589,6 @@
       "year": 2027
     }
   ],
-  "generated_at": "2026-12-18T04:00:09.658279+00:00",
+  "generated_at": "2026-12-18T04:18:09.137432+00:00",
   "schema_version": 4
 }

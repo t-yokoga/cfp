@@ -1,47 +1,16 @@
 {
   "counts": {
-    "changed_pages": 26,
-    "editions": 54,
+    "changed_pages": 27,
+    "editions": 55,
     "series": 32,
-    "warnings": 81
+    "warnings": 84
   },
-  "errors": [
-    {
-      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "series_id": "seaa",
-      "stage": "fetch",
-      "url": "https://dsd-seaa.com/seaa2027/"
-    },
-    {
-      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "series_id": "seaa",
-      "stage": "fetch",
-      "url": "https://dsd-seaa.com/seaa2027/cfp/"
-    },
-    {
-      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "series_id": "seaa",
-      "stage": "fetch",
-      "url": "https://dsd-seaa.com/seaa2027/call-for-papers/"
-    },
-    {
-      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "series_id": "seaa",
-      "stage": "fetch",
-      "url": "https://dsd-seaa.com/seaa2027/important-dates/"
-    },
-    {
-      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "series_id": "seaa",
-      "stage": "fetch",
-      "url": "https://dsd-seaa.com/seaa2027/dates/"
-    }
-  ],
-  "last_run": "2026-12-18T04:00:09.658279+00:00",
+  "errors": [],
+  "last_run": "2026-12-18T04:18:09.137432+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
-      "gemini": 11
+      "gemini": 12
     },
     "rate_limited": [],
     "skipped_pages": 0
@@ -57,7 +26,7 @@
     {
       "edition_id": "esem-2027",
       "kind": "warnings",
-      "reason": "LLM が読み取った締切が新しく入った、または変わった",
+      "reason": "以前あった値がページから消えた",
       "series_id": "esem",
       "year": 2027
     },
@@ -68,10 +37,24 @@
       "year": 2027
     },
     {
-      "edition_id": "icse-2027",
+      "edition_id": "fse-2027",
       "kind": "conflicts",
       "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
+      "series_id": "fse",
+      "year": 2027
+    },
+    {
+      "edition_id": "fse-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "fse",
+      "year": 2027
+    },
+    {
+      "edition_id": "fse-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "fse",
       "year": 2027
     },
     {
@@ -159,10 +142,10 @@
       "year": 2027
     },
     {
-      "edition_id": "icst-2027",
+      "edition_id": "icse-2027",
       "kind": "conflicts",
       "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icst",
+      "series_id": "icse",
       "year": 2027
     },
     {
@@ -374,7 +357,14 @@
       "series_id": "saner",
       "url": "https://conf.researchr.org/home/saner-2027",
       "year": 2027
+    },
+    {
+      "key": "692abce9aff0",
+      "kind": "page_changed",
+      "series_id": "vmcai",
+      "url": "https://conf.researchr.org/home/VMCAI-2027",
+      "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50221249491"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50223384928"
 }
