@@ -34,7 +34,7 @@ Monday and Tuesday: Annual ISERN Meeting (ISERN members only or by invitation)
 Wednesday: IDoESE (Doctoral Symposium), IASESE (Tutorials), MARPUA (Reproducibility Hackathon), and our Industry Day
 Thursday and Friday: ESEM 2027, the International Conference on Empirical Software Engineering and Measurement
 Details on each of the events and the respective tracks can be taking from the respective track websites. The programme section will include then further details.
-x Fri 18 Dec 04:25
+x Fri 18 Dec 04:40
 ESEIW 2027
 contact form
 Attending

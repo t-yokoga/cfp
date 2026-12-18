@@ -244,7 +244,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -423,7 +423,7 @@
       "deadlines": {
         "abstract": null,
         "notification": {
-          "evidence": "Author notification | Fri, 23 Apr 2027",
+          "evidence": "Fri, 23 Apr 2027",
           "precision": "date",
           "source": "llm",
           "source_url": "https://conferences.i-cav.org/2027/cfp/",
@@ -456,7 +456,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -464,12 +464,6 @@
         ],
         "status": "announced",
         "validation_warnings": [
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
@@ -611,7 +605,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -815,7 +809,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -882,7 +876,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1065,7 +1059,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1182,7 +1176,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T13:12:45.802379+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1354,7 +1348,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -1510,7 +1504,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1568,7 +1562,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1711,11 +1705,11 @@
       "deadlines": {
         "abstract": null,
         "notification": {
-          "evidence": "Wed 31 Mar 2027 | Research Papers | Final notification",
+          "evidence": "Fri 22 Jan 2027 | Research Papers | Initial notification",
           "precision": "date",
           "source": "llm",
           "source_url": "https://conf.researchr.org/dates/fse-2027",
-          "value": "2027-03-31"
+          "value": "2027-01-22"
         },
         "paper": {
           "evidence": "Fri 2 Oct 2026 | Research Papers | Full paper submission",
@@ -1738,12 +1732,12 @@
           "conference_dates": 1,
           "country": 1,
           "home": 2,
-          "notification": 7,
+          "notification": 8,
           "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_changed": "2026-12-18T03:38:47.980922+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1992,7 +1986,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2287,7 +2281,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2382,7 +2376,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2391,12 +2385,6 @@
         ],
         "status": "announced",
         "validation_warnings": [
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.abstract",
@@ -2538,7 +2526,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2713,7 +2701,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2913,7 +2901,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3108,7 +3096,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3238,7 +3226,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3463,7 +3451,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3661,7 +3649,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3758,7 +3746,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3912,7 +3900,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4284,7 +4272,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4366,7 +4354,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:14:33.648501+00:00",
-        "last_checked": "2026-12-18T03:24:42.227960+00:00",
+        "last_checked": "2026-12-18T03:38:47.980922+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4397,6 +4385,6 @@
       "year": 2027
     }
   ],
-  "generated_at": "2026-12-18T03:24:42.227960+00:00",
+  "generated_at": "2026-12-18T03:38:47.980922+00:00",
   "schema_version": 4
 }
