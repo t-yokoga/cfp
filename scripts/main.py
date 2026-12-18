@@ -24,7 +24,7 @@ from .parsers.generic import parse
 from .resolve_urls import eligible, homepage, matches_year, probe_years, researchr_home, urls
 from .review_queue import review
 from .schemas import CacheState, Conferences, Overrides, RunStatus, Watchlist, canonical_json
-from .series_metadata import extract_metadata, with_metadata
+from .series_metadata import VERSION as METADATA_VERSION, extract_metadata, with_metadata
 from .validate import warning
 
 
@@ -119,11 +119,15 @@ class Pipeline:
                 record(page, self.stamp, "not_published")
                 return None
         self.finals[response.url] = year
-        if series.auto_metadata and (metadata := extract_metadata(soup)):
+        if series.auto_metadata:
+            metadata = extract_metadata(soup, series.acronym)
             known = self.state.setdefault("series_metadata", {}).setdefault(series.series_id, {})
+            preferred = discovered or url == homepage(series, year)
             for key, value in metadata.items():
-                if key not in known or url == homepage(series, year):
+                if key not in known or preferred or known.get("version") != METADATA_VERSION:
                     known[key] = value
+            if preferred or metadata:
+                known["version"] = METADATA_VERSION
         text, short_text = extract(soup)
         record(page, self.stamp, "ok")
         content_hash = digest(text)
@@ -171,7 +175,11 @@ class Pipeline:
                 yield url, result, discovered
         if found or not (series.track_catalogs or str(year) in series.conffinder_by_year):
             return
-        values, links, failures = self.catalogs.lookup(series, year)
+        values, links, failures, metadata = self.catalogs.lookup(series, year)
+        if metadata:
+            details = self.state.setdefault("series_metadata", {}).setdefault(series.series_id, {})
+            for field, value in metadata.items():
+                details.setdefault(field, value)
         self.errors.extend(dict(series_id=series.series_id, stage="catalog", url=url, message=message)
                            for url, message in failures)
         for url in links:
@@ -283,7 +291,17 @@ class Pipeline:
                 if eligible(edition, today, retain=True):
                     self.editions[key] = edition
 
-        details = self.state.get("series_metadata", {}).get(sid)
+        details = self.state.get("series_metadata", {}).get(sid, {})
+        if (series.auto_metadata and series.full_name == series.acronym and
+                (details.get("version") != METADATA_VERSION or not details.get("full_name"))):
+            # Past editions can still be displayed although their deadlines are no longer collected.
+            for year in sorted({row[0] for row in targets.values()}, reverse=True):
+                if home := homepage(series, year):
+                    if home in self.scans.setdefault((sid, year), {}):
+                        continue
+                    if self.fetch(series, year, home):
+                        break
+            details = self.state.get("series_metadata", {}).get(sid, {})
         effective = with_metadata(series, details)
         for key in targets.keys() & self.editions.keys():
             self.editions[key].update(full_name=effective.full_name,

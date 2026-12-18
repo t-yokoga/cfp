@@ -8,6 +8,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from .parsers.event import parse_event
+from .series_metadata import clean_name, topic_metadata
 
 CCFDDL = "https://ccfddl.com/conference/allconf.json"
 CONFFINDER = {"conffinder.com", "web.conffinder.com"}
@@ -55,7 +56,7 @@ class Catalogs:
     def conffinder(self, url, year):
         page = self.client.get(url)
         if not is_conffinder(page.url):
-            return {}, None
+            return {}, None, None
         soup = BeautifulSoup(page.content, "lxml")
         for script in soup.select('script[type="application/ld+json"]'):
             try:
@@ -74,8 +75,11 @@ class Catalogs:
                     if isinstance(value := address.get(key), str) and value.strip():
                         values[field] = evidence(page.url, value, value=value.strip())
             candidate = event.get("sameAs")
-            return values, candidate if isinstance(candidate, str) else None
-        return {}, None
+            name = event.get("name")
+            if isinstance(name, str):
+                name = re.sub(rf"^.+?\b{year}\s*[:–—-]\s*", "", name)
+            return values, candidate if isinstance(candidate, str) else None, name
+        return {}, None, None
 
     def ccfddl(self, series, year):
         if self.index_error:
@@ -89,13 +93,13 @@ class Catalogs:
             except (requests.RequestException, ValueError) as exc:
                 self.index_error = exc
                 raise
-        matches = [event for entry in self.index if isinstance(entry, dict)
+        matches = [(event, entry.get("description")) for entry in self.index if isinstance(entry, dict)
                    and str(entry.get("title", "")).casefold() == series.acronym.casefold()
                    for event in entry.get("confs") or [] if isinstance(event, dict) and event.get("year") == year]
         # A reused acronym or parallel edition needs an explicitly selected listing.
         if len(matches) != 1:
-            return {}, None
-        event = matches[0]
+            return {}, None, None
+        event, name = matches[0]
         values = {}
         if isinstance(dates := event.get("date"), str):
             parsed = parse_event([f"Conference dates: {dates}"], series, year, CCFDDL)
@@ -108,10 +112,10 @@ class Catalogs:
             if len(parts) >= 2 and all(parts):
                 values["city"] = evidence(CCFDDL, place, value=parts[0])
                 values["country"] = evidence(CCFDDL, place, value=parts[-1])
-        return values, event.get("link")
+        return values, event.get("link"), name
 
     def lookup(self, series, year):
-        values, links, failures = {}, [], []
+        values, links, failures, metadata = {}, [], [], {}
         finder = series.conffinder_by_year.get(str(year))
         sources = []
         if finder:
@@ -120,12 +124,18 @@ class Catalogs:
             sources.append((CCFDDL, lambda: self.ccfddl(series, year)))
         for url, lookup in sources:
             try:
-                fields, candidate = lookup()
+                fields, candidate, name = lookup()
             except (requests.RequestException, ValueError) as exc:
                 failures.append((url, str(exc)))
                 continue
             for key, value in fields.items():
                 values.setdefault(key, value)
+            if isinstance(name, str) and series.auto_metadata:
+                name = clean_name(name)
+                if 5 <= len(name) <= 180 and name.casefold() != series.acronym.casefold():
+                    metadata.setdefault("full_name", name)
+                    for key, value in topic_metadata(name).items():
+                        metadata.setdefault(key, value)
             if official_url(candidate) and candidate not in links:
                 links.append(candidate)
-        return values, links, failures
+        return values, links, failures, metadata

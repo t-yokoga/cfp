@@ -362,3 +362,32 @@ def test_catalog_tracking_switches_to_verified_official_page(project):
     third.run()
     assert third.editions["sample-2027"]["urls"]["home"] == official
     assert all(call.request.url != finder for call in responses.calls)
+
+
+def test_series_names_in_introductions_and_headings():
+    from scripts.series_metadata import extract_metadata
+
+    cases = [
+        ("VMCAI", "<p>The 28th International Conference on Verification, Model Checking, and Abstract Interpretation (VMCAI) welcomes submissions.</p>",
+         "International Conference on Verification, Model Checking, and Abstract Interpretation"),
+        ("FORMATS", "<p>FORMATS, the International Conference on Formal Modeling and Analysis of Timed Systems, aims to promote research.</p>",
+         "International Conference on Formal Modeling and Analysis of Timed Systems"),
+        ("FMCAD", "<h1>Formal Methods in Computer-Aided Design 2027</h1>",
+         "Formal Methods in Computer-Aided Design"),
+        ("SEFM", "<title>SEFM 2026 | Website of the 24th International Conference on Software Engineering and Formal Methods</title>",
+         "International Conference on Software Engineering and Formal Methods"),
+    ]
+    for acronym, html, expected in cases:
+        assert extract_metadata(BeautifulSoup(html, "lxml"), acronym)["full_name"] == expected
+
+
+def test_ended_edition_refreshes_metadata_without_recollecting_deadlines(project):
+    item = series(acronym="SEFM", full_name="SEFM", categories=["OTHER"], auto_metadata=True)
+    (project / "data/watchlist.json").write_text(json.dumps(
+        dict(schema_version=4, series=[item.model_dump(mode="json")])))
+    first, _ = run(project, 0)
+    assert first["full_name"] == "SEFM"
+    second, _ = run(project, 250, """<h1>SEFM 2027</h1>
+        <p>International Conference on Software Engineering and Formal Methods (SEFM)</p>""")
+    assert second["full_name"] == "International Conference on Software Engineering and Formal Methods"
+    assert second["deadlines"] == first["deadlines"]
