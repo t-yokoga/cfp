@@ -145,18 +145,18 @@ The paper deadline has passed, but you can still view the call for papers here .
 Companies and non-profits interested in supporting POPL should reach out to the POPL Industrial Relations Chairs .
 Schedule Overview
 Highlights
-Keynote: Alexandra Silva
-Alexandra Silva
-Organising Knowledge and the Future of (PL) Research
-Rupak Majumdar
 Verifying Everything with AI
 Swarat Chaudhuri
+Organising Knowledge and the Future of (PL) Research
+Rupak Majumdar
+Keynote: Alexandra Silva
+Alexandra Silva
 POPL 2027 Tracks
 Artifact Evaluation | POPL Research Papers | Student Research Competition | Student Volunteers | Tutorials | Workshops and Co-located Events
 Show all tracks
 Important Dates up till Tue 12 Jan 2027
 Supporters
-x Fri 18 Dec 03:57
+x Fri 18 Dec 04:10
 POPL 2027
 contact form
 Tracks

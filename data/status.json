@@ -1,21 +1,35 @@
 {
   "counts": {
-    "changed_pages": 24,
-    "editions": 48,
-    "series": 25,
-    "warnings": 73
+    "changed_pages": 28,
+    "editions": 51,
+    "series": 30,
+    "warnings": 76
   },
   "errors": [],
-  "last_run": "2026-12-18T03:09:44.172497+00:00",
+  "last_run": "2026-12-18T03:14:33.648501+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
-      "gemini": 11
+      "gemini": 12
     },
     "rate_limited": [],
     "skipped_pages": 0
   },
   "review_queue": [
+    {
+      "edition_id": "ase-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "ase",
+      "year": 2027
+    },
+    {
+      "edition_id": "ase-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "ase",
+      "year": 2027
+    },
     {
       "edition_id": "compsac-2028",
       "kind": "warnings",
@@ -122,13 +136,6 @@
       "year": 2027
     },
     {
-      "edition_id": "issre-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "issre",
-      "year": 2027
-    },
-    {
       "edition_id": "prdc-2027",
       "kind": "warnings",
       "reason": "JavaScript で描画されている可能性がある",
@@ -161,27 +168,6 @@
       "kind": "warnings",
       "reason": "JavaScript で描画されている可能性がある",
       "series_id": "prdc",
-      "year": 2027
-    },
-    {
-      "edition_id": "saner-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "saner",
-      "year": 2027
-    },
-    {
-      "edition_id": "saner-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "saner",
-      "year": 2027
-    },
-    {
-      "edition_id": "saner-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "saner",
       "year": 2027
     },
     {
@@ -210,6 +196,13 @@
       "kind": "page_changed",
       "series_id": "issta",
       "url": "https://conf.researchr.org/home/issta-2027",
+      "year": 2027
+    },
+    {
+      "key": "e666eeaa1162",
+      "kind": "page_changed",
+      "series_id": "compsac",
+      "url": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
       "year": 2027
     },
     {
@@ -353,5 +346,5 @@
       "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50214942582"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50215468879"
 }

@@ -537,7 +537,7 @@ BEGIN:VEVENT
 SUMMARY:[FSE 2027] Conference (unconfirmed)
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270717
-DTSTAMP:20261218T030944Z
+DTSTAMP:20261218T031433Z
 UID:fse-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-07-12 – 2027-07-16\nMon 12 - Fri 16 July 2027 Shenzhen
@@ -545,18 +545,18 @@ DESCRIPTION:2027-07-12 – 2027-07-16\nMon 12 - Fri 16 July 2027 Shenzhen
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[FSE 2027] Notification (unconfirmed)
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-DTSTAMP:20261218T030944Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DTSTAMP:20261218T031433Z
 UID:fse-2027-notification@t-yokoga.github.io
-SEQUENCE:5
-DESCRIPTION:2027-03-31\nWed 31 Mar 2027 | Research Papers | Final notifica
- tion\nhttps://conf.researchr.org/dates/fse-2027
+SEQUENCE:6
+DESCRIPTION:2027-01-22\nFri 22 Jan 2027 | Research Papers | Initial notifi
+ cation\nhttps://conf.researchr.org/dates/fse-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[FSE 2027] Paper deadline (AoE) (unconfirmed)
 DTSTART:20261003T115959Z
-DTSTAMP:20261218T030944Z
+DTSTAMP:20261218T031433Z
 UID:fse-2027-paper@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2026-10-02T23:59:59-12:00\nAoE\nFri 2 Oct 2026 | Research Pape
@@ -1197,6 +1197,86 @@ DESCRIPTION:2027-04-11T23:59:59-12:00\nAoE\nFull paper submission deadline
  補完 AoE
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[SEFM 2026] Abstract deadline (AoE) (extended) (unconfirmed)
+DTSTART:20260624T115959Z
+DTSTAMP:20261218T031433Z
+UID:sefm-2026-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-06-23T23:59:59-12:00\nAoE\nAbstract submission (extended)
+  : ~~June 16\, 2026~~ June 23\, 2026\nhttps://sefm-conference.github.io/20
+ 26/\n時刻補完 23:59:59
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SEFM 2026] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261128
+DTSTAMP:20261218T031433Z
+UID:sefm-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-11-25 – 2026-11-27\nConference: November 25-27\, 2026\n
+ https://sefm-conference.github.io/2026/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SEFM 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+DTSTAMP:20261218T031433Z
+UID:sefm-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-09-07\nAuthor notification: September 7\, 2026\nhttps://s
+ efm-conference.github.io/2026/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SEFM 2026] Paper deadline (AoE) (extended) (unconfirmed)
+DTSTART:20260701T115959Z
+DTSTAMP:20261218T031433Z
+UID:sefm-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-06-30T23:59:59-12:00\nAoE\nPaper submission (extended) : 
+ ~~June 23\, 2026~~ June 30\, 2026\nhttps://sefm-conference.github.io/2026/
+ \n時刻補完 23:59:59
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SLE 2026] Abstract deadline (AoE) (unconfirmed)
+DTSTART:20260228T115959Z
+DTSTAMP:20261218T031433Z
+UID:sle-2026-abstract@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-02-27T23:59:59-12:00\nAoE\nFri 27 Feb 2026 Abstract submi
+ ssion deadline (all tracks)\nhttps://conf.researchr.org/home/sle-2026\n時
+ 刻補完 23:59:59
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SLE 2026] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260704
+DTSTAMP:20261218T031433Z
+UID:sle-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-07-02 – 2026-07-03\nThu 2 - Fri 3 July 2026\nhttps://co
+ nf.researchr.org/home/sle-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SLE 2026] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+DTSTAMP:20261218T031433Z
+UID:sle-2026-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-04-20\nMon 20 Apr 2026 Paper notification (all tracks)\nh
+ ttps://conf.researchr.org/home/sle-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SLE 2026] Paper deadline (AoE) (unconfirmed)
+DTSTART:20260307T115959Z
+DTSTAMP:20261218T031433Z
+UID:sle-2026-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-03-06T23:59:59-12:00\nAoE\nFri 6 Mar 2026 Paper submissio
+ n deadline (all tracks)\nhttps://conf.researchr.org/home/sle-2026\n時刻
+ 補完 23:59:59
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[TACAS 2026] Conference (unconfirmed)
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260417
@@ -1246,5 +1326,36 @@ SEQUENCE:1
 DESCRIPTION:2026-10-15T23:59:59-12:00\nAoE\nSubmission | ESOP–round 1 Ma
  y 28 | ESOP–round 2 Oct 15 | FoSSaCS Oct 15 | TACAS Oct 15 | iFS Oct 15
  \nhttps://etaps.org/2027/cfp/\n時刻補完 23:59:59
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[VMCAI 2027] Conference (unconfirmed)
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270113
+DTSTAMP:20261218T031433Z
+UID:vmcai-2027-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2027-01-11 – 2027-01-12\nVMCAI provides a forum for research
+ ers from the communities of Verification\, Model Checking\, and Abstract I
+ nterpretation\, facilitating interaction\, cross-fertilization\, and advan
+ cement of hybrid metho\nhttps://conf.researchr.org/home/VMCAI-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[VMCAI 2027] Notification (unconfirmed)
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+DTSTAMP:20261218T031433Z
+UID:vmcai-2027-notification@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-11-06\nFri 6 Nov 2026 Notification\nhttps://conf.research
+ r.org/home/VMCAI-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[VMCAI 2027] Paper deadline (AoE) (unconfirmed)
+DTSTART:20261001T115959Z
+DTSTAMP:20261218T031433Z
+UID:vmcai-2027-paper@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-09-30T23:59:59-12:00\nAoE\nWed 30 Sep 2026 Paper Submissi
+ on\nhttps://conf.researchr.org/home/VMCAI-2027\n時刻補完 23:59:59
 END:VEVENT
 END:VCALENDAR

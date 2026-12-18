@@ -1,0 +1,204 @@
+Thu 2 - Fri 3 July 2026
+Venue: How to get to INRIA Center, University of Rennes ?
+Thu 2 - Fri 3 Jul 2026 SLE Conference
+| 09:00 - 10:30 | Welcome & Keynote session SLE 2026 at Auditorium Chair(s): Arnaud Blouin Univ Rennes, INSA Rennes, Inria, CNRS, IRISA
+| | |
+| 09:00 15m Day opening | | SLE Welcome SLE 2026 G: Arnaud Blouin Univ Rennes, INSA Rennes, Inria, CNRS, IRISA , P: Jordi Cabot Luxembourg Institute of Science and Technology , P: Shigeru Chiba The University of Tokyo , S: Eric Van Wyk University of Minnesota, Twin Cities
+| 09:15 75m Keynote | | We built the languages. That was the easy part SLE 2026 Cédric Brun Obeo DOI
+| 10:30 - 11:00 | Coffee Break STAF Catering at Conference Hall
+| | |
+| 10:30 30m Coffee break | | Break STAF Catering
+| 11:00 - 12:30 | SLE session 1 SLE 2026 at Auditorium
+| | |
+| 11:00 40m Talk | | MIP talk SLE 2026
+| 11:40 25m Talk | | Enabling Navigability of Programming Language Specifications: A Case of ECMAScript (JavaScript) Standard Library Specification SLE 2026 Alberto Tontoni University of Bergen , Mikhail Barash University of Bergen DOI
+| 12:05 25m Talk | | SLE as an Evolving Body of Knowledge: A 19-Year Comparative Analysis of Calls and Proceedings SLE 2026 Vadim Zaytsev University of Twente Link to publication DOI Pre-print
+| 12:30 - 13:30 | Lunch STAF Catering at Conference Hall
+| | |
+| 12:30 60m Lunch | | Lunch STAF Catering
+| 13:30 - 15:10 | SLE session 2 SLE 2026 at Auditorium
+| | |
+| 13:30 25m Talk | | Ztrategic: Libraries and Tools For Software Language Specification, Transformation, and Testing SLE 2026 Emanuel Rodrigues HASLab & INESC TEC, University of Minho , José Nuno Macedo University of Minho , João Saraiva DOI
+| 13:55 25m Talk | | Tool Paper: AGTix: Concise Use of Scope Graphs in Reference Attribute Grammars SLE 2026 Luke Bessant University of Minnesota, Twin Cities , Eric Van Wyk University of Minnesota, Twin Cities DOI Pre-print
+| 14:20 25m Talk | | Incremental, bidirectional text-to-text synchronizations with AnyText SLE 2026 Georg Hinkel RheinMain University of Applied Sciences, Wiesbaden, Germany DOI
+| 14:45 25m Talk | | How much does an LLM know about my programming language? SLE 2026 David Delgado Universitat Oberta de Catalunya , Lola Burgueño University of Malaga , Robert Clarisó Universitat Oberta de Catalunya DOI
+| 15:10 - 15:40 | Coffee Break STAF Catering at Conference Hall
+| | |
+| 15:10 30m Coffee break | | Break STAF Catering
+| 15:40 - 17:00 | Panel SLE 2026 at Auditorium Chair(s): Houari Sahraoui DIRO, Université de Montréal
+| | |
+| 15:40 80m Panel | | Panel SLE 2026 Houari Sahraoui DIRO, Université de Montréal
+| 17:00 - 18:30 | Closed SLE Steering Committee Meeting SLE 2026 at Petri
+| | |
+| 09:00 - 10:15 | SLE session 3 SLE 2026 at Auditorium
+| | |
+| 09:00 25m Talk | | Dynamic Wind for OCaml Effect Handlers with Escaping Continuation Support SLE 2026 Antonino Yann William Gillard , Tetsuro Yamazaki University of Tokyo , Tomoharu Ugawa University of Tokyo DOI
+| 09:25 25m Talk | | Why Just-In-Time Compilation Matters: Evaluating Runtime and Energy Efficiency SLE 2026 Luís Maia , Simão Cunha University of Minho & HASLab, INESCTEC , João Saraiva DOI
+| 09:50 25m Talk | | Engineering Verified Model Transformations through a Proof-Based Language Workbench SLE 2026 Akram Idani Univ. Grenoble Alpes, CNRS, Grenoble INP, VERIMAG , German Vega DOI
+| 10:15 - 10:30 | SLE 2026 awards SLE 2026 at Auditorium Chair(s): Jordi Cabot Luxembourg Institute of Science and Technology , Shigeru Chiba The University of Tokyo , Eric Van Wyk University of Minnesota, Twin Cities
+| | |
+| 10:15 15m Awards | | SLE 2026 awards SLE 2026 Jordi Cabot Luxembourg Institute of Science and Technology , Shigeru Chiba The University of Tokyo , Ralf Laemmel University of Koblenz
+| 10:30 - 11:00 | Coffee Break STAF Catering at Conference Hall
+| | |
+| 10:30 30m Coffee break | | Break STAF Catering
+| 11:00 - 12:40 | SLE session 4 SLE 2026 at Auditorium
+| | |
+| 11:00 25m Talk | | A nanopass approach to a modular RDF implementation SLE 2026 Duncan Guthrie , Paul Harvey University of Glasgow, UK , Michele Sevegnani University of Glasgow DOI
+| 11:25 25m Talk | | Multi-Dimensional Context-Oriented Programming with a Lightweight Domain Specific Language SLE 2026 Christian Gutsche , Sebastian Götz Technische Universität Dresden , Uwe Aßmann TU Dresden, Germany DOI
+| 11:50 25m Talk | | CPSLint: A Domain-Specific Language Providing Data Validation and Sanitisation for Industrial Cyber-Physical Systems SLE 2026 Uraz Odyurt , Ömer Faruk Sayilir University of Twente , Marielle Stoelinga University of Twente and Radboud University, Nijmegen , Vadim Zaytsev University of Twente DOI Pre-print
+| 12:15 25m Talk | | A Shallow Embedding of Datalog in Lean SLE 2026 Ramy Shahin Qualgebra DOI Pre-print
+| 12:30 - 13:30 | Lunch STAF Catering at Conference Hall
+| | |
+| 12:30 60m Lunch | | Lunch STAF Catering
+| Title
+| A nanopass approach to a modular RDF implementation SLE 2026 Duncan Guthrie , Paul Harvey , Michele Sevegnani DOI
+| A Shallow Embedding of Datalog in Lean SLE 2026 Ramy Shahin DOI Pre-print
+| CPSLint: A Domain-Specific Language Providing Data Validation and Sanitisation for Industrial Cyber-Physical Systems SLE 2026 Uraz Odyurt , Ömer Faruk Sayilir , Marielle Stoelinga , Vadim Zaytsev DOI Pre-print
+| Dynamic Wind for OCaml Effect Handlers with Escaping Continuation Support SLE 2026 Antonino Yann William Gillard , Tetsuro Yamazaki , Tomoharu Ugawa DOI
+| Enabling Navigability of Programming Language Specifications: A Case of ECMAScript (JavaScript) Standard Library Specification SLE 2026 Alberto Tontoni , Mikhail Barash DOI
+| Engineering Verified Model Transformations through a Proof-Based Language Workbench SLE 2026 Akram Idani , German Vega DOI
+| How much does an LLM know about my programming language? SLE 2026 David Delgado , Lola Burgueño , Robert Clarisó DOI
+| Incremental, bidirectional text-to-text synchronizations with AnyText SLE 2026 Georg Hinkel DOI
+| Multi-Dimensional Context-Oriented Programming with a Lightweight Domain Specific Language SLE 2026 Christian Gutsche , Sebastian Götz , Uwe Aßmann DOI
+| SLE as an Evolving Body of Knowledge: A 19-Year Comparative Analysis of Calls and Proceedings SLE 2026 Vadim Zaytsev Link to publication DOI Pre-print
+| Tool Paper: AGTix: Concise Use of Scope Graphs in Reference Attribute Grammars SLE 2026 Luke Bessant , Eric Van Wyk DOI Pre-print
+| Why Just-In-Time Compilation Matters: Evaluating Runtime and Energy Efficiency SLE 2026 Luís Maia , Simão Cunha , João Saraiva DOI
+| Ztrategic: Libraries and Tools For Software Language Specification, Transformation, and Testing SLE 2026 Emanuel Rodrigues , José Nuno Macedo , João Saraiva DOI
+Important Dates
+Artifact submission Deadline : 29.04.2026 (AoE)
+Start Kick-the-tires author response period : 12.05.2026 (AoE)
+End Kick-the-tires author response period : 18.05.2026 (AoE)
+Author artifact Notification : 08.06.2026 (AoE)
+Mon 11 May 2026 Camera-ready deadline
+Wed 29 Apr 2026 Artifact submission Deadline
+Mon 20 Apr 2026 Paper notification (all tracks)
+Fri 6 Mar 2026 Paper submission deadline (all tracks)
+Fri 27 Feb 2026 Abstract submission deadline (all tracks)
+co-located with STAF 2026
+Toggle navigation
+STAF 2026
+Registration
+Social Events
+Accomodation
+SLE Program
+Your Program
+Thu 2 Jul
+Fri 3 Jul
+SLE 2026
+SLE 2026
+STAF 2026
+Panel
+Social Events
+SLE 2026 Committees
+Track Committees
+SLE 2026 Keynote
+SLE 2026 Organizing Committee
+SLE 2026 Program Committee
+SLE 2026 Artifact Evaluation Committee
+SLE 2026 Steering Committee
+STAF
+Panel
+Contributors
+People Index
+Search
+Series
+SLE 2026
+SLE 2025
+SLE 2024
+SLE 2023
+SLE 2022
+SLE 2021
+SLE 2020
+SLE 2019
+SLE 2018
+SLE 2017
+SLE 2016
+SLE 2015
+SLE 2013
+Sign in
+Sign up
+SLE 2026
+About
+Program
+Accepted Papers
+Keynote
+Call for Artifacts
+Call for papers
+The ACM SIGPLAN International Conference on Software Language Engineering (SLE) is devoted to the principles of software languages: their design, their implementation, and their evolution.
+With the ubiquity of computers, software has become the dominating intellectual asset of our time. In turn, this software depends on software languages, namely the languages it is written in, the languages used to describe its environment, and the languages driving its development process. Given that everything depends on software and that software depends on software languages, it seems fair to say that for many years to come, everything will depend on software languages.
+Software language engineering (SLE) is the discipline of engineering languages and their tools required for the creation of software. It abstracts from the differences between programming languages, modelling languages, and other software languages, and emphasises the engineering facet of the creation of such languages, that is, the establishment of the scientific methods and practices that enable the best results. While SLE is certainly driven by its metacircular character (software languages are engineered using software languages), SLE is not self-satisfying: its scope extends to the engineering of languages for all and everything.
+Like its predecessors, the 19th edition of the SLE conference, SLE 2026, will bring together researchers from different areas united by their common interest in the creation, capture, and tooling of software languages. It overlaps with traditional conferences on the design and implementation of programming languages, model-driven engineering, and compiler construction, and emphasises the fusion of their communities. To foster the latter, SLE traditionally fills a two-day program with a single track, with the only temporal overlap occurring between co-located events.
+SLE 2026 will be co-located with STAF 2026 and take place in Rennes, France.
+Community website: https://www.sleconf.org/2026
+Conference website: https://conf.researchr.org/home/sle-2026
+Submission website: https://sle26.hotcrp.com
+Dates
+Plenary
+Program Display Configuration
+Time Zone
+(GMT-12:00) AoE (Anywhere On Earth) (GMT-11:00) Midway Island, Samoa (GMT-09:00) Hawaii-Aleutian (GMT-10:00) Hawaii (GMT-09:30) Marquesas Islands (GMT-09:00) Gambier Islands (GMT-08:00) Alaska (GMT-07:00) Tijuana, Baja California (GMT-08:00) Pitcairn Islands (GMT-07:00) Pacific Time (US & Canada) (GMT-06:00) Mountain Time (US & Canada) (GMT-06:00) Chihuahua, La Paz, Mazatlan (GMT-07:00) Arizona (GMT-06:00) Saskatchewan, Central America (GMT-06:00) Guadalajara, Mexico City, Monterrey (GMT-06:00) Easter Island (GMT-05:00) Cancun (GMT-05:00) Central Time (US & Canada) (GMT-04:00) Eastern Time (US & Canada) (GMT-04:00) Cuba (GMT-05:00) Bogota, Lima, Quito, Rio Branco (GMT-04:00) Caracas (GMT-04:00) Santiago (GMT-04:00) La Paz (GMT-03:00) Faukland Islands (GMT-04:00) Manaus, Amazonas, Brazil (GMT-03:00) Atlantic Time (Goose Bay) (GMT-03:00) Atlantic Time (Canada) (GMT-02:30) Newfoundland (GMT-03:00) UTC-3 (GMT-03:00) Montevideo (GMT-02:00) Miquelon, St. Pierre (GMT-01:00) Greenland (GMT-03:00) Buenos Aires (GMT-03:00) Brasilia, Distrito Federal, Brazil (GMT-02:00) Mid-Atlantic (GMT-01:00) Cape Verde Is. (GMT) Azores (UTC) Coordinated Universal Time (GMT+01:00) Belfast (GMT+01:00) Dublin (GMT+01:00) Lisbon (GMT+01:00) London (GMT) Monrovia, Reykjavik (GMT+02:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna (GMT+02:00) Belgrade, Bratislava, Budapest, Ljubljana, Prague (GMT+02:00) Brussels, Copenhagen, Madrid, Paris (GMT+01:00) West Central Africa (GMT+02:00) Windhoek (GMT+03:00) Athens (GMT+03:00) Beirut (GMT+03:00) Cairo (GMT+03:00) Gaza (GMT+02:00) Harare, Pretoria (GMT+03:00) Jerusalem (GMT+03:00) Minsk (GMT+03:00) Syria (GMT+03:00) Moscow, St. Petersburg, Volgograd (GMT+03:00) Nairobi (GMT+03:30) Tehran (GMT+04:00) Abu Dhabi, Muscat (GMT+04:00) Yerevan (GMT+04:30) Kabul (GMT+05:00) Ekaterinburg (GMT+05:00) Tashkent (GMT+05:30) Chennai, Kolkata, Mumbai, New Delhi (GMT+05:45) Kathmandu (GMT+06:00) Astana, Dhaka (GMT+07:00) Novosibirsk (GMT+06:30) Yangon (Rangoon) (GMT+07:00) Bangkok, Hanoi, Jakarta (GMT+07:00) Krasnoyarsk (GMT+08:00) Beijing, Chongqing, Hong Kong, Urumqi (GMT+08:00) Irkutsk, Ulaan Bataar (GMT+08:00) Perth (GMT+08:45) Eucla (GMT+09:00) Osaka, Sapporo, Tokyo (GMT+09:00) Seoul (GMT+09:00) Yakutsk (GMT+09:30) Adelaide (GMT+09:30) Darwin (GMT+10:00) Brisbane (GMT+10:00) Hobart (GMT+10:00) Vladivostok (GMT+10:30) Lord Howe Island (GMT+11:00) Solomon Is., New Caledonia (GMT+11:00) Magadan (GMT+11:00) Norfolk Island (GMT+12:00) Anadyr, Kamchatka (GMT+12:00) Auckland, Wellington (GMT+12:00) Fiji, Kamchatka, Marshall Is. (GMT+12:45) Chatham Islands (GMT+13:00) Nuku'alofa (GMT+14:00) Kiritimati
+Time Band
+-
+Save
+Close
+× You're viewing the program in a time zone which is different from your device's time zone change time zone
+Thu 2 Jul
+Displayed time zone: Brussels, Copenhagen, Madrid, Paris change
+Fri 3 Jul
+Displayed time zone: Brussels, Copenhagen, Madrid, Paris change
+Accepted Papers
+Call for papers
+Topics of Interest
+SLE covers software language engineering in general, rather than engineering a specific software language. Topics of interest include, but are not limited to:
+Approaches to and methods for language design
+Static semantics (e.g., design rules, well-formedness constraints)
+Techniques for specifying behavioral/executable semantics
+Generative approaches (incl. code synthesis, compilation)
+Meta-languages, meta-tools, language workbenches
+AI-assisted language design and optimisation
+Verification and formal methods for languages
+Testing techniques for languages
+Simulation techniques for languages
+Model-based testing
+AI-assisted validation
+Coordination of heterogeneous languages and tools
+Mappings between languages (incl. transformation languages)
+Traceability between languages
+Deployment of languages to different platforms
+(AI-assisted) Language refactorings
+Software language reuse
+Language evolution
+Language families and variability, language and software product lines
+Domain-specific approaches for any aspects of SLE (design, implementation, validation, maintenance)
+User studies evaluating usability
+Performance benchmarks
+Industrial applications
+Generative AI in language engineering (e.g., AI-based language modelling, AI-driven code generation tools)
+Language engineering for AI. AI and ML language engineering (e.g., ML compiler testing, code classification, DSLs for AI processes and tasks…)
+Quantum language engineering (e.g., language design for quantum machines)
+Language engineering for physical systems (e.g., CPS, IoT, digital twins)
+Socio-technical systems and language engineering (e.g., language evolution to adapt to social requirements)
+Types of Submissions
+SLE accepts the following types of papers:
+Research papers : These are “traditional” papers detailing research contributions to SLE. Papers may range from 6 to 12 pages in length and may optionally include 2 further pages of bibliography/appendices. Papers will be reviewed with an understanding that some results do not need 12 full pages and may be fully described in fewer pages.
+New ideas/vision papers : These papers may describe new, unconventional software language engineering research positions or approaches that depart from standard practice. They can describe well-defined research ideas that are at an early stage of investigation. They could also provide new evidence to challenge common wisdom, present new unifying theories about existing SLE research that provides novel insight or that can lead to the development of new technologies or approaches, or apply SLE technology to radically new application areas. New ideas/vision papers must not exceed 5 pages and may optionally include 1 further page of bibliography/appendices.
+SLE Body of Knowledge : The SLE Body of Knowledge (SLEBoK) is a community-wide effort to provide a unique and comprehensive description of the concepts, best practices, tools, and methods developed by the SLE community. In this respect, the SLE conference will accept surveys, essays, open challenges, empirical observations, and case study papers on the SLE topics. These can focus on, but are not limited to, methods, techniques, best practices, and teaching approaches. Papers in this category can have up to 20 pages, including bibliography/appendices.
+Tool papers : These papers focus on the tooling aspects often forgotten or neglected in research papers. A good tool paper focuses on practical insights that will likely be useful to other implementers or users in the future. Any of the SLE topics of interest are appropriate areas for tool papers. Submissions must not exceed 5 pages and may optionally include 1 further page of bibliography/appendices. They may optionally include an appendix with a demo outline/screenshots and/or a short video/screencast illustrating the tool.
+Workshops : Workshops will be organised by STAF. Please inform us and contact STAF 2026 organisers if you would like to organise a workshop of interest to the SLE audience. Information on how to submit workshops can be found on the STAF 2026 Website.
+Submission
+SLE 2026 has a single submission round for papers, including a mandatory abstract registration.
+Authors of accepted research papers will be invited to submit artefacts.
+Format
+Submissions have to use the ACM SIGPLAN Conference Format “acmart” ( https://sigplan.org/Resources/Author/#acmart-format ); please make sure that you always use the latest ACM SIGPLAN acmart LaTeX template, and that the document class definition is \documentclass[sigplan,anonymous,review]{acmart} . Do not make any changes to this format!
+Ensure that your submission is legible when printed on a black and white printer. In particular, please check that colours remain distinct and font sizes in figures and tables are legible.
+To increase fairness in reviewing, a double-blind review process has become standard across SIGPLAN conferences. Accordingly, SLE will follow the double-blind process. Author names and institutions must be omitted from submitted papers, and references to the authors’ own related work should be in the third person. No other changes are necessary, and authors will not be penalized if reviewers are able to infer their identities in implicit ways.
+All submissions must be in PDF format. You can access the submission site from the conference website: https://conf.researchr.org/home/sle-2026
+Concurrent Submissions
+Papers must describe unpublished work that is not currently submitted for publication elsewhere as described by SIGPLAN’s Republication Policy ( https://www.sigplan.org/Resources/Policies/Republication/ ). Submitters should also be aware of ACM’s Policy and Procedures on Plagiarism ( https://www.acm.org/publications/policies/plagiarism-overview ). Submissions that violate these policies will be desk-rejected.
+Policy on Human Participant and Subject Research
+Authors conducting research involving human participants and subjects must ensure that their research complies with their local governing laws and regulations and the ACM’s general principles, as stated in the ACM’s Publications Policy on Research Involving Human Participants and Subjects ( https://www.acm.org/publications/policies/research-involving-human-participants-and-subjects ). If submissions are found to be violating this policy, they will be rejected.
+Reviewing Process
+All submitted papers will be reviewed by at least three members of the program committee. Research papers and tool papers will be evaluated concerning soundness, relevance, novelty, presentation, validation, and replicability. New ideas/vision papers will be evaluated primarily concerning soundness, relevance, novelty, and presentation. Tool papers will be evaluated concerning relevance, presentation, and replicability.
+For fairness reasons, all submitted papers must conform to the above instructions. Submissions that violate these instructions may be rejected without review at the discretion of the PC chairs.
+Artefact Evaluation
+SLE will use an evaluation process to ass
