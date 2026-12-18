@@ -8,7 +8,6 @@ on:
     branches: [main]
     paths:
       - "web/**"
-      - "data/watchlist.json"
       - "data/overrides.json"
       - "scripts/**"
       - "requirements.txt"
@@ -77,7 +76,7 @@ jobs:
             fi
             git fetch origin main
             base=$(git rev-parse HEAD^)
-            # The next run will collect using the newer inputs.
+            # A later scheduled or manual run can collect using the newer inputs.
             if ! git diff --quiet "$base" FETCH_HEAD -- scripts web data/watchlist.json data/overrides.json requirements.txt .github/workflows/update.yml; then
               echo "superseded=true" >> "$GITHUB_OUTPUT"
               echo "::notice::A newer update changed collection inputs. Skipping this publication."

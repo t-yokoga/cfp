@@ -5,7 +5,7 @@ function addSeries(app, back) {
   const acronym = input();
   const url = input('', 'url');
   url.placeholder = 'https://';
-  const save = button('登録して収集', async () => {
+  const save = button('登録', async () => {
     const item = {...registration(acronym.value, url.value, nowYear),
       updated_at:new Date().toISOString(), updated_by:app.user};
     await app.save('watchlist.json', item.series_id, data => {
@@ -13,11 +13,11 @@ function addSeries(app, back) {
         throw Error('この略称のシリーズが登録済みです');
       }
       data.series.push(item);
-    }, back, 'シリーズを登録しました。自動収集と公開が完了すると結果が表示されます。');
+    }, back);
   }, 'primary');
   main.replaceChildren(box(button('← シリーズ', back), el('h2', 'シリーズを追加')),
     panel(null, label('略称', acronym), label('URL', url),
-      el('p', '登録すると自動収集が予約され、公式ページから正式名・分野・タグを補完します。URLから開催年を読み取れない場合は今年の開催回として登録します。', 'hint')),
+      el('p', '登録後は、次回の定期収集を待つか、シリーズ一覧から収集を手動実行できます。URLから開催年を読み取れない場合は今年の開催回として登録します。', 'hint')),
     box(save));
   acronym.focus();
 }

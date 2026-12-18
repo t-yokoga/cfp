@@ -24,7 +24,7 @@ async function state() {
   return cache;
 }
 
-async function save(file,summary,change,done,successMessage='保存しました。数分後に反映されます。') {
+async function save(file,summary,change,done) {
   if (busy || !app.user) return;
   busy = true;
   main.inert = true;
@@ -35,7 +35,9 @@ async function save(file,summary,change,done,successMessage='保存しました�
     else app.overrides = data;
     cache = null;
     done();
-    notice(successMessage);
+    notice(file === 'watchlist.json'
+      ? '保存しました。次回の定期収集、または「収集を手動実行」で反映されます。'
+      : '保存しました。数分後に反映されます。');
   } finally {
     busy = false;
     main.inert = false;
@@ -65,7 +67,11 @@ function openEdition(s,id) {
 
 function list(editions) {
   const title = box(el('h2',editions?'開催回':'シリーズ'),el('span',app.watch.series.length+'シリーズ'));
-  if (app.user && !editions) title.append(button('＋ シリーズを追加',()=>openSeries(null),'primary'));
+  if (!editions) {
+    if (app.user) title.append(button('＋ シリーズを追加',()=>openSeries(null),'primary'));
+    const workflow = 'https://github.com/' + owner + '/' + repo + '/actions/workflows/update.yml';
+    title.append(link(workflow,'収集を手動実行（GitHub Actions）'));
+  }
   const search = input('','search');
   search.placeholder = '略称・正式名を検索';
   search.setAttribute('aria-label',search.placeholder);
