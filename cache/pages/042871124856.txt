@@ -1,0 +1,52 @@
+Important dates
+Abstracts: ~~10 April, 2026~~ 24 April, 2026
+Submissions: ~~17 April, 2026~~ 1 May, 2026
+Notification: 1 June, 2026
+Camera Ready: 15 June, 2026
+Conference: 3 – 4 September, 2026
+Workshops: 5 September, 2026
+CONFEST'26
+FMICS
+CONCUR
+QEST+FORMATS
+FMICS
+Workshops
+Local Info
+Program
+Registration
+FMICS Home
+Committees
+Call for papers
+Invited Speakers
+Accepted Papers
+Program
+CONFEST 2026
+FMICS 2026
+The aim of the FMICS conference series is to provide a forum for researchers and practitioners who are interested in the development and application of formal methods in industry. FMICS brings together scientists and engineers who are active in the area of formal methods and interested in exchanging their experiences in the industrial usage of these methods. The FMICS conference series also strives to promote research and development for the improvement of formal methods and tools for industrial applications.
+FMICS is the ERCIM Working Group conference on Formal Methods for Industrial Critical Systems, and it is the key conference in the intersection of industrial applications and Formal Methods.
+The proceedings are now available.
+Awards
+Following FMICS tradition, the paper with the best contributions to Software Science and Technology will be honoured with the EASST ERCIM award .
+Proceedings
+Access the proceedings here:
+Springer FMICS Proceedings Now live
+Invited Speakers
+Julia Badger
+NASA
+FMICS Speaker
+Ezio Bartocci
+TU Wien
+Joint CONFEST Speaker
+Ichiro Hasuo
+NII Tokyo
+Joint CONFEST Speaker
+Colin O'Halloran
+D-RiSQ
+FMICS Speaker
+Contact
+For questions please contact the PC chairs via fmics2026@easychair.org .
+CONFEST
+September 1-5, 2026
+Last updated: October 06, 2026
+Live Stream
+Room A Room B Room C Room D G-FLEX
