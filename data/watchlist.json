@@ -667,8 +667,9 @@
       "active": true,
       "auto_metadata": true,
       "categories": [
-        "OTHER"
+        "FM"
       ],
+      "conffinder_by_year": {},
       "cycle_hints": null,
       "full_name": "SAT",
       "note": null,
@@ -684,8 +685,9 @@
       },
       "series_id": "sat",
       "tags": [],
+      "track_catalogs": false,
       "track_hint": null,
-      "updated_at": "2026-12-18T03:23:59.693199+00:00",
+      "updated_at": "2026-12-18T04:16:42.731Z",
       "updated_by": "t-yokoga",
       "url_pattern": null,
       "urls_by_year": {
