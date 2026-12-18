@@ -74,6 +74,8 @@ test('new series can be registered with only an acronym and conference URL', () 
   assert.deepEqual(qrs.categories, ['OTHER']);
   assert.deepEqual(qrs.urls_by_year, {'2027':['https://qrs27.example.org/']});
   assert.equal(qrs.active, true);
+  const sat = registration('SAT', 'https://satisfiability.example.org/SAT27/', 2026);
+  assert.deepEqual(sat.urls_by_year, {'2027':['https://satisfiability.example.org/SAT27/']});
   const researchr = registration('Example', 'https://conf.researchr.org/home/example-2028', 2026);
   assert.equal(researchr.platform, 'researchr');
   assert.deepEqual(Object.keys(researchr.urls_by_year), ['2028']);

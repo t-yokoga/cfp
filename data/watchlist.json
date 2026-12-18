@@ -685,12 +685,13 @@
       "series_id": "sat",
       "tags": [],
       "track_hint": null,
-      "updated_at": "2026-12-18T03:12:30.201Z",
+      "updated_at": "2026-12-18T03:23:59.693199+00:00",
       "updated_by": "t-yokoga",
       "url_pattern": null,
       "urls_by_year": {
-        "2026": [
-          "https://satisfiability.org/SAT27/"
+        "2027": [
+          "https://satisfiability.org/SAT27/",
+          "https://satisfiability.org/SAT27/pages/dates.html"
         ]
       }
     },
@@ -813,11 +814,11 @@
       "series_id": "fmcad",
       "tags": [],
       "track_hint": null,
-      "updated_at": "2026-12-18T03:14:14.071Z",
+      "updated_at": "2026-12-18T03:23:59.693257+00:00",
       "updated_by": "t-yokoga",
       "url_pattern": null,
       "urls_by_year": {
-        "2026": [
+        "2027": [
           "https://fmcad.forsyte.at/FMCAD27/"
         ]
       }

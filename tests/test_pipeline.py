@@ -293,3 +293,17 @@ def test_series_metadata_is_extracted_and_preserves_manual_values(project):
     assert second["full_name"] == "Manual name"
     assert second["categories"] == ["FM"]
     assert second["tags"] == ["Manual tag"]
+
+
+def test_deadlines_from_description_list_and_ordinal_dates():
+    html = """<h1>Sample 2027</h1><dl>
+      <dt>Abstract submission</dt><dd>February 15, 2027 (AoE)</dd>
+      <dt>Paper submission</dt><dd>February 22nd, 2027 (AoE)</dd>
+      <dt>Author notification</dt><dd>April 20th, 2027</dd>
+    </dl>"""
+    text, _ = extract(BeautifulSoup(html, "lxml"))
+    values, warnings = parse(text, series(), 2027, None, URL)
+    assert warnings == []
+    assert values["deadlines.abstract"]["value"] == "2027-02-15T23:59:59-12:00"
+    assert values["deadlines.paper"]["value"] == "2027-02-22T23:59:59-12:00"
+    assert values["deadlines.notification"]["value"] == "2027-04-20"

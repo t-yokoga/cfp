@@ -33,7 +33,7 @@ def digest(text):
 
 def extraction_key(series, year, content_hash, cycle, providers=()):
     return digest(canonical_json(dict(
-        content_hash=content_hash, processor_version=f"generic@3+researchr@2+prompt@{PROMPT_VERSION}+schema@{SCHEMA_VERSION}",
+        content_hash=content_hash, processor_version=f"generic@4+researchr@2+prompt@{PROMPT_VERSION}+schema@{SCHEMA_VERSION}",
         series_id=series.series_id, year=year, platform=series.platform,
         track_hint=series.track_hint, cycle_hints=series.cycle_hints, cycle=cycle,
         acronym=series.acronym, full_name=series.full_name,

@@ -23,6 +23,10 @@ def extract(soup):
     for br in soup.select("br"):
         br.replace_with("\n")
     event, priority, rest = [], [], []
+    for term in soup.select("dl > dt"):
+        definition = term.find_next_sibling()
+        if definition and definition.name == "dd":
+            priority.append(f"{clean(term)} | {clean(definition)}")
     dates = False
     for node in soup.find_all(["p","li","div","tr","h1","h2","h3","h4","h5","h6","section","aside","body"]):
         if node.name.startswith("h"):

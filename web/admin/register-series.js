@@ -14,9 +14,11 @@ export function registration(acronymInput, urlInput, currentYear) {
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const seriesId = slug(acronym) || slug(url.hostname);
   const fullYear = (url.hostname + url.pathname).match(/(?<!\d)20\d{2}(?!\d)/);
-  const shortYear = url.hostname.split('.').find(part => part.startsWith(seriesId))?.match(/(?<!\d)\d{2}$/);
+  const shortYear = [...url.pathname.toLowerCase().split('/'), ...url.hostname.split('.')]
+    .map(part => part.match(/^(.*?)[-_]?(\d{2})$/))
+    .find(match => match && slug(match[1]) === seriesId)?.[2];
   const nearbyYear = shortYear && [currentYear, currentYear + 1, currentYear + 2, currentYear - 1]
-    .find(year => String(year).slice(-2) === shortYear[0]);
+    .find(year => String(year).slice(-2) === shortYear);
   const year = fullYear ? Number(fullYear[0]) : nearbyYear || currentYear;
   return {
     series_id:seriesId, acronym, full_name:acronym, categories:['OTHER'], tags:[], active:true, auto_metadata:true,

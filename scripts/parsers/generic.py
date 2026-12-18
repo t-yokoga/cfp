@@ -67,6 +67,7 @@ def parse(text, series, year, cycle, url):
         if not field or field == "conference_dates":
             continue
         clean = re.sub(r"~~.*?~~", "", line)
+        clean = re.sub(r"(?<=\d)(?:st|nd|rd|th)\b", "", clean, flags=re.I)
         dates = DATE.findall(clean)
         if len(dates) > 1:
             warnings.append(["AMBIGUOUS_TRACK", "deadlines." + field])
