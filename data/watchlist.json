@@ -789,6 +789,38 @@
           "https://conf.researchr.org/home/sle-2026"
         ]
       }
+    },
+    {
+      "acronym": "FMCAD",
+      "active": true,
+      "auto_metadata": true,
+      "categories": [
+        "OTHER"
+      ],
+      "cycle_hints": null,
+      "full_name": "FMCAD",
+      "note": null,
+      "page_candidates": [
+        "",
+        "cfp/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fmcad",
+      "tags": [],
+      "track_hint": null,
+      "updated_at": "2026-12-18T03:14:14.071Z",
+      "updated_by": "t-yokoga",
+      "url_pattern": null,
+      "urls_by_year": {
+        "2026": [
+          "https://fmcad.forsyte.at/FMCAD27/"
+        ]
+      }
     }
   ]
 }
