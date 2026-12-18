@@ -897,6 +897,40 @@
           "https://www.qest-formats.org/"
         ]
       }
+    },
+    {
+      "acronym": "SPIN",
+      "active": true,
+      "auto_metadata": true,
+      "categories": [
+        "OTHER"
+      ],
+      "conffinder_by_year": {},
+      "cycle_hints": null,
+      "full_name": "SPIN",
+      "note": null,
+      "page_candidates": [
+        "",
+        "cfp/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "spin",
+      "tags": [],
+      "track_catalogs": false,
+      "track_hint": null,
+      "updated_at": "2026-12-18T04:37:20.115Z",
+      "updated_by": "t-yokoga",
+      "url_pattern": null,
+      "urls_by_year": {
+        "2027": [
+          "https://spin-web.github.io/SPIN2027/"
+        ]
+      }
     }
   ]
 }
