@@ -796,8 +796,9 @@
       "active": true,
       "auto_metadata": true,
       "categories": [
-        "OTHER"
+        "FM"
       ],
+      "conffinder_by_year": {},
       "cycle_hints": null,
       "full_name": "FMCAD",
       "note": null,
@@ -813,8 +814,9 @@
       },
       "series_id": "fmcad",
       "tags": [],
+      "track_catalogs": false,
       "track_hint": null,
-      "updated_at": "2026-12-18T03:23:59.693257+00:00",
+      "updated_at": "2026-12-18T04:10:35.410Z",
       "updated_by": "t-yokoga",
       "url_pattern": null,
       "urls_by_year": {
