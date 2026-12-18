@@ -40,6 +40,7 @@ class Series(Model):
     tags: list[Tag] = Field(default_factory=list)
     categories: list[Literal[*ENUMS["categories"]]] = Field(min_length=1)
     active: bool
+    auto_metadata: bool = False
     rankings: Rankings
     platform: Literal[*ENUMS["platforms"]]
     url_pattern: str | None
@@ -307,5 +308,6 @@ class CacheState(Model):
     pages: dict[URL, PageState] = Field(default_factory=dict)
     extractions: dict[str, dict] = Field(default_factory=dict)
     auto_values: dict[str, dict] = Field(default_factory=dict)
+    series_metadata: dict[SeriesId, dict] = Field(default_factory=dict)
     probes: dict[SeriesId, dict[str, AwareDatetime]] = Field(default_factory=dict)
     llm_cache: dict[str, dict] = Field(default_factory=dict)

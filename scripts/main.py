@@ -23,6 +23,7 @@ from .parsers.generic import parse
 from .resolve_urls import eligible, homepage, matches_year, probe_years, researchr_home, urls
 from .review_queue import review
 from .schemas import CacheState, Conferences, Overrides, RunStatus, Watchlist, canonical_json
+from .series_metadata import extract_metadata, with_metadata
 from .validate import warning
 
 
@@ -109,6 +110,11 @@ class Pipeline:
             record(page, self.stamp, "not_published")
             return None
         self.finals[response.url] = year
+        if series.auto_metadata and (metadata := extract_metadata(soup)):
+            known = self.state.setdefault("series_metadata", {}).setdefault(series.series_id, {})
+            for key, value in metadata.items():
+                if key not in known or url == homepage(series, year):
+                    known[key] = value
         text, short_text = extract(soup)
         record(page, self.stamp, "ok")
         content_hash = digest(text)
@@ -230,6 +236,12 @@ class Pipeline:
                 if eligible(edition, today, retain=True):
                     self.editions[key] = edition
 
+        details = self.state.get("series_metadata", {}).get(sid)
+        effective = with_metadata(series, details)
+        for key in targets.keys() & self.editions.keys():
+            self.editions[key].update(full_name=effective.full_name,
+                                      categories=effective.categories, tags=effective.tags)
+
     def run(self, only=None, dry_run=False):
         series = Watchlist.model_validate_json((self.root / "data/watchlist.json").read_bytes()).series
         for item in series:
@@ -257,6 +269,10 @@ class Pipeline:
         self.state["extractions"] = {k:v for k,v in self.state["extractions"].items()
                                      if v["edition_id"] in self.editions}
         self.state["auto_values"] = {k:v for k,v in self.state["auto_values"].items() if k in self.editions}
+        opted_in = {item.series_id for item in series if item.auto_metadata}
+        if "series_metadata" in self.state:
+            self.state["series_metadata"] = {key:value for key, value in self.state["series_metadata"].items()
+                                             if key in opted_in}
         public = dict(schema_version=4, generated_at=self.stamp, editions=editions)
         run_id = os.getenv("GITHUB_RUN_ID")
         counts = dict(series=len(series), editions=len(editions),

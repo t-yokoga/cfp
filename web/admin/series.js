@@ -1,17 +1,40 @@
 import {main,el,box,panel,input,label,button,link,select,safe,nowYear} from './ui.js';
+import {registration} from './register-series.js';
+
+function addSeries(app, back) {
+  const acronym = input();
+  const url = input('', 'url');
+  url.placeholder = 'https://';
+  const save = button('登録して収集', async () => {
+    const item = {...registration(acronym.value, url.value, nowYear),
+      updated_at:new Date().toISOString(), updated_by:app.user};
+    await app.save('watchlist.json', item.series_id, data => {
+      if (data.series.some(series => series.series_id === item.series_id)) {
+        throw Error('この略称のシリーズが登録済みです');
+      }
+      data.series.push(item);
+    }, back, 'シリーズを登録しました。自動収集と公開が完了すると結果が表示されます。');
+  }, 'primary');
+  main.replaceChildren(box(button('← シリーズ', back), el('h2', 'シリーズを追加')),
+    panel(null, label('略称', acronym), label('URL', url),
+      el('p', '登録すると自動収集が予約され、公式ページから正式名・分野・タグを補完します。URLから開催年を読み取れない場合は今年の開催回として登録します。', 'hint')),
+    box(save));
+  acronym.focus();
+}
 
 export function editSeries(app, old, focusYear) {
-  const s = old || {};
   const back = () => app.navigate(1);
-  main.replaceChildren(box(button('← シリーズ',back),el('h2',old ? s.acronym : 'シリーズを追加')));
+  if (!old && app.user) {
+    addSeries(app, back);
+    return;
+  }
+  const s = old;
+  main.replaceChildren(box(button('← シリーズ',back),el('h2',s.acronym)));
   const acronym = input(s.acronym), id = input(s.series_id), full = input(s.full_name);
-  id.disabled = !!old;
-  let touched = !!old;
-  id.oninput = () => { touched = true; };
-  acronym.oninput = () => {
-    if (!touched) id.value = acronym.value.trim().toLowerCase().replace(/[^a-z0-9-]/g,'');
-  };
+  id.disabled = true;
   const active = input(s.active ?? true,'checkbox');
+  const autoMetadata = input(s.auto_metadata,'checkbox');
+  const published = app.editions.filter(e=>e.series_id===s.series_id).at(-1);
   const categories = app.enums.categories.map(c => input(s.categories?.includes(c),'checkbox'));
   const tagInput = input(s.tags?.join(', '));
   const ranks = ['','A*','A','B','C'];
@@ -46,6 +69,9 @@ export function editSeries(app, old, focusYear) {
   if (app.user) byYear.append(button('＋ URLを追加',()=>addUrl().focus()));
   main.append(panel('基本情報',box(label('略称',acronym),label('シリーズID',id),label('監視する',active)),
     label('正式名',full),label('タグ（カンマ区切り）',tagInput),box(...categories.map((c,i)=>label(app.enums.categories[i],c))),
+    label('公式ページから正式名・分野・タグを補完する',autoMetadata),
+    ...(s.auto_metadata && published ? [el('p', '公開中　' + [published.full_name,
+      ...published.categories, ...(published.tags || [])].join(' · '), 'hint')] : []),
     box(label('ICORE',icore),label('CCF',ccf),label('プラットフォーム',platform))),
     panel('取得先',label('URLパターン（{year} または {yy}）',pattern),preview,
       label('試すパス（1行に1件、空行はトップページ）',paths)),byYear,
@@ -57,7 +83,7 @@ export function editSeries(app, old, focusYear) {
   }
   if (focusYear) addUrl(focusYear).focus();
   const actions = box();
-  if (old) actions.append(button('シリーズを削除',async()=>{
+  actions.append(button('シリーズを削除',async()=>{
     if (!confirm(s.acronym + ' を削除すると、すべての開催回が公開対象から外れます。削除しますか？')) return;
     await app.save('watchlist.json','削除 ' + s.series_id, data=>{
       const current = data.series.find(x=>x.series_id===s.series_id);
@@ -82,16 +108,14 @@ export function editSeries(app, old, focusYear) {
     if (tags.some(tag=>Array.from(tag).length>40)) throw Error('タグは1件40文字以内で入力してください');
     const hints = cycles.value.split(',').map(v=>v.trim()).filter(Boolean);
     const item = {...s,series_id:id.value,acronym:acronym.value.trim(),full_name:full.value.trim(),
-      categories:selected,tags,active:active.checked,rankings:{icore:icore.value||null,ccf:ccf.value||null},
+      categories:selected,tags,active:active.checked,auto_metadata:autoMetadata.checked,rankings:{icore:icore.value||null,ccf:ccf.value||null},
       platform:platform.value,url_pattern:pattern.value.trim()||null,page_candidates:paths.value.split('\n').map(v=>v.trim()),
       urls_by_year:years,track_hint:track.value.trim()||null,cycle_hints:hints.length?hints:null,
       note:note.value||null,updated_at:new Date().toISOString(),updated_by:app.user};
     await app.save('watchlist.json',item.series_id,data=>{
       const index = data.series.findIndex(x=>x.series_id===item.series_id);
-      if (!old && index>=0) throw Error('シリーズIDが重複しています');
-      if (old && data.series[index]?.updated_at !== s.updated_at) throw Error('ほかの編集が反映されています。再読み込みしてください');
-      if (old) data.series[index] = item;
-      else data.series.push(item);
+      if (data.series[index]?.updated_at !== s.updated_at) throw Error('ほかの編集が反映されています。再読み込みしてください');
+      data.series[index] = item;
     },back);
   },'primary'));
   main.append(actions);

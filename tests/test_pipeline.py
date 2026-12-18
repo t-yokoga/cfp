@@ -269,3 +269,27 @@ def test_deadlines_from_date_cards_with_nested_headings():
     assert values["deadlines.abstract"]["value"] == "2027-04-06T23:59:59-12:00"
     assert values["deadlines.paper"]["value"] == "2027-04-20T23:59:59-12:00"
     assert values["deadlines.notification"]["value"] == "2027-05-30"
+
+
+def test_series_metadata_is_extracted_and_preserves_manual_values(project):
+    watchlist = project / "data/watchlist.json"
+    item = series(acronym="SAMPLE", full_name="SAMPLE", categories=["OTHER"], auto_metadata=True)
+
+    def save_watchlist(item):
+        watchlist.write_text(json.dumps(dict(schema_version=4, series=[item.model_dump(mode="json")])))
+
+    save_watchlist(item)
+    html = """<title>SAMPLE 2027</title>
+      <meta name="keywords" content="software testing, test automation">
+      <h1>2027 International Conference on Software Engineering (SAMPLE)</h1>
+      <p>Paper submission: April 20, 2027 (AoE)</p>"""
+    first, _ = run(project, 0, html)
+    assert first["full_name"] == "International Conference on Software Engineering"
+    assert first["categories"] == ["SE"]
+    assert first["tags"] == ["software testing", "test automation"]
+
+    save_watchlist(item.model_copy(update=dict(full_name="Manual name", categories=["FM"], tags=["Manual tag"])))
+    second, _ = run(project, 1, status=503)
+    assert second["full_name"] == "Manual name"
+    assert second["categories"] == ["FM"]
+    assert second["tags"] == ["Manual tag"]

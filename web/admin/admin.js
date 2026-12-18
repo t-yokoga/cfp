@@ -24,7 +24,7 @@ async function state() {
   return cache;
 }
 
-async function save(file,summary,change,done) {
+async function save(file,summary,change,done,successMessage='保存しました。数分後に反映されます。') {
   if (busy || !app.user) return;
   busy = true;
   main.inert = true;
@@ -35,7 +35,7 @@ async function save(file,summary,change,done) {
     else app.overrides = data;
     cache = null;
     done();
-    notice('保存しました。数分後に反映されます。');
+    notice(successMessage);
   } finally {
     busy = false;
     main.inert = false;
@@ -74,8 +74,12 @@ function list(editions) {
   search.oninput = ()=>{
     results.replaceChildren();
     for (const s of [...app.watch.series].sort((a,b)=>a.acronym.localeCompare(b.acronym))) {
-      if (!(s.acronym+' '+s.full_name).toLowerCase().includes(search.value.trim().toLowerCase())) continue;
-      const title = box(el('b',s.acronym),el('small',s.categories.join(' · ')));
+      const published = s.auto_metadata && app.editions.filter(e=>e.series_id===s.series_id).at(-1);
+      const fullName = s.full_name === s.acronym ? published?.full_name ?? s.full_name : s.full_name;
+      const categories = s.categories.length === 1 && s.categories[0] === 'OTHER'
+        ? published?.categories ?? s.categories : s.categories;
+      if (!(s.acronym+' '+fullName).toLowerCase().includes(search.value.trim().toLowerCase())) continue;
+      const title = box(el('b',s.acronym),el('small',categories.join(' · ')));
       if (!s.active) title.append(el('span','監視停止','badge'));
       const actions = box();
       if (editions) {
@@ -90,7 +94,7 @@ function list(editions) {
         if (app.user) actions.append(button('＋ 開催回を追加',()=>openEdition(s)));
         if (!actions.children.length) actions.append(el('small','開催回なし'));
       } else actions.append(button(app.user?'編集':'詳細',()=>openSeries(s)));
-      results.append(box(panel(null,title,el('small',s.full_name)),actions));
+      results.append(box(panel(null,title,el('small',fullName)),actions));
     }
     if (!results.children.length) results.append(el('p','該当するシリーズはありません'));
   };

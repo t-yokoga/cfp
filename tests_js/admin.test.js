@@ -5,6 +5,7 @@ import {stableJson,canonicalJson,hash,snapshot} from '../web/shared/json.js';
 import {diff} from '../web/shared/diff.js';
 import {preview,previewInstant} from '../web/shared/time.js';
 import {GitHub,automatic} from '../web/admin/github.js';
+import {registration} from '../web/admin/register-series.js';
 
 const load = path => JSON.parse(readFileSync(path,'utf8'));
 const zones = load('web/shared/enums.json').tz_labels;
@@ -64,4 +65,18 @@ test('failed write stops after one retry and hides response contents',async t=>{
   await assert.rejects(new GitHub('test','test','example').save('watchlist.json','test',()=>{}),
     e=>e.status===409 && !e.message.includes('sensitive'));
   assert.equal(mock.mock.callCount(),4);
+});
+
+test('new series can be registered with only an acronym and conference URL', () => {
+  const qrs = registration(' QRS ', 'https://qrs27.example.org/', 2026);
+  assert.equal(qrs.series_id, 'qrs');
+  assert.equal(qrs.full_name, 'QRS');
+  assert.deepEqual(qrs.categories, ['OTHER']);
+  assert.deepEqual(qrs.urls_by_year, {'2027':['https://qrs27.example.org/']});
+  assert.equal(qrs.active, true);
+  const researchr = registration('Example', 'https://conf.researchr.org/home/example-2028', 2026);
+  assert.equal(researchr.platform, 'researchr');
+  assert.deepEqual(Object.keys(researchr.urls_by_year), ['2028']);
+  assert.deepEqual(Object.keys(registration('Example', 'https://example.org/', 2026).urls_by_year), ['2026']);
+  assert.throws(() => registration('Example', 'ftp://example.org/', 2026));
 });
