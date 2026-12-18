@@ -265,6 +265,7 @@ class Edition(Model):
     deadline_history: list[History]
     conference_dates: ConferenceDates | None
     place: str | None
+    place_source: Literal[*ENUMS["sources"]] | None = None
     venue: str | None = None
     city: str | None = None
     country: str | None = None

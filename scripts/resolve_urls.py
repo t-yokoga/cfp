@@ -3,18 +3,44 @@ from datetime import date, datetime, timedelta
 from urllib.parse import urljoin, urlsplit
 
 
+def base_url(series, year):
+    if series.url_pattern:
+        return series.url_pattern.format(year=year, yy=f"{year % 100:02}")
+    return None
+
+
+def researchr_home(url):
+    entry = urlsplit(url)
+    if entry.hostname == "conf.researchr.org":
+        match = re.match(r"^/(?:dates|home|track)/([^/]+)", entry.path)
+        if match:
+            return entry._replace(path="/home/" + match[1], query="", fragment="").geturl()
+    return None
+
+
+def homepage(series, year):
+    configured = series.urls_by_year.get(str(year), [])
+    for url in configured:
+        if home := researchr_home(url):
+            return home
+        if not re.search(r"/(?:cfp(?:[-_/]|$)|call-for-papers(?:/|$)|(?:important-)?dates(?:/|$))",
+                         urlsplit(url).path, re.I):
+            return url
+    base = base_url(series, year)
+    return (researchr_home(base) or base) if base else None
+
+
 def urls(series, year):
     if str(year) in series.urls_by_year:
-        return series.urls_by_year[str(year)]
-    if not series.url_pattern:
-        return []
-    base = series.url_pattern.format(year=year, yy=f"{year % 100:02}")
-    candidates = [urljoin(base.rstrip("/") + "/", path) if path else base
-                  for path in series.page_candidates or [""]]
-    entry = urlsplit(base)
-    if series.platform == "researchr" and entry.hostname == "conf.researchr.org":
-        if re.fullmatch(r"/dates/[^/]+/?", entry.path):
-            candidates.append(entry._replace(path=entry.path.replace("/dates/", "/home/", 1)).geturl())
+        candidates = list(series.urls_by_year[str(year)])
+    else:
+        base = base_url(series, year)
+        if not base:
+            return []
+        candidates = [urljoin(base.rstrip("/") + "/", path) if path else base
+                      for path in series.page_candidates or [""]]
+    if series.platform == "researchr" and (home := homepage(series, year)):
+        candidates.append(home)
     return list(dict.fromkeys(candidates))
 
 

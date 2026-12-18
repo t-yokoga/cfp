@@ -16,24 +16,32 @@
       <h1>国際会議の投稿締切</h1>
       <div id="updated"></div>
     </div>
-    <button id="calendar"><i data-icon="calendar"></i>カレンダーを購読</button>
+    <div class="filters">
+      <label class="search"><i data-icon="search"></i><input id="query" type="search" aria-label="会議名・開催地・タグを検索" placeholder="会議名・開催地・タグを検索"></label>
+      <label class="category"><i data-icon="filter"></i><select id="category" aria-label="分野"><option value="">すべての分野</option></select><i data-icon="down"></i></label>
+      <div class="switches">
+        <label><input type="checkbox" id="closed" role="switch">締切済みを表示</label>
+        <label><input type="checkbox" id="ended" role="switch">会期終了を表示</label>
+        <div class="zone-buttons" role="group" aria-label="締切のタイムゾーン">
+          <button type="button" data-zone="JST" aria-pressed="true">JST</button>
+          <button type="button" data-zone="AoE" aria-pressed="false">AoE</button>
+        </div>
+        <button id="calendar"><i data-icon="calendar"></i>カレンダーを購読</button>
+      </div>
+    </div>
   </div>
 </header>
 <main class="wrap">
   <p id="notice" role="alert" hidden></p>
-  <div class="filters">
-    <label class="search"><i data-icon="search"></i><input id="query" type="search" aria-label="会議名・開催地・タグを検索" placeholder="会議名・開催地・タグを検索"></label>
-    <label class="category"><i data-icon="filter"></i><select id="category" aria-label="分野"><option value="">すべての分野</option></select><i data-icon="down"></i></label>
-    <div class="switches">
-      <label><input type="checkbox" id="closed" role="switch">締切済みを表示</label>
-      <label><input type="checkbox" id="paused" role="switch">監視停止を表示</label>
-    </div>
-  </div>
-  <div class="summary"><h2>会議一覧 <span id="count" aria-live="polite"></span></h2>
-    <span><i data-icon="clock"></i><span id="zone"></span></span>
-  </div>
+  <div class="summary"><h2>会議一覧 <span id="count" aria-live="polite"></span></h2></div>
   <div class="list">
-    <div class="grid headings" aria-hidden="true"><span>会議名・分野・タグ</span><span>次の締切 ↓</span><span>残り時間</span><span>会期・開催地</span><span>ステータス</span><span>CFP</span></div>
+    <div class="grid headings" role="group" aria-label="一覧の列と並べ替え">
+      <span>会議名・分野・タグ</span>
+      <button type="button" data-sort="deadline" aria-pressed="true">次の締切 <span aria-hidden="true">↑</span></button>
+      <span>残り時間</span>
+      <button type="button" data-sort="start" aria-pressed="false">会期・開催地 <span aria-hidden="true"></span></button>
+      <span>ステータス</span><span>CFP</span>
+    </div>
     <div id="rows"><p class="empty">読み込み中…</p></div>
   </div>
 </main>

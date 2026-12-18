@@ -20,7 +20,7 @@ from .merge import merge
 from .llm.extract import Extractor, PROMPT_VERSION, SCHEMA_VERSION, verified
 from .parsers.event import parse_event
 from .parsers.generic import parse
-from .resolve_urls import eligible, matches_year, probe_years, urls
+from .resolve_urls import eligible, homepage, matches_year, probe_years, researchr_home, urls
 from .review_queue import review
 from .schemas import CacheState, Conferences, Overrides, RunStatus, Watchlist, canonical_json
 from .validate import warning
@@ -104,7 +104,8 @@ class Pipeline:
         page["final_url"] = response.url
         others = {link for link, y in self.finals.items() if y != year}
         short = "{yy}" in (series.url_pattern or "") and str(year) not in series.urls_by_year
-        if not matches_year(soup, response.url, year, short, others):
+        if (response.url.startswith("https://conf.researchr.org/accessDenied/") or
+                not matches_year(soup, response.url, year, short, others)):
             record(page, self.stamp, "not_published")
             return None
         self.finals[response.url] = year
@@ -141,16 +142,22 @@ class Pipeline:
     def collect(self, series, year, cycles):
         self.scans[series.series_id, year] = {}
         candidates = urls(series, year)
+        home = homepage(series, year)
         pages = {key: [] for key in cycles}
         warnings = {key: [] for key in cycles}
         cache = self.state["extractions"]
         deadlines_found = False
+        home_verified = False
         for url in candidates:
             result = self.fetch(series, year, url)
             if result is None:
                 continue
             text, short, content_hash, final = result
-            if deadlines_found and str(year) not in series.urls_by_year:
+            if url == home:
+                home_verified = True
+            researchr_landing = url == home and researchr_home(url) == url and (
+                url not in series.urls_by_year.get(str(year), []))
+            if (deadlines_found and str(year) not in series.urls_by_year) or researchr_landing:
                 event = parse_event(text.splitlines(), series, year, final)
                 for value in event.values():
                     value["_hash"] = content_hash
@@ -181,7 +188,8 @@ class Pipeline:
                 origin = source["source_url"] if source else next(
                     (value["source_url"] for page in items for value in page.values()), candidates[0])
                 items[0]["urls.cfp"] = dict(value=origin, source="generic", source_url=origin)
-                items[0]["urls.home"] = dict(value=candidates[0], source="generic", source_url=candidates[0])
+                if home and (researchr_home(home) is None or home_verified):
+                    items[0]["urls.home"] = dict(value=home, source="generic", source_url=home)
         return pages, warnings
 
     def process(self, series):

@@ -126,7 +126,7 @@ def merge(series, year, cycle, key, previous, override, auto, pages, warnings, n
                   categories=series.categories, tags=series.tags, rankings=series.rankings.model_dump(),
                   acronym=series.acronym, full_name=series.full_name, deadlines=deadlines,
                   conference_dates=values["conference_dates"], deadline_history=entries,
-                  urls=urls, meta=meta,
+                  urls=urls, meta=meta, place_source=(values["place"] or {}).get("source"),
                   **{field:(values[field] or {}).get("value") for field in LOCATION_FIELDS})
     if override and override.confirmed:
         meta["confirmed"] = snapshot_hash(result) == override.confirmed.snapshot_hash

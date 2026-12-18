@@ -36,3 +36,21 @@ test('filters, search and ordering with missing or past dates', () => {
   assert.equal(view({category:'PL'}).length,0);
   assert.ok(view({closed:true}).at(-1).closed);
 });
+
+test('ended conferences have their own filter and remain visible through their last day in JST', () => {
+  const ended = {...sample, conference_dates:{end:'2026-12-31'},
+    deadlines:{paper:{value:'2026-12-30T04:00:00Z'}}};
+  const endsToday = {...sample, conference_dates:{end:'2027-01-01'}};
+  const view = options => filterEditions([ended, endsToday], {query:'', ...options}, now);
+  assert.deepEqual(view({closed:true}).map(row=>row.edition), [endsToday]);
+  assert.deepEqual(view({ended:true}).map(row=>row.edition), [endsToday,ended]);
+  assert.equal(filterEditions([endsToday], {query:''}, Date.parse('2027-01-01T15:00:00Z')).length, 0);
+});
+
+test('conference start sorting works both ways and puts unscheduled conferences last', () => {
+  const first = {...sample, conference_dates:{start:'2027-02-01', end:'2027-02-05'}};
+  const second = {...sample, conference_dates:{start:'2027-10-01', end:'2027-10-05'}};
+  const view = sort => filterEditions([sample, second, first], {query:'', sort}, now).map(row=>row.edition);
+  assert.deepEqual(view('start'), [first, second, sample]);
+  assert.deepEqual(view('start-desc'), [second, first, sample]);
+});

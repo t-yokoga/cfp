@@ -55,7 +55,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -105,7 +105,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/apsec-2026",
-        "home": "https://conf.researchr.org/dates/apsec-2026"
+        "home": "https://conf.researchr.org/home/apsec-2026"
       },
       "venue": "Sheraton Bali Kuta Resort",
       "year": 2026
@@ -155,7 +155,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -193,7 +193,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/ase-2026",
-        "home": "https://conf.researchr.org/dates/ase-2026"
+        "home": "https://conf.researchr.org/home/ase-2026"
       },
       "venue": "Holiday Inn Munich – City Centre",
       "year": 2026
@@ -253,7 +253,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -304,7 +304,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/ase-2027",
-        "home": "https://conf.researchr.org/dates/ase-2027"
+        "home": "https://conf.researchr.org/home/ase-2027"
       },
       "venue": "El Paso Convention Center",
       "year": 2027
@@ -339,7 +339,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "place": 1,
           "venue": 1
         },
@@ -362,7 +362,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/aplas-atva-2026",
-        "home": "https://conf.researchr.org/dates/aplas-atva-2026"
+        "home": "https://conf.researchr.org/home/aplas-atva-2026"
       },
       "venue": "The Hong Kong University of Science and Technology",
       "year": 2026
@@ -403,7 +403,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
@@ -424,7 +424,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conferences.i-cav.org/2026/cfp/",
-        "home": "https://conferences.i-cav.org/2026/cfp/"
+        "home": "https://conferences.i-cav.org/2026/"
       },
       "venue": null,
       "year": 2026
@@ -474,7 +474,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -499,7 +499,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conferences.i-cav.org/2027/cfp/",
-        "home": "https://conferences.i-cav.org/2027/cfp/"
+        "home": "https://conferences.i-cav.org/2027/"
       },
       "venue": "KIT",
       "year": 2027
@@ -623,7 +623,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
@@ -645,7 +645,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
-        "home": "https://www.computer.org/conferences/cfp-ieee-compsac-2027"
+        "home": "https://ieeecompsac.computer.org/2027/"
       },
       "venue": null,
       "year": 2027
@@ -954,7 +954,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1
@@ -1003,7 +1003,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/ease-2026",
-        "home": "https://conf.researchr.org/dates/ease-2026"
+        "home": "https://conf.researchr.org/home/ease-2026"
       },
       "venue": null,
       "year": 2026
@@ -1063,7 +1063,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1
@@ -1112,7 +1112,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/ease-2027",
-        "home": "https://conf.researchr.org/dates/ease-2027"
+        "home": "https://conf.researchr.org/home/ease-2027"
       },
       "venue": null,
       "year": 2027
@@ -1288,7 +1288,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -1339,7 +1339,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/eseiw-2026",
-        "home": "https://conf.researchr.org/dates/eseiw-2026"
+        "home": "https://conf.researchr.org/home/eseiw-2026"
       },
       "venue": "Science Congress Center Munich",
       "year": 2026
@@ -1374,7 +1374,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "place": 1,
           "venue": 1
         },
@@ -1396,7 +1396,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/eseiw-2027",
-        "home": "https://conf.researchr.org/dates/eseiw-2027"
+        "home": "https://conf.researchr.org/home/eseiw-2027"
       },
       "venue": "NH Collection Torino Santo Stefano",
       "year": 2027
@@ -1456,7 +1456,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -1506,7 +1506,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/fm-2026",
-        "home": "https://conf.researchr.org/dates/fm-2026"
+        "home": "https://conf.researchr.org/home/fm-2026"
       },
       "venue": "Hitotsubashi Hall",
       "year": 2026
@@ -1541,7 +1541,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
@@ -1563,7 +1563,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/fm-2027",
-        "home": "https://conf.researchr.org/dates/fm-2027"
+        "home": "https://conf.researchr.org/home/fm-2027"
       },
       "venue": null,
       "year": 2027
@@ -1623,7 +1623,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -1674,7 +1674,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/fse-2026",
-        "home": "https://conf.researchr.org/dates/fse-2026"
+        "home": "https://conf.researchr.org/home/fse-2026"
       },
       "venue": "Concordia SGW Campus @Downtown Montreal",
       "year": 2026
@@ -1724,7 +1724,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 2,
           "paper": 1,
           "place": 1
@@ -1767,7 +1767,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/fse-2027",
-        "home": "https://conf.researchr.org/dates/fse-2027"
+        "home": "https://conf.researchr.org/home/fse-2027"
       },
       "venue": null,
       "year": 2027
@@ -1793,7 +1793,7 @@
         "confirmed": false,
         "field_versions": {
           "cfp": 1,
-          "home": 1
+          "home": 2
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
         "last_checked": "2026-12-17T04:43:26.464116+00:00",
@@ -1813,7 +1813,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/fse-2028",
-        "home": "https://conf.researchr.org/dates/fse-2028"
+        "home": null
       },
       "venue": null,
       "year": 2028
@@ -1912,7 +1912,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "place": 1,
           "venue": 1
         },
@@ -1934,7 +1934,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/icse-2026",
-        "home": "https://conf.researchr.org/dates/icse-2026"
+        "home": "https://conf.researchr.org/home/icse-2026"
       },
       "venue": "Windsor Convention Center and Hotels",
       "year": 2026
@@ -1975,7 +1975,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "place": 1,
           "venue": 1
@@ -2078,7 +2078,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/icse-2027",
-        "home": "https://conf.researchr.org/dates/icse-2027"
+        "home": "https://conf.researchr.org/home/icse-2027"
       },
       "venue": "The Convention Centre Dublin (CCD)",
       "year": 2027
@@ -2113,7 +2113,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "place": 1,
           "venue": 1
         },
@@ -2135,7 +2135,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/icse-2028",
-        "home": "https://conf.researchr.org/dates/icse-2028"
+        "home": "https://conf.researchr.org/home/icse-2028"
       },
       "venue": "Hilton Waikoloa Village",
       "year": 2028
@@ -2185,7 +2185,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -2223,7 +2223,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/icst-2026",
-        "home": "https://conf.researchr.org/dates/icst-2026"
+        "home": "https://conf.researchr.org/home/icst-2026"
       },
       "venue": "Daejeon Convention Center (DCC)",
       "year": 2026
@@ -2273,7 +2273,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1
@@ -2311,7 +2311,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/icst-2027",
-        "home": "https://conf.researchr.org/dates/icst-2027"
+        "home": "https://conf.researchr.org/home/icst-2027"
       },
       "venue": null,
       "year": 2027
@@ -2372,7 +2372,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -2423,7 +2423,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/issre-2027",
-        "home": "https://conf.researchr.org/dates/issre-2027"
+        "home": "https://conf.researchr.org/home/issre-2027"
       },
       "venue": "Galaxy Macau",
       "year": 2027
@@ -2590,7 +2590,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 2,
           "paper": 1,
           "place": 1
@@ -2628,7 +2628,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/issta-2026",
-        "home": "https://conf.researchr.org/dates/issta-2026"
+        "home": "https://conf.researchr.org/home/issta-2026"
       },
       "venue": null,
       "year": 2026
@@ -2688,7 +2688,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 3,
           "paper": 1,
           "place": 1
@@ -2738,7 +2738,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/issta-2027",
-        "home": "https://conf.researchr.org/dates/issta-2027"
+        "home": "https://conf.researchr.org/home/issta-2027"
       },
       "venue": null,
       "year": 2027
@@ -2798,7 +2798,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -2849,7 +2849,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/models-2026",
-        "home": "https://conf.researchr.org/dates/models-2026"
+        "home": "https://conf.researchr.org/home/models-2026"
       },
       "venue": "Melia Costa del Sol",
       "year": 2026
@@ -2909,7 +2909,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -2959,7 +2959,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/models-2027",
-        "home": "https://conf.researchr.org/dates/models-2027"
+        "home": "https://conf.researchr.org/home/models-2027"
       },
       "venue": "Danubius Hotel Helia",
       "year": 2027
@@ -3019,7 +3019,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -3076,7 +3076,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/POPL-2026",
-        "home": "https://conf.researchr.org/dates/POPL-2026"
+        "home": "https://conf.researchr.org/home/POPL-2026"
       },
       "venue": "le Couvent des Jacobins",
       "year": 2026
@@ -3126,7 +3126,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -3164,7 +3164,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/POPL-2027",
-        "home": "https://conf.researchr.org/dates/POPL-2027"
+        "home": "https://conf.researchr.org/home/POPL-2027"
       },
       "venue": "Hilton Mexico City Reforma",
       "year": 2027
@@ -3540,7 +3540,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -3590,7 +3590,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/saner-2026",
-        "home": "https://conf.researchr.org/dates/saner-2026"
+        "home": "https://conf.researchr.org/home/saner-2026"
       },
       "venue": "The St. Raphael Resort – 5 *",
       "year": 2026
@@ -3650,7 +3650,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1,
           "place": 1,
@@ -3700,7 +3700,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://conf.researchr.org/dates/saner-2027",
-        "home": "https://conf.researchr.org/dates/saner-2027"
+        "home": "https://conf.researchr.org/home/saner-2027"
       },
       "venue": "Virginia Commonwealth University",
       "year": 2027
@@ -3908,7 +3908,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "paper": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
@@ -3936,7 +3936,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://etaps.org/2026/cfp/",
-        "home": "https://etaps.org/2026/cfp"
+        "home": "https://etaps.org/2026/"
       },
       "venue": null,
       "year": 2026
@@ -3986,7 +3986,7 @@
           "city": 1,
           "conference_dates": 1,
           "country": 1,
-          "home": 1,
+          "home": 2,
           "notification": 1,
           "paper": 1
         },
@@ -4015,7 +4015,7 @@
       "tags": [],
       "urls": {
         "cfp": "https://etaps.org/2027/cfp/",
-        "home": "https://etaps.org/2027/cfp"
+        "home": "https://etaps.org/2027/"
       },
       "venue": null,
       "year": 2027

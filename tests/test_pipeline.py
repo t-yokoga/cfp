@@ -13,7 +13,7 @@ from scripts.generate_ics import generate
 from scripts.http import Client, record
 from scripts.main import Pipeline, extraction_key
 from scripts.parsers.generic import parse, choose
-from scripts.resolve_urls import matches_year, urls, probe_years, eligible
+from scripts.resolve_urls import matches_year, homepage, urls, probe_years, eligible
 from scripts.schemas import Series
 
 NOW = datetime(2026, 12, 17, tzinfo=UTC)
@@ -53,6 +53,10 @@ def test_urls():
     item = series(url_pattern="https://abc{yy}.example.org/{year}/")
     assert urls(item, 2026) == ["https://abc26.example.org/2026/"]
     assert urls(item, 2027) == [URL]
+    cfp = "https://example.org/2027/cfp/"
+    item = series(url_pattern="https://example.org/{year}/", urls_by_year={"2027":[cfp]})
+    assert homepage(item, 2027) == URL
+    assert urls(item, 2027) == [cfp]
     soup = BeautifulSoup("<title>Example 2026</title>", "lxml")
     assert not matches_year(soup, URL, 2027, False, set())
     assert not matches_year(soup, URL, 2026, False, set())
@@ -231,7 +235,7 @@ def test_researchr_home_completes_event_details(project):
     responses.get("https://conf.researchr.org/dates/sample-2028", status=404)
     responses.get("https://conf.researchr.org/home/sample-2028", status=404)
     responses.get(dates, body="""<h1>Sample 2027</h1><table><tr>
-        <td>Fri 16 Apr 2027 AoE</td><td>Research</td><td>Paper submission</td>
+        <td>Fri 16 Apr 2027</td><td>Research</td><td>Paper submission</td>
         </tr></table>""")
     responses.get(home, body="""<h1>Sample 2027</h1>
         <p>Sun 26 September - Fri 1 October 2027 Sample City, Japan</p>
@@ -241,9 +245,11 @@ def test_researchr_home_completes_event_details(project):
     pipeline = Pipeline(project, NOW, Client(), False, no_llm=True)
     pipeline.run()
     edition = pipeline.editions["sample-2027"]
-    assert edition["deadlines"]["paper"]["value"].startswith("2027-04-16")
+    assert edition["deadlines"]["paper"]["value"] == "2027-04-16T23:59:59-12:00"
+    assert "TZ_ASSUMED" not in {w["code"] for w in edition["meta"]["validation_warnings"]}
     assert edition["conference_dates"]["start"] == "2027-09-26"
     assert edition["conference_dates"]["end"] == "2027-10-01"
     assert (edition["venue"], edition["city"], edition["country"]) == (
         "Example Convention Center", "Sample City", "Japan")
     assert edition["tags"] == ["Testing"]
+    assert edition["urls"] == {"home":home, "cfp":dates}

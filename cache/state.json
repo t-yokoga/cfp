@@ -121,11 +121,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/apsec-2026",
-            "value": "https://conf.researchr.org/dates/apsec-2026"
+            "source_url": "https://conf.researchr.org/home/apsec-2026",
+            "value": "https://conf.researchr.org/home/apsec-2026"
           }
         }
       },
@@ -246,11 +246,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/ase-2026",
-            "value": "https://conf.researchr.org/dates/ase-2026"
+            "source_url": "https://conf.researchr.org/home/ase-2026",
+            "value": "https://conf.researchr.org/home/ase-2026"
           }
         }
       },
@@ -394,8 +394,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/ase-2027",
-            "value": "https://conf.researchr.org/dates/ase-2027"
+            "source_url": "https://conf.researchr.org/home/ase-2027",
+            "value": "https://conf.researchr.org/home/ase-2027"
           }
         }
       },
@@ -496,11 +496,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/aplas-atva-2026",
-            "value": "https://conf.researchr.org/dates/aplas-atva-2026"
+            "source_url": "https://conf.researchr.org/home/aplas-atva-2026",
+            "value": "https://conf.researchr.org/home/aplas-atva-2026"
           }
         }
       },
@@ -590,11 +590,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conferences.i-cav.org/2026/cfp/",
-            "value": "https://conferences.i-cav.org/2026/cfp/"
+            "source_url": "https://conferences.i-cav.org/2026/",
+            "value": "https://conferences.i-cav.org/2026/"
           }
         }
       }
@@ -704,8 +704,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conferences.i-cav.org/2027/cfp/",
-            "value": "https://conferences.i-cav.org/2027/cfp/"
+            "source_url": "https://conferences.i-cav.org/2027/",
+            "value": "https://conferences.i-cav.org/2027/"
           }
         }
       },
@@ -909,8 +909,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
-            "value": "https://www.computer.org/conferences/cfp-ieee-compsac-2027"
+            "source_url": "https://ieeecompsac.computer.org/2027/",
+            "value": "https://ieeecompsac.computer.org/2027/"
           }
         }
       }
@@ -1318,11 +1318,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/ease-2026",
-            "value": "https://conf.researchr.org/dates/ease-2026"
+            "source_url": "https://conf.researchr.org/home/ease-2026",
+            "value": "https://conf.researchr.org/home/ease-2026"
           }
         }
       }
@@ -1452,8 +1452,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/ease-2027",
-            "value": "https://conf.researchr.org/dates/ease-2027"
+            "source_url": "https://conf.researchr.org/home/ease-2027",
+            "value": "https://conf.researchr.org/home/ease-2027"
           }
         }
       }
@@ -1709,11 +1709,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/eseiw-2026",
-            "value": "https://conf.researchr.org/dates/eseiw-2026"
+            "source_url": "https://conf.researchr.org/home/eseiw-2026",
+            "value": "https://conf.researchr.org/home/eseiw-2026"
           }
         }
       },
@@ -1807,8 +1807,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/eseiw-2027",
-            "value": "https://conf.researchr.org/dates/eseiw-2027"
+            "source_url": "https://conf.researchr.org/home/eseiw-2027",
+            "value": "https://conf.researchr.org/home/eseiw-2027"
           }
         }
       },
@@ -1948,11 +1948,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/fm-2026",
-            "value": "https://conf.researchr.org/dates/fm-2026"
+            "source_url": "https://conf.researchr.org/home/fm-2026",
+            "value": "https://conf.researchr.org/home/fm-2026"
           }
         }
       },
@@ -2045,8 +2045,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/fm-2027",
-            "value": "https://conf.researchr.org/dates/fm-2027"
+            "source_url": "https://conf.researchr.org/home/fm-2027",
+            "value": "https://conf.researchr.org/home/fm-2027"
           }
         }
       }
@@ -2171,11 +2171,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/fse-2026",
-            "value": "https://conf.researchr.org/dates/fse-2026"
+            "source_url": "https://conf.researchr.org/home/fse-2026",
+            "value": "https://conf.researchr.org/home/fse-2026"
           }
         }
       },
@@ -2300,25 +2300,14 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/fse-2027",
-            "value": "https://conf.researchr.org/dates/fse-2027"
+            "source_url": "https://conf.researchr.org/home/fse-2027",
+            "value": "https://conf.researchr.org/home/fse-2027"
           }
         }
       }
     },
     "fse-2028": {
       "urls.cfp": {
-        "generic": {
-          "content_hash": null,
-          "observed_at": "2026-12-17T04:43:26.464116+00:00",
-          "value": {
-            "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/fse-2028",
-            "value": "https://conf.researchr.org/dates/fse-2028"
-          }
-        }
-      },
-      "urls.home": {
         "generic": {
           "content_hash": null,
           "observed_at": "2026-12-17T04:43:26.464116+00:00",
@@ -2492,11 +2481,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/icse-2026",
-            "value": "https://conf.researchr.org/dates/icse-2026"
+            "source_url": "https://conf.researchr.org/home/icse-2026",
+            "value": "https://conf.researchr.org/home/icse-2026"
           }
         }
       },
@@ -2603,8 +2592,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/icse-2027",
-            "value": "https://conf.researchr.org/dates/icse-2027"
+            "source_url": "https://conf.researchr.org/home/icse-2027",
+            "value": "https://conf.researchr.org/home/icse-2027"
           }
         }
       },
@@ -2694,11 +2683,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/icse-2028",
-            "value": "https://conf.researchr.org/dates/icse-2028"
+            "source_url": "https://conf.researchr.org/home/icse-2028",
+            "value": "https://conf.researchr.org/home/icse-2028"
           }
         }
       },
@@ -2820,11 +2809,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/icst-2026",
-            "value": "https://conf.researchr.org/dates/icst-2026"
+            "source_url": "https://conf.researchr.org/home/icst-2026",
+            "value": "https://conf.researchr.org/home/icst-2026"
           }
         }
       },
@@ -2949,8 +2938,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/icst-2027",
-            "value": "https://conf.researchr.org/dates/icst-2027"
+            "source_url": "https://conf.researchr.org/home/icst-2027",
+            "value": "https://conf.researchr.org/home/icst-2027"
           }
         }
       }
@@ -3080,8 +3069,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/issre-2027",
-            "value": "https://conf.researchr.org/dates/issre-2027"
+            "source_url": "https://conf.researchr.org/home/issre-2027",
+            "value": "https://conf.researchr.org/home/issre-2027"
           }
         }
       },
@@ -3377,11 +3366,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/issta-2026",
-            "value": "https://conf.researchr.org/dates/issta-2026"
+            "source_url": "https://conf.researchr.org/home/issta-2026",
+            "value": "https://conf.researchr.org/home/issta-2026"
           }
         }
       }
@@ -3510,8 +3499,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/issta-2027",
-            "value": "https://conf.researchr.org/dates/issta-2027"
+            "source_url": "https://conf.researchr.org/home/issta-2027",
+            "value": "https://conf.researchr.org/home/issta-2027"
           }
         }
       }
@@ -3637,11 +3626,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/models-2026",
-            "value": "https://conf.researchr.org/dates/models-2026"
+            "source_url": "https://conf.researchr.org/home/models-2026",
+            "value": "https://conf.researchr.org/home/models-2026"
           }
         }
       },
@@ -3785,8 +3774,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/models-2027",
-            "value": "https://conf.researchr.org/dates/models-2027"
+            "source_url": "https://conf.researchr.org/home/models-2027",
+            "value": "https://conf.researchr.org/home/models-2027"
           }
         }
       },
@@ -3925,11 +3914,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/POPL-2026",
-            "value": "https://conf.researchr.org/dates/POPL-2026"
+            "source_url": "https://conf.researchr.org/home/POPL-2026",
+            "value": "https://conf.researchr.org/home/POPL-2026"
           }
         }
       },
@@ -4054,8 +4043,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/POPL-2027",
-            "value": "https://conf.researchr.org/dates/POPL-2027"
+            "source_url": "https://conf.researchr.org/home/POPL-2027",
+            "value": "https://conf.researchr.org/home/POPL-2027"
           }
         }
       },
@@ -4512,11 +4501,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T05:05:59.803356+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/saner-2026",
-            "value": "https://conf.researchr.org/dates/saner-2026"
+            "source_url": "https://conf.researchr.org/home/saner-2026",
+            "value": "https://conf.researchr.org/home/saner-2026"
           }
         }
       },
@@ -4658,8 +4647,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://conf.researchr.org/dates/saner-2027",
-            "value": "https://conf.researchr.org/dates/saner-2027"
+            "source_url": "https://conf.researchr.org/home/saner-2027",
+            "value": "https://conf.researchr.org/home/saner-2027"
           }
         }
       },
@@ -4965,11 +4954,11 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T04:43:26.464116+00:00",
+          "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://etaps.org/2026/cfp",
-            "value": "https://etaps.org/2026/cfp"
+            "source_url": "https://etaps.org/2026/",
+            "value": "https://etaps.org/2026/"
           }
         }
       }
@@ -5067,8 +5056,8 @@
           "observed_at": "2026-12-17T22:04:44.351991+00:00",
           "value": {
             "source": "generic",
-            "source_url": "https://etaps.org/2027/cfp",
-            "value": "https://etaps.org/2027/cfp"
+            "source_url": "https://etaps.org/2027/",
+            "value": "https://etaps.org/2027/"
           }
         }
       }

@@ -26,9 +26,8 @@ def validate(edition, previous):
         dates.append(instant)
         if day.year < edition["year"] - 1 or (start and instant > utc(start)):
             warnings.append(warning("OUT_OF_RANGE", key))
-        for flag in ["time_assumed", "tz_assumed"]:
-            if item.get(flag):
-                warnings.append(warning(flag.upper(), key))
+        if item.get("time_assumed"):
+            warnings.append(warning("TIME_ASSUMED", key))
         old = previous.get("deadlines", {}).get(name) or {}
         if item["source"] == "llm" and old.get("value") != item["value"]:
             warnings.append(warning("LLM_VALUE", key))

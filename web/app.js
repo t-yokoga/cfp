@@ -4,15 +4,22 @@ import {drawGlobe} from './art.js';
 const $ = selector => document.querySelector(selector);
 const dialog = $('dialog');
 const detail = $('#detail');
-const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-const zoneName = zone === 'Asia/Tokyo' ? 'JST' : zone;
+let zoneName = 'JST';
+const zones = {JST: 'Asia/Tokyo', AoE: 'Etc/GMT+12'};
+const hiddenBadges = {warn: new Set(), ai: new Set()};
+
+function dateInZone(value, zone = zoneName) {
+  return localDate(value, zones[zone]);
+}
 const labels = {abstract: '概要締切', paper: '論文締切', notification: '採否通知'};
+const fieldLabels = {...labels, conference_dates: '会期', place: '開催地', venue: '会場',
+  city: '開催都市', country: '開催国'};
 const paths = {
   calendar: 'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M3 10h18M8 3v4m8-4v4M9 15h6m-3-3v6',
   search: 'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
   filter: 'M3 6h18M6 12h12M10 18h4',
   down: 'M6 9l6 6 6-6',
-  clock: 'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l3 2',
+  pin: 'M19 10q0 5-7 12Q5 15 5 10a7 7 0 1 1 14 0M14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0',
   link: 'M14 4h6v6m0-6L10 14M10 5H5q-1 0-1 1v13q0 1 1 1h13q1 0 1-1v-5',
 };
 
@@ -67,20 +74,28 @@ function periodText(period) {
 }
 
 function venueDetails(e) {
-  const list = el('dl', null, 'location');
-  for (const [key, label] of [['venue', '会場'], ['city', '開催都市'], ['country', '開催国']]) {
-    list.append(el('dt', label), el('dd', e[key] || '—'));
+  const location = el('div', null, 'location');
+  const region = [e.city, e.country].filter(Boolean);
+  if (e.venue) {
+    const map = new URL('https://www.google.com/maps/search/');
+    map.searchParams.set('api', '1');
+    map.searchParams.set('query', [e.venue, ...region].join(', '));
+    const anchor = el('a', null, 'venue-map');
+    anchor.href = map.href;
+    anchor.target = '_blank';
+    anchor.rel = 'noopener noreferrer';
+    anchor.setAttribute('aria-label', e.venue + ' を Google マップで開く');
+    anchor.append(icon('pin'), el('span', e.venue));
+    location.append(anchor);
   }
-  if (e.place && ![e.venue, e.city, e.country, [e.city, e.country].filter(Boolean).join(', '),
-    [e.venue, e.city, e.country].filter(Boolean).join(', ')].includes(e.place)) {
-    list.append(el('dt', '開催地'), el('dd', e.place));
-  }
-  return list;
+  if (region.length) location.append(el('span', region.join(', ')));
+  return location;
 }
 
 function showDates(e) {
   show(nameOf(e));
   detail.append(el('p', e.full_name));
+  if (e.urls.home) detail.append(link(e.urls.home, e.urls.home));
   const event = el('section');
   event.append(el('h3', '会期・開催地'), el('strong', periodText(e.conference_dates)), venueDetails(e));
   if (e.conference_dates?.source_url) {
@@ -95,10 +110,8 @@ function showDates(e) {
       section.append(el('p','未定'));
     } else {
       const dateOnly = key === 'notification';
-      section.append(el('strong', dateOnly ? item.value : localDate(item.value) + ' ' + zoneName));
+      section.append(el('strong', dateOnly ? item.value : dateInZone(item.value) + ' ' + zoneName));
       if (!dateOnly) section.append(el('p', original(item)));
-      if (item.time_assumed) section.append(el('p','時刻の記載がないため 23:59:59 を補完'));
-      if (item.tz_assumed) section.append(el('p','タイムゾーンの記載がないため AoE を使用'));
       if (item.evidence) section.append(el('blockquote', item.evidence));
       if (item.source === 'override') section.append(el('p','管理者による手動入力'));
       if (item.source_url) section.append(link(item.source_url, item.source_url));
@@ -107,37 +120,52 @@ function showDates(e) {
   }
 }
 
+function hideBadgeButton(e, kind, label) {
+  const button = el('button', label + 'タグを削除', 'dismiss-badge');
+  button.onclick = () => {
+    hiddenBadges[kind].add(e.id);
+    dialog.close();
+    render();
+    document.getElementById(e.id)?.querySelector('.name')?.focus({preventScroll:true});
+  };
+  return button;
+}
+
 function badges(e) {
   const group = el('div', null, 'badges');
-  const deadlines = Object.values(e.deadlines);
-  const warnings = e.meta.validation_warnings.filter(w => w.level === 'warn');
-  if (warnings.length) {
+  const warnings = e.meta.validation_warnings.filter(w => w.level === 'warn' && w.code !== 'TZ_ASSUMED');
+  if (!hiddenBadges.warn.has(e.id) && warnings.length) {
     const button = el('button','要確認','badge warn');
     button.onclick = () => {
       show(nameOf(e) + ' の確認事項');
       const unique = new Set();
       for (const w of warnings) {
         const key = w.field?.split('.').at(-1);
-        const message = (labels[key] ? labels[key] + ' · ' : '') + w.message;
+        const message = (fieldLabels[key] ? fieldLabels[key] + ' · ' : '') + w.message;
         if (!unique.has(message)) detail.append(el('section', message));
         unique.add(message);
       }
-      detail.append(el('p','管理画面の「要確認」から該当の開催回を開き、警告の根拠を確認してください。日付・タイムゾーンなどを修正して警告の原因が解消すると、次の更新で表示が消えます。'));
+      detail.append(el('p','管理画面の「要確認」から該当の開催回を開き、警告の根拠を確認してください。公開値や取得先を修正して警告の原因が解消すると、次の更新で表示が消えます。'));
+      detail.append(hideBadgeButton(e, 'warn', '要確認'));
     };
     group.append(button);
   }
-  if (!e.meta.monitoring) group.append(el('span','監視停止','badge'));
-  if (e.deadline_history.some(h => h.kind === 'extension')) group.append(el('span','Extended','badge extended'));
-  if (!e.meta.confirmed) {
-    const button = el('button','未確認','badge status-help');
-    button.onclick = () => {
-      show(nameOf(e) + ' の確認方法');
-      detail.append(el('p','管理画面の「開催回」で公開中の締切と会期を確認し、「この開催回を確認済みにする」を押してください。次の更新で反映されます。公開中の締切や会期が変わると再確認が必要です。'));
-    };
-    group.append(button);
+  if (!hiddenBadges.ai.has(e.id)) {
+    const extracted = Object.entries({...e.deadlines, conference_dates: e.conference_dates})
+      .filter(([, item]) => item?.source === 'llm')
+      .map(([key]) => fieldLabels[key]);
+    if (e.place_source === 'llm') extracted.push(fieldLabels.place);
+    if (extracted.length) {
+      const button = el('button', 'AI', 'badge ai');
+      button.onclick = () => {
+        show(nameOf(e) + ' のAI抽出');
+        const list = el('ul');
+        for (const label of extracted) list.append(el('li', label));
+        detail.append(list, hideBadgeButton(e, 'ai', 'AI'));
+      };
+      group.append(button);
+    }
   }
-  if (deadlines.some(d => d?.source === 'llm')) group.append(el('span','AI抽出','badge ai'));
-  if (deadlines.some(d => d?.time_assumed)) group.append(el('span','時刻補完','badge'));
   return group;
 }
 
@@ -154,14 +182,13 @@ function row({edition:e, next, closed}, now) {
     if (value) tags.append(el('small', key.toUpperCase() + ' ' + value));
   }
   for (const tag of e.tags || []) tags.append(el('span', tag, 'tag custom-tag'));
-  identity.append(name, el('small', e.full_name, 'full-name'), tags);
+  identity.append(name, tags);
   const due = el('button', null, 'due');
   due.onclick = () => showDates(e);
   due.setAttribute('aria-label', nameOf(e) + ' の締切と根拠');
   const left = el('div', null, 'remaining');
   if (next) {
-    due.append(el('span', labels[next.key], 'type'), el('strong', localDate(next.at) + ' ' + zoneName),
-               el('small', original(next.item)));
+    due.append(el('span', next.key, 'type'), el('strong', dateInZone(next.at) + ' ' + zoneName));
     const parts = remaining(next.at - now).split(' ');
     left.append(el('strong', parts[0]), el('small', parts[1]));
     if (!closed && next.at - now < 7 * 86400000) left.classList.add('soon');
@@ -172,7 +199,7 @@ function row({edition:e, next, closed}, now) {
   const venue = el('div', null, 'venue');
   venue.append(el('strong', periodText(e.conference_dates)), venueDetails(e));
   if (next?.key !== 'paper' && e.deadlines.paper) {
-    due.append(el('small', '論文締切 ' + localDate(e.deadlines.paper.value).slice(0, 16) + ' ' + zoneName));
+    due.append(el('small', 'paper ' + dateInZone(e.deadlines.paper.value).slice(0, 16) + ' ' + zoneName));
   }
   const cfp = link(e.urls.cfp, '');
   cfp.className = 'cfp';
@@ -183,13 +210,14 @@ function row({edition:e, next, closed}, now) {
 
 let editions = [];
 let lastRun;
+let sort = 'deadline';
 function render() {
   const now = Date.now();
   $('#notice').hidden = now - Date.parse(lastRun) < 3 * 86400000;
   $('#notice').textContent = 'データが更新されていない可能性があります';
   const results = filterEditions(editions, {
     query: $('#query').value, category: $('#category').value,
-    paused: $('#paused').checked, closed: $('#closed').checked
+    closed: $('#closed').checked, ended: $('#ended').checked, sort
   }, now);
   $('#count').textContent = results.length + '件';
   const rows = $('#rows');
@@ -226,7 +254,30 @@ $('#calendar').onclick = () => {
 $('#close').onclick = () => dialog.close();
 document.querySelectorAll('[data-icon]').forEach(node => node.replaceWith(icon(node.dataset.icon)));
 drawGlobe($('canvas'));
-$('#zone').textContent = '端末時刻 ' + zoneName + ' / 元の表記';
+const sortButtons = document.querySelectorAll('[data-sort]');
+for (const button of sortButtons) {
+  button.onclick = () => {
+    sort = button.dataset.sort === 'deadline' ? 'deadline' : sort === 'start' ? 'start-desc' : 'start';
+    for (const option of sortButtons) {
+      const active = option.dataset.sort === sort || (sort === 'start-desc' && option.dataset.sort === 'start');
+      option.setAttribute('aria-pressed', String(active));
+      option.querySelector('span').textContent = active ? (sort === 'start-desc' ? '↓' : '↑') : '';
+      if (option.dataset.sort === 'start') {
+        const direction = sort === 'start-desc' ? '遅い順' : '早い順';
+        option.setAttribute('aria-label', active ? '会期・開催地（開始が' + direction + '）' : '会期・開催地');
+      }
+    }
+    if (lastRun) render();
+  };
+}
+const zoneButtons = document.querySelectorAll('[data-zone]');
+for (const button of zoneButtons) {
+  button.onclick = () => {
+    zoneName = button.dataset.zone;
+    for (const option of zoneButtons) option.setAttribute('aria-pressed', String(option === button));
+    if (lastRun) render();
+  };
+}
 
 async function read(path) {
   const response = await fetch(path, {cache:'no-cache'});
@@ -241,7 +292,7 @@ async function load() {
     ]);
     editions = data.editions;
     lastRun = status.last_run;
-    $('#updated').textContent = '最終更新　' + localDate(lastRun).slice(0,16) + ' ' + zoneName;
+    $('#updated').textContent = '最終更新　' + dateInZone(lastRun, 'JST').slice(0,16) + ' JST';
     for (const category of enums.categories) $('#category').add(new Option(category, category));
     $('.filters').addEventListener('input', render);
     render();

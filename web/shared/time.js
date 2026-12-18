@@ -1,7 +1,11 @@
 const pad = number => String(number).padStart(2, '0');
 
-export function localDate(value) {
+export function localDate(value, timeZone) {
   const d = new Date(value);
+  if (timeZone) {
+    return new Intl.DateTimeFormat('sv-SE', {timeZone, dateStyle:'short', timeStyle:'medium', hourCycle:'h23'})
+      .format(d).replaceAll('-', '/');
+  }
   return [d.getFullYear(), pad(d.getMonth() + 1), pad(d.getDate())].join('/') +
     ' ' + [pad(d.getHours()), pad(d.getMinutes()), pad(d.getSeconds())].join(':');
 }
@@ -27,6 +31,7 @@ export function nextDeadline(edition, now) {
 
 export function filterEditions(editions, filters, now) {
   const query = filters.query.trim().toLowerCase();
+  const today = localDate(now, 'Asia/Tokyo').slice(0, 10).replaceAll('/', '-');
   const results = [];
   for (const edition of editions) {
     if (!filters.paused && !edition.meta.monitoring) continue;
@@ -35,8 +40,19 @@ export function filterEditions(editions, filters, now) {
       edition.place, ...(edition.tags || [])].some(value => value?.toLowerCase().includes(query))) continue;
     const next = nextDeadline(edition, now);
     const closed = next !== null && next.at <= now;
-    if (closed && !filters.closed) continue;
+    const end = edition.conference_dates?.end;
+    const ended = end && end < today;
+    if (ended ? !filters.ended : closed && !filters.closed) continue;
     results.push({edition, next, closed});
+  }
+  if (filters.sort === 'start' || filters.sort === 'start-desc') {
+    const direction = filters.sort === 'start' ? 1 : -1;
+    return results.sort((a, b) => {
+      const first = a.edition.conference_dates?.start;
+      const second = b.edition.conference_dates?.start;
+      if (!first || !second) return Number(Boolean(second)) - Number(Boolean(first));
+      return first.localeCompare(second) * direction;
+    });
   }
   // Upcoming first, then unannounced, then most recently closed.
   return results.sort((a, b) => {
