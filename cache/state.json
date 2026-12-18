@@ -272,11 +272,11 @@
     "ase-2027": {
       "city": {
         "generic": {
-          "content_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
+            "_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
             "evidence": "Sun 24 - Thu 28 October 2027 El Paso, Texas, United States",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/ase-2027",
@@ -286,11 +286,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "bc9807d7e330401e1aa6a213b875df183f5f579edd4e92b7264f282d6207e0d0",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "63c219a3c1286bf80f0fe32fbae10ae5e403dc0e89f7f1cb48ec4b0d5f2e6f95",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "bc9807d7e330401e1aa6a213b875df183f5f579edd4e92b7264f282d6207e0d0",
+            "_hash": "63c219a3c1286bf80f0fe32fbae10ae5e403dc0e89f7f1cb48ec4b0d5f2e6f95",
             "end": "2027-10-28",
             "evidence": "ASE 2027 will take place from October 24 to October 28, 2027, at the El Paso Convention Center, in Texas, USA.",
             "source": "generic",
@@ -301,11 +301,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
+            "_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
             "evidence": "Sun 24 - Thu 28 October 2027 El Paso, Texas, United States",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/ase-2027",
@@ -315,11 +315,11 @@
       },
       "deadlines.abstract": {
         "researchr": {
-          "content_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
+            "_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
             "evidence": "Thu 4 Mar 2027 | Research Papers | Abstract submission",
             "precision": "datetime",
             "source": "researchr",
@@ -333,10 +333,10 @@
       },
       "deadlines.notification": {
         "llm": {
-          "content_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
+            "_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
             "evidence": "Thu 10 Jun 2027 | Research Papers | Initial notification",
             "precision": "date",
             "source": "llm",
@@ -347,11 +347,11 @@
       },
       "deadlines.paper": {
         "researchr": {
-          "content_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
+            "_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
             "evidence": "Wed 10 Mar 2027 | Research Papers | Paper submission",
             "precision": "datetime",
             "source": "researchr",
@@ -365,11 +365,11 @@
       },
       "place": {
         "generic": {
-          "content_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
+            "_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
             "evidence": "Venue: El Paso Convention Center",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/ase-2027",
@@ -380,7 +380,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/ase-2027",
@@ -391,7 +391,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/ase-2027",
@@ -401,11 +401,11 @@
       },
       "venue": {
         "generic": {
-          "content_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 5,
-            "_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
+            "_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
             "evidence": "Venue: El Paso Convention Center",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/ase-2027",
@@ -603,7 +603,7 @@
       "city": {
         "generic": {
           "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
@@ -617,7 +617,7 @@
       "conference_dates": {
         "generic": {
           "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 6,
             "_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
@@ -632,7 +632,7 @@
       "country": {
         "generic": {
           "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
@@ -646,7 +646,7 @@
       "deadlines.notification": {
         "llm": {
           "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
             "evidence": "Author notification | Fri, 23 Apr 2027",
@@ -660,7 +660,7 @@
       "deadlines.paper": {
         "llm": {
           "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
             "evidence": "Wednesday, January 20, 2027, 23:59 AoE",
@@ -677,7 +677,7 @@
       "place": {
         "llm": {
           "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
             "evidence": "Amsterdam",
@@ -690,7 +690,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conferences.i-cav.org/2027/cfp/",
@@ -701,7 +701,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conferences.i-cav.org/2027/",
@@ -712,7 +712,7 @@
       "venue": {
         "generic": {
           "content_hash": "10453d893bdedaaef76dfe10de0d2161d90cfb2c8d8da58b98bc466e182fc999",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 1,
             "_hash": "10453d893bdedaaef76dfe10de0d2161d90cfb2c8d8da58b98bc466e182fc999",
@@ -839,7 +839,7 @@
       "city": {
         "generic": {
           "content_hash": "59e2410b11bf9cf36ea46993711a31941e16bc92201271df4611543e378b615e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 2,
             "_hash": "59e2410b11bf9cf36ea46993711a31941e16bc92201271df4611543e378b615e",
@@ -853,7 +853,7 @@
       "conference_dates": {
         "generic": {
           "content_hash": "59e2410b11bf9cf36ea46993711a31941e16bc92201271df4611543e378b615e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 5,
             "_hash": "59e2410b11bf9cf36ea46993711a31941e16bc92201271df4611543e378b615e",
@@ -868,7 +868,7 @@
       "country": {
         "generic": {
           "content_hash": "59e2410b11bf9cf36ea46993711a31941e16bc92201271df4611543e378b615e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 2,
             "_hash": "59e2410b11bf9cf36ea46993711a31941e16bc92201271df4611543e378b615e",
@@ -882,7 +882,7 @@
       "place": {
         "llm": {
           "content_hash": "59e2410b11bf9cf36ea46993711a31941e16bc92201271df4611543e378b615e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "59e2410b11bf9cf36ea46993711a31941e16bc92201271df4611543e378b615e",
             "evidence": "Tokyo, Japan",
@@ -895,7 +895,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
@@ -906,7 +906,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://ieeecompsac.computer.org/2027/",
@@ -1041,7 +1041,7 @@
       "city": {
         "generic": {
           "content_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
@@ -1055,7 +1055,7 @@
       "conference_dates": {
         "generic": {
           "content_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
             "_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
@@ -1070,7 +1070,7 @@
       "country": {
         "generic": {
           "content_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
@@ -1084,7 +1084,7 @@
       "place": {
         "llm": {
           "content_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
             "evidence": "Istanbul, Turkey",
@@ -1097,7 +1097,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://dsa27.techconf.org/",
@@ -1108,7 +1108,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://dsa27.techconf.org/",
@@ -1121,7 +1121,7 @@
       "city": {
         "generic": {
           "content_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
@@ -1135,7 +1135,7 @@
       "conference_dates": {
         "generic": {
           "content_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 1,
             "_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
@@ -1150,7 +1150,7 @@
       "country": {
         "generic": {
           "content_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
@@ -1164,7 +1164,7 @@
       "place": {
         "llm": {
           "content_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
             "evidence": "Berlin, Germany",
@@ -1177,7 +1177,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://dsn2027-berlin.github.io/",
@@ -1188,7 +1188,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://dsn2027-berlin.github.io/",
@@ -1330,11 +1330,11 @@
     "ease-2027": {
       "city": {
         "generic": {
-          "content_hash": "724b72a75d3729b60aa1916e1fe3e11a6696ecf51236a4f328ad07db22487ff2",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "ba4f4947d87e3ddd11928c71ecc1efc93f216771c51e2509af71308aebe23d40",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "724b72a75d3729b60aa1916e1fe3e11a6696ecf51236a4f328ad07db22487ff2",
+            "_hash": "ba4f4947d87e3ddd11928c71ecc1efc93f216771c51e2509af71308aebe23d40",
             "evidence": "EASE is an internationally leading venue for academics and practitioners to present and discuss their research on evidence-based software engineering, and its implications for software practice. EASE ",
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/ease-2027",
@@ -1344,11 +1344,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
+            "_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
             "end": "2027-06-18",
             "evidence": "Tue 15 - Fri 18 June 2027",
             "source": "generic",
@@ -1359,11 +1359,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "724b72a75d3729b60aa1916e1fe3e11a6696ecf51236a4f328ad07db22487ff2",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "ba4f4947d87e3ddd11928c71ecc1efc93f216771c51e2509af71308aebe23d40",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "724b72a75d3729b60aa1916e1fe3e11a6696ecf51236a4f328ad07db22487ff2",
+            "_hash": "ba4f4947d87e3ddd11928c71ecc1efc93f216771c51e2509af71308aebe23d40",
             "evidence": "EASE is an internationally leading venue for academics and practitioners to present and discuss their research on evidence-based software engineering, and its implications for software practice. EASE ",
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/ease-2027",
@@ -1373,11 +1373,11 @@
       },
       "deadlines.abstract": {
         "researchr": {
-          "content_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
+            "_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
             "evidence": "Fri 15 Jan 2027 | Research Papers | Abstract Submission deadline",
             "precision": "datetime",
             "source": "researchr",
@@ -1391,10 +1391,10 @@
       },
       "deadlines.notification": {
         "researchr": {
-          "content_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
+            "_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
             "evidence": "Fri 12 Mar 2027 | Research Papers | Notification",
             "precision": "date",
             "source": "researchr",
@@ -1405,11 +1405,11 @@
       },
       "deadlines.paper": {
         "researchr": {
-          "content_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
+            "_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
             "evidence": "Fri 22 Jan 2027 | Research Papers | Submission deadline",
             "precision": "datetime",
             "source": "researchr",
@@ -1423,11 +1423,11 @@
       },
       "place": {
         "generic": {
-          "content_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
+            "_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
             "evidence": "Venue: Hanoi, Vietnam",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/ease-2027",
@@ -1438,7 +1438,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/ease-2027",
@@ -1449,7 +1449,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/ease-2027",
@@ -1462,7 +1462,7 @@
       "city": {
         "generic": {
           "content_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
@@ -1476,7 +1476,7 @@
       "conference_dates": {
         "generic": {
           "content_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 1,
             "_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
@@ -1491,7 +1491,7 @@
       "country": {
         "generic": {
           "content_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
@@ -1505,7 +1505,7 @@
       "deadlines.abstract": {
         "generic": {
           "content_hash": "ca5c1721f81d4fe57b13cb34bb712fe24dfa72687823f254a918897f08af514e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": true,
             "_hash": "ca5c1721f81d4fe57b13cb34bb712fe24dfa72687823f254a918897f08af514e",
@@ -1524,7 +1524,7 @@
       "deadlines.notification": {
         "generic": {
           "content_hash": "ca5c1721f81d4fe57b13cb34bb712fe24dfa72687823f254a918897f08af514e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "ca5c1721f81d4fe57b13cb34bb712fe24dfa72687823f254a918897f08af514e",
             "evidence": "Author Notification | December 11 th , 2026",
@@ -1538,7 +1538,7 @@
       "deadlines.paper": {
         "generic": {
           "content_hash": "ca5c1721f81d4fe57b13cb34bb712fe24dfa72687823f254a918897f08af514e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": true,
             "_hash": "ca5c1721f81d4fe57b13cb34bb712fe24dfa72687823f254a918897f08af514e",
@@ -1557,7 +1557,7 @@
       "place": {
         "llm": {
           "content_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
             "evidence": "Trondheim, Norway",
@@ -1570,7 +1570,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://edcc2027.idi.ntnu.no/call-for-papers/",
@@ -1581,7 +1581,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://edcc2027.idi.ntnu.no/",
@@ -1735,11 +1735,11 @@
     "esem-2027": {
       "city": {
         "generic": {
-          "content_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
+            "_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
             "evidence": "Mon 4 - Fri 8 October 2027 Torino, Italy",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/eseiw-2027",
@@ -1749,11 +1749,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
+            "_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
             "end": "2027-10-08",
             "evidence": "Mon 4 - Fri 8 October 2027 Torino, Italy",
             "source": "generic",
@@ -1764,11 +1764,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
+            "_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
             "evidence": "Mon 4 - Fri 8 October 2027 Torino, Italy",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/eseiw-2027",
@@ -1778,11 +1778,11 @@
       },
       "place": {
         "generic": {
-          "content_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
+            "_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
             "evidence": "Venue: NH Collection Torino Santo Stefano",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/eseiw-2027",
@@ -1793,7 +1793,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/eseiw-2027",
@@ -1804,7 +1804,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/eseiw-2027",
@@ -1814,11 +1814,11 @@
       },
       "venue": {
         "generic": {
-          "content_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 5,
-            "_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
+            "_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
             "evidence": "Venue: NH Collection Torino Santo Stefano",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/eseiw-2027",
@@ -1974,11 +1974,11 @@
     "fm-2027": {
       "city": {
         "generic": {
-          "content_hash": "d78cc4f46dae0b7ee9ca9f09ddce73f6500a99a5994b04ffc004ca13b424913e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "c1437fa239ed69ef61682ddf7ee7a27a453c668987e7430d07c5549671017c89",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "d78cc4f46dae0b7ee9ca9f09ddce73f6500a99a5994b04ffc004ca13b424913e",
+            "_hash": "c1437fa239ed69ef61682ddf7ee7a27a453c668987e7430d07c5549671017c89",
             "evidence": "Mon 18 - Fri 22 October 2027 Athens, Greece",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/fm-2027",
@@ -1988,11 +1988,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "d78cc4f46dae0b7ee9ca9f09ddce73f6500a99a5994b04ffc004ca13b424913e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "c1437fa239ed69ef61682ddf7ee7a27a453c668987e7430d07c5549671017c89",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "d78cc4f46dae0b7ee9ca9f09ddce73f6500a99a5994b04ffc004ca13b424913e",
+            "_hash": "c1437fa239ed69ef61682ddf7ee7a27a453c668987e7430d07c5549671017c89",
             "end": "2027-10-22",
             "evidence": "Mon 18 - Fri 22 October 2027 Athens, Greece",
             "source": "generic",
@@ -2003,11 +2003,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "d78cc4f46dae0b7ee9ca9f09ddce73f6500a99a5994b04ffc004ca13b424913e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "c1437fa239ed69ef61682ddf7ee7a27a453c668987e7430d07c5549671017c89",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "d78cc4f46dae0b7ee9ca9f09ddce73f6500a99a5994b04ffc004ca13b424913e",
+            "_hash": "c1437fa239ed69ef61682ddf7ee7a27a453c668987e7430d07c5549671017c89",
             "evidence": "Mon 18 - Fri 22 October 2027 Athens, Greece",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/fm-2027",
@@ -2017,10 +2017,10 @@
       },
       "place": {
         "llm": {
-          "content_hash": "d78cc4f46dae0b7ee9ca9f09ddce73f6500a99a5994b04ffc004ca13b424913e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "c1437fa239ed69ef61682ddf7ee7a27a453c668987e7430d07c5549671017c89",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "d78cc4f46dae0b7ee9ca9f09ddce73f6500a99a5994b04ffc004ca13b424913e",
+            "_hash": "c1437fa239ed69ef61682ddf7ee7a27a453c668987e7430d07c5549671017c89",
             "evidence": "Athens, Greece",
             "source": "llm",
             "source_url": "https://conf.researchr.org/dates/fm-2027",
@@ -2031,7 +2031,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/fm-2027",
@@ -2042,7 +2042,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/fm-2027",
@@ -2197,11 +2197,11 @@
     "fse-2027": {
       "city": {
         "generic": {
-          "content_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
+            "_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
             "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/fse-2027",
@@ -2211,11 +2211,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
+            "_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
             "end": "2027-07-16",
             "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
             "source": "generic",
@@ -2226,11 +2226,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
+            "_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
             "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/fse-2027",
@@ -2240,24 +2240,24 @@
       },
       "deadlines.notification": {
         "llm": {
-          "content_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
-            "evidence": "Fri 22 Jan 2027 | Research Papers | Initial notification",
+            "_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
+            "evidence": "Wed 31 Mar 2027 | Research Papers | Final notification",
             "precision": "date",
             "source": "llm",
             "source_url": "https://conf.researchr.org/dates/fse-2027",
-            "value": "2027-01-22"
+            "value": "2027-03-31"
           }
         }
       },
       "deadlines.paper": {
         "llm": {
-          "content_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
+            "_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
             "evidence": "Fri 2 Oct 2026 | Research Papers | Full paper submission",
             "precision": "datetime",
             "source": "llm",
@@ -2271,11 +2271,11 @@
       },
       "place": {
         "generic": {
-          "content_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
+            "_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
             "evidence": "Venue: Shenzhen, China",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/fse-2027",
@@ -2286,7 +2286,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/fse-2027",
@@ -2297,7 +2297,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/fse-2027",
@@ -2506,11 +2506,11 @@
     "icse-2027": {
       "city": {
         "generic": {
-          "content_hash": "f2d0771945ec1aa37305eb65f662cce6674a1bf62c9748f0d07d32571e125ef6",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bcd6ea790ff5d759a0f2c462a4a89b36827cecef788a46fb27a36ad5b2bc52bb",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "f2d0771945ec1aa37305eb65f662cce6674a1bf62c9748f0d07d32571e125ef6",
+            "_hash": "bcd6ea790ff5d759a0f2c462a4a89b36827cecef788a46fb27a36ad5b2bc52bb",
             "evidence": "Sun 25 April - Sat 1 May 2027 Dublin, Ireland",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/icse-2027",
@@ -2520,11 +2520,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "627da56c4628d196b2933daa0d5e61bd0acbb155bb27fddd968da01db261d9d4",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "66d01670c22a76e8d97723414b512326e15839204ba1776e64572455eedf2462",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "627da56c4628d196b2933daa0d5e61bd0acbb155bb27fddd968da01db261d9d4",
+            "_hash": "66d01670c22a76e8d97723414b512326e15839204ba1776e64572455eedf2462",
             "end": "2027-05-01",
             "evidence": "ICSE, the IEEE/ACM International Conference on Software Engineering, is the premier software engineering conference. It will be held Sun 25th April – Sat 1st May in Dublin, Ireland at the Convention C",
             "source": "generic",
@@ -2535,11 +2535,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "f2d0771945ec1aa37305eb65f662cce6674a1bf62c9748f0d07d32571e125ef6",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bcd6ea790ff5d759a0f2c462a4a89b36827cecef788a46fb27a36ad5b2bc52bb",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "f2d0771945ec1aa37305eb65f662cce6674a1bf62c9748f0d07d32571e125ef6",
+            "_hash": "bcd6ea790ff5d759a0f2c462a4a89b36827cecef788a46fb27a36ad5b2bc52bb",
             "evidence": "Sun 25 April - Sat 1 May 2027 Dublin, Ireland",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/icse-2027",
@@ -2563,11 +2563,11 @@
       },
       "place": {
         "generic": {
-          "content_hash": "f2d0771945ec1aa37305eb65f662cce6674a1bf62c9748f0d07d32571e125ef6",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bcd6ea790ff5d759a0f2c462a4a89b36827cecef788a46fb27a36ad5b2bc52bb",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "f2d0771945ec1aa37305eb65f662cce6674a1bf62c9748f0d07d32571e125ef6",
+            "_hash": "bcd6ea790ff5d759a0f2c462a4a89b36827cecef788a46fb27a36ad5b2bc52bb",
             "evidence": "Venue: The Convention Centre Dublin (CCD)",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/icse-2027",
@@ -2578,7 +2578,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/icse-2027",
@@ -2589,7 +2589,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/icse-2027",
@@ -2599,11 +2599,11 @@
       },
       "venue": {
         "generic": {
-          "content_hash": "f2d0771945ec1aa37305eb65f662cce6674a1bf62c9748f0d07d32571e125ef6",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "bcd6ea790ff5d759a0f2c462a4a89b36827cecef788a46fb27a36ad5b2bc52bb",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 5,
-            "_hash": "f2d0771945ec1aa37305eb65f662cce6674a1bf62c9748f0d07d32571e125ef6",
+            "_hash": "bcd6ea790ff5d759a0f2c462a4a89b36827cecef788a46fb27a36ad5b2bc52bb",
             "evidence": "Venue: The Convention Centre Dublin (CCD)",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/icse-2027",
@@ -2835,11 +2835,11 @@
     "icst-2027": {
       "city": {
         "generic": {
-          "content_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
+            "_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
             "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/icst-2027",
@@ -2849,11 +2849,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
+            "_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
             "end": "2027-05-21",
             "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
             "source": "generic",
@@ -2864,11 +2864,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
+            "_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
             "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/icst-2027",
@@ -2878,10 +2878,10 @@
       },
       "deadlines.notification": {
         "llm": {
-          "content_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
+            "_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
             "evidence": "Sat 20 Feb 2027 | Research Papers | Final Notification",
             "precision": "date",
             "source": "llm",
@@ -2892,11 +2892,11 @@
       },
       "deadlines.paper": {
         "researchr": {
-          "content_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
+            "_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
             "evidence": "Mon 2 Nov 2026 | Research Papers | Submission Deadline",
             "precision": "datetime",
             "source": "researchr",
@@ -2910,10 +2910,10 @@
       },
       "place": {
         "llm": {
-          "content_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
+            "_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
             "evidence": "San Sebastian, Spain",
             "source": "llm",
             "source_url": "https://conf.researchr.org/dates/icst-2027",
@@ -2924,7 +2924,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/icst-2027",
@@ -2935,7 +2935,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/icst-2027",
@@ -2947,11 +2947,11 @@
     "issre-2027": {
       "city": {
         "generic": {
-          "content_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
+            "_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
             "evidence": "Tue 19 - Fri 22 October 2027 Taipa, Macao SAR China",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/issre-2027",
@@ -2961,11 +2961,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "16cd7e926b26b7bce314596789c574327329f9766d31335924b117ba3ac3e85d",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "b06bdd5784a5d2ea8fc270a7d0ead854143d1e0388312e3bb7c38c9e67444b5d",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "16cd7e926b26b7bce314596789c574327329f9766d31335924b117ba3ac3e85d",
+            "_hash": "b06bdd5784a5d2ea8fc270a7d0ead854143d1e0388312e3bb7c38c9e67444b5d",
             "end": "2027-10-22",
             "evidence": "ISSRE 2027 will be held in Macau from October 19th to 22nd, 2027.",
             "source": "generic",
@@ -2976,11 +2976,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
+            "_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
             "evidence": "Tue 19 - Fri 22 October 2027 Taipa, Macao SAR China",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/issre-2027",
@@ -2990,11 +2990,11 @@
       },
       "deadlines.abstract": {
         "researchr": {
-          "content_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
+            "_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
             "evidence": "Fri 9 Apr 2027 | Research Track | Abstract Submission Deadline",
             "precision": "datetime",
             "source": "researchr",
@@ -3008,10 +3008,10 @@
       },
       "deadlines.notification": {
         "llm": {
-          "content_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
+            "_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
             "evidence": "Fri 9 Jul 2027 | Research Track | Notification to Authors",
             "precision": "date",
             "source": "llm",
@@ -3022,11 +3022,11 @@
       },
       "deadlines.paper": {
         "researchr": {
-          "content_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
+            "_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
             "evidence": "Fri 16 Apr 2027 | Research Track | Paper Submission Deadline",
             "precision": "datetime",
             "source": "researchr",
@@ -3040,11 +3040,11 @@
       },
       "place": {
         "generic": {
-          "content_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
+            "_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
             "evidence": "Venue: Galaxy Macau",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/issre-2027",
@@ -3055,7 +3055,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/issre-2027",
@@ -3066,7 +3066,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/issre-2027",
@@ -3076,11 +3076,11 @@
       },
       "venue": {
         "generic": {
-          "content_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 5,
-            "_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
+            "_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
             "evidence": "Venue: Galaxy Macau",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/issre-2027",
@@ -3187,7 +3187,7 @@
       "city": {
         "generic": {
           "content_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 2,
             "_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
@@ -3201,7 +3201,7 @@
       "conference_dates": {
         "generic": {
           "content_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
             "_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
@@ -3216,7 +3216,7 @@
       "country": {
         "generic": {
           "content_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 2,
             "_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
@@ -3230,7 +3230,7 @@
       "place": {
         "llm": {
           "content_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
             "evidence": "Kunming, China",
@@ -3243,7 +3243,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://isssr27.techconf.org/",
@@ -3254,7 +3254,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://isssr27.techconf.org/",
@@ -3378,11 +3378,11 @@
     "issta-2027": {
       "city": {
         "generic": {
-          "content_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
+            "_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
             "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/issta-2027",
@@ -3392,11 +3392,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
+            "_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
             "end": "2027-09-10",
             "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
             "source": "generic",
@@ -3407,11 +3407,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
+            "_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
             "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/issta-2027",
@@ -3421,11 +3421,11 @@
       },
       "deadlines.abstract": {
         "researchr": {
-          "content_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
+            "_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
             "evidence": "Fri 8 Jan 2027 | Research Papers | Mandatory Abstract submission",
             "precision": "datetime",
             "source": "researchr",
@@ -3439,10 +3439,10 @@
       },
       "deadlines.notification": {
         "llm": {
-          "content_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
+            "_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
             "evidence": "Thu 17 Jun 2027 | Research Papers | Final Notification",
             "precision": "date",
             "source": "llm",
@@ -3453,11 +3453,11 @@
       },
       "deadlines.paper": {
         "researchr": {
-          "content_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
+            "_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
             "evidence": "Mon 11 Jan 2027 | Research Papers | Full paper submission",
             "precision": "datetime",
             "source": "researchr",
@@ -3471,10 +3471,10 @@
       },
       "place": {
         "llm": {
-          "content_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
+            "_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
             "evidence": "Singapore",
             "source": "llm",
             "source_url": "https://conf.researchr.org/dates/issta-2027",
@@ -3485,7 +3485,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/issta-2027",
@@ -3496,7 +3496,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/issta-2027",
@@ -3652,11 +3652,11 @@
     "models-2027": {
       "city": {
         "generic": {
-          "content_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
+            "_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
             "evidence": "Sun 26 September - Fri 1 October 2027 Budapest, Hungary",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/models-2027",
@@ -3666,11 +3666,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "ea6d47aa9ae0ff435d5ab5b77b2a836f68f7d9aec612afbcb0d53a96d3e71817",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "3dce8f7458853c5901a8720d0ebaff210f794037b1c15e4b4e62f69960443833",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "ea6d47aa9ae0ff435d5ab5b77b2a836f68f7d9aec612afbcb0d53a96d3e71817",
+            "_hash": "3dce8f7458853c5901a8720d0ebaff210f794037b1c15e4b4e62f69960443833",
             "end": "2027-10-01",
             "evidence": "MODELS 2027 will be held in Budapest, Hungary , from 26th September to 1st October (Sunday–Friday). The conference will be hosted at Danubius Hotel Helia .",
             "source": "generic",
@@ -3681,11 +3681,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
+            "_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
             "evidence": "Sun 26 September - Fri 1 October 2027 Budapest, Hungary",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/models-2027",
@@ -3695,11 +3695,11 @@
       },
       "deadlines.abstract": {
         "researchr": {
-          "content_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
+            "_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
             "evidence": "Fri 12 Mar 2027 | Research Papers | Abstract Submission",
             "precision": "datetime",
             "source": "researchr",
@@ -3713,10 +3713,10 @@
       },
       "deadlines.notification": {
         "researchr": {
-          "content_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
+            "_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
             "evidence": "Fri 11 Jun 2027 | Research Papers | Author notification",
             "precision": "date",
             "source": "researchr",
@@ -3727,11 +3727,11 @@
       },
       "deadlines.paper": {
         "researchr": {
-          "content_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
-            "_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
+            "_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
             "evidence": "Fri 19 Mar 2027 | Research Papers | Paper Submission",
             "precision": "datetime",
             "source": "researchr",
@@ -3745,11 +3745,11 @@
       },
       "place": {
         "generic": {
-          "content_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
+            "_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
             "evidence": "Venue: Danubius Hotel Helia",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/models-2027",
@@ -3760,7 +3760,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/models-2027",
@@ -3771,7 +3771,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/models-2027",
@@ -3781,11 +3781,11 @@
       },
       "venue": {
         "generic": {
-          "content_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 5,
-            "_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
+            "_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
             "evidence": "Venue: Danubius Hotel Helia",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/models-2027",
@@ -3940,11 +3940,11 @@
     "popl-2027": {
       "city": {
         "generic": {
-          "content_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
+            "_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
             "evidence": "Sun 10 - Sat 16 January 2027 Mexico City, Mexico",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/POPL-2027",
@@ -3954,11 +3954,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "ab338d74b99ac7e90fa5848bbe6e96744dd23f29984bff7bf7cd0369d549fdd8",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "d2ededd98ae3e8d971b20dde63183922f97501982bb57ffad0a9c581d5b3d772",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "ab338d74b99ac7e90fa5848bbe6e96744dd23f29984bff7bf7cd0369d549fdd8",
+            "_hash": "d2ededd98ae3e8d971b20dde63183922f97501982bb57ffad0a9c581d5b3d772",
             "end": "2027-01-16",
             "evidence": "The 2027 conference and associated workshops will take place in Mexico City at the Hilton Mexico City Reforma from January 10 to January 16.",
             "source": "generic",
@@ -3969,11 +3969,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
+            "_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
             "evidence": "Sun 10 - Sat 16 January 2027 Mexico City, Mexico",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/POPL-2027",
@@ -3983,10 +3983,10 @@
       },
       "deadlines.notification": {
         "llm": {
-          "content_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
+            "_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
             "evidence": "Mon 5 Oct 2026 | POPL | Author notification",
             "precision": "date",
             "source": "llm",
@@ -3997,10 +3997,10 @@
       },
       "deadlines.paper": {
         "llm": {
-          "content_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
+            "_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
             "evidence": "Thu 9 Jul 2026 | POPL | Paper submission deadline",
             "precision": "datetime",
             "source": "llm",
@@ -4014,11 +4014,11 @@
       },
       "place": {
         "generic": {
-          "content_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
+            "_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
             "evidence": "Venue: Hilton Mexico City Reforma",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/POPL-2027",
@@ -4029,7 +4029,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/POPL-2027",
@@ -4040,7 +4040,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/POPL-2027",
@@ -4050,11 +4050,11 @@
       },
       "venue": {
         "generic": {
-          "content_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 5,
-            "_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
+            "_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
             "evidence": "Venue: Hilton Mexico City Reforma",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/POPL-2027",
@@ -4165,7 +4165,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://prdc-symposium.org/2027/",
@@ -4176,7 +4176,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://prdc-symposium.org/2027/",
@@ -4306,7 +4306,7 @@
       "city": {
         "generic": {
           "content_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 2,
             "_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
@@ -4320,7 +4320,7 @@
       "conference_dates": {
         "generic": {
           "content_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
             "_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
@@ -4335,7 +4335,7 @@
       "country": {
         "generic": {
           "content_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 2,
             "_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
@@ -4349,7 +4349,7 @@
       "place": {
         "llm": {
           "content_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
             "evidence": "Paris, France",
@@ -4362,7 +4362,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://qrs27.techconf.org/",
@@ -4373,7 +4373,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://qrs27.techconf.org/",
@@ -4527,11 +4527,11 @@
     "saner-2027": {
       "city": {
         "generic": {
-          "content_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
+            "_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
             "evidence": "Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/saner-2027",
@@ -4541,11 +4541,11 @@
       },
       "conference_dates": {
         "generic": {
-          "content_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
+            "_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
             "end": "2027-03-12",
             "evidence": "Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States",
             "source": "generic",
@@ -4556,11 +4556,11 @@
       },
       "country": {
         "generic": {
-          "content_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
-            "_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
+            "_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
             "evidence": "Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/saner-2027",
@@ -4570,10 +4570,10 @@
       },
       "deadlines.abstract": {
         "llm": {
-          "content_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
+            "_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
             "evidence": "Mon 21 Sep 2026 | Research Track | Abstract submission (mandatory)",
             "precision": "datetime",
             "source": "llm",
@@ -4587,10 +4587,10 @@
       },
       "deadlines.notification": {
         "llm": {
-          "content_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
+            "_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
             "evidence": "Tue 1 Dec 2026 | Research Track | Notification",
             "precision": "date",
             "source": "llm",
@@ -4601,10 +4601,10 @@
       },
       "deadlines.paper": {
         "llm": {
-          "content_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
-            "_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
+            "_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
             "evidence": "Fri 25 Sep 2026 | Research Track | Paper submission",
             "precision": "datetime",
             "source": "llm",
@@ -4618,11 +4618,11 @@
       },
       "place": {
         "generic": {
-          "content_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
-            "_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
+            "_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
             "evidence": "Venue: Virginia Commonwealth University",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/saner-2027",
@@ -4633,7 +4633,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/saner-2027",
@@ -4644,7 +4644,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://conf.researchr.org/home/saner-2027",
@@ -4654,11 +4654,11 @@
       },
       "venue": {
         "generic": {
-          "content_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "content_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 5,
-            "_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
+            "_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
             "evidence": "Venue: Virginia Commonwealth University",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/saner-2027",
@@ -4752,7 +4752,7 @@
       "city": {
         "generic": {
           "content_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
@@ -4766,7 +4766,7 @@
       "conference_dates": {
         "generic": {
           "content_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 4,
             "_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
@@ -4781,7 +4781,7 @@
       "country": {
         "generic": {
           "content_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
@@ -4795,7 +4795,7 @@
       "deadlines.abstract": {
         "generic": {
           "content_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
             "_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
@@ -4813,7 +4813,7 @@
       "deadlines.notification": {
         "generic": {
           "content_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
             "evidence": "Notification of acceptance: 23 May 2027",
@@ -4827,7 +4827,7 @@
       "deadlines.paper": {
         "generic": {
           "content_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
             "_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
@@ -4845,7 +4845,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://dsd-seaa.com/seaa2027/",
@@ -4856,7 +4856,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://dsd-seaa.com/seaa2027/",
@@ -4867,7 +4867,7 @@
       "venue": {
         "generic": {
           "content_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 1,
             "_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
@@ -4967,7 +4967,7 @@
       "city": {
         "generic": {
           "content_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
@@ -4981,7 +4981,7 @@
       "conference_dates": {
         "generic": {
           "content_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 6,
             "_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
@@ -4996,7 +4996,7 @@
       "country": {
         "generic": {
           "content_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_event_priority": 3,
             "_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
@@ -5010,7 +5010,7 @@
       "deadlines.notification": {
         "generic": {
           "content_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
             "evidence": "Notification | ESOP–round 1 Aug 6 | ESOP–round 2 Dec 22 | FoSSaCS Dec 22 | TACAS Dec 22 | iFS Dec 22",
@@ -5024,7 +5024,7 @@
       "deadlines.paper": {
         "generic": {
           "content_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "_extended": false,
             "_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
@@ -5042,7 +5042,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://etaps.org/2027/cfp/",
@@ -5053,7 +5053,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-17T22:04:44.351991+00:00",
+          "observed_at": "2026-12-18T02:34:45.858595+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://etaps.org/2027/",
@@ -5162,6 +5162,70 @@
       "edition_id": "popl-2027",
       "extraction_key": "82601e723e5f1205535c7d56f3af6d54c3136b63190fcf147af468e2561fb0b8",
       "processed_at": "2026-12-17T22:04:44.351991+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Sun 10 - Sat 16 January 2027 Mexico City, Mexico",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "value": "Mexico City"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-01-16",
+            "evidence": "Sun 10 - Sat 16 January 2027 Mexico City, Mexico",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "start": "2027-01-10"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Sun 10 - Sat 16 January 2027 Mexico City, Mexico",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "value": "Mexico"
+          },
+          "deadlines.notification": {
+            "evidence": "Mon 5 Oct 2026 | POPL | Author notification",
+            "precision": "date",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "value": "2026-10-05"
+          },
+          "deadlines.paper": {
+            "evidence": "Thu 9 Jul 2026 | POPL | Paper submission deadline",
+            "precision": "datetime",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2026-07-09T23:59:59-12:00"
+          },
+          "place": {
+            "_event_priority": 3,
+            "evidence": "Venue: Hilton Mexico City Reforma",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "value": "Hilton Mexico City Reforma"
+          },
+          "venue": {
+            "_event_priority": 5,
+            "evidence": "Venue: Hilton Mexico City Reforma",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/POPL-2027",
+            "value": "Hilton Mexico City Reforma"
+          }
+        },
+        []
+      ]
+    },
+    "https://conf.researchr.org/dates/POPL-2027|cb87e2ee1a6697055ae07651ecd2e44c271c4b77a381e523c8a75b9e619d20fa": {
+      "content_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
+      "edition_id": "popl-2027",
+      "extraction_key": "cb87e2ee1a6697055ae07651ecd2e44c271c4b77a381e523c8a75b9e619d20fa",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
       "result": [
         {
           "city": {
@@ -5439,6 +5503,82 @@
             "conference_dates"
           ]
         ]
+      ]
+    },
+    "https://conf.researchr.org/dates/ase-2027|66cb202b7702353588fb46aa011b009d98ad0768617d00135de37e2843edede0": {
+      "content_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
+      "edition_id": "ase-2027",
+      "extraction_key": "66cb202b7702353588fb46aa011b009d98ad0768617d00135de37e2843edede0",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Sun 24 - Thu 28 October 2027 El Paso, Texas, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "value": "El Paso"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-10-28",
+            "evidence": "Sun 24 - Thu 28 October 2027 El Paso, Texas, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "start": "2027-10-24"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Sun 24 - Thu 28 October 2027 El Paso, Texas, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "value": "United States"
+          },
+          "deadlines.abstract": {
+            "_extended": false,
+            "evidence": "Thu 4 Mar 2027 | Research Papers | Abstract submission",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2027-03-04T23:59:59-12:00"
+          },
+          "deadlines.notification": {
+            "evidence": "Thu 10 Jun 2027 | Research Papers | Initial notification",
+            "precision": "date",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "value": "2027-06-10"
+          },
+          "deadlines.paper": {
+            "_extended": false,
+            "evidence": "Wed 10 Mar 2027 | Research Papers | Paper submission",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2027-03-10T23:59:59-12:00"
+          },
+          "place": {
+            "_event_priority": 3,
+            "evidence": "Venue: El Paso Convention Center",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "value": "El Paso Convention Center"
+          },
+          "venue": {
+            "_event_priority": 5,
+            "evidence": "Venue: El Paso Convention Center",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ase-2027",
+            "value": "El Paso Convention Center"
+          }
+        },
+        []
       ]
     },
     "https://conf.researchr.org/dates/ase-2027|c6b43bcfa6a6755fc5080fae8086544c4ce650046daad59a436a966a3d69b9a8": {
@@ -5794,6 +5934,75 @@
             "value": "2027-01-22T23:59:59-12:00"
           },
           "place": {
+            "evidence": "Venue: Hanoi, Vietnam",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ease-2027",
+            "value": "Hanoi, Vietnam"
+          }
+        },
+        []
+      ]
+    },
+    "https://conf.researchr.org/dates/ease-2027|1505ff4943c714f559aec337707dc23cc03c627db08e73c25707f6902d604e22": {
+      "content_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
+      "edition_id": "ease-2027",
+      "extraction_key": "1505ff4943c714f559aec337707dc23cc03c627db08e73c25707f6902d604e22",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 1,
+            "evidence": "Venue: Hanoi, Vietnam",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ease-2027",
+            "value": "Hanoi"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-06-18",
+            "evidence": "Tue 15 - Fri 18 June 2027",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ease-2027",
+            "start": "2027-06-15"
+          },
+          "country": {
+            "_event_priority": 1,
+            "evidence": "Venue: Hanoi, Vietnam",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/ease-2027",
+            "value": "Vietnam"
+          },
+          "deadlines.abstract": {
+            "_extended": false,
+            "evidence": "Fri 15 Jan 2027 | Research Papers | Abstract Submission deadline",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/ease-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2027-01-15T23:59:59-12:00"
+          },
+          "deadlines.notification": {
+            "evidence": "Fri 12 Mar 2027 | Research Papers | Notification",
+            "precision": "date",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/ease-2027",
+            "value": "2027-03-12"
+          },
+          "deadlines.paper": {
+            "_extended": false,
+            "evidence": "Fri 22 Jan 2027 | Research Papers | Submission deadline",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/ease-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2027-01-22T23:59:59-12:00"
+          },
+          "place": {
+            "_event_priority": 3,
             "evidence": "Venue: Hanoi, Vietnam",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/ease-2027",
@@ -6247,6 +6456,53 @@
         []
       ]
     },
+    "https://conf.researchr.org/dates/eseiw-2027|f8f66b6e4fcf945d101d5eec3bfc109ae70cba0f103620377be3a564de8697c8": {
+      "content_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
+      "edition_id": "esem-2027",
+      "extraction_key": "f8f66b6e4fcf945d101d5eec3bfc109ae70cba0f103620377be3a564de8697c8",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Mon 4 - Fri 8 October 2027 Torino, Italy",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2027",
+            "value": "Torino"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-10-08",
+            "evidence": "Mon 4 - Fri 8 October 2027 Torino, Italy",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2027",
+            "start": "2027-10-04"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Mon 4 - Fri 8 October 2027 Torino, Italy",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2027",
+            "value": "Italy"
+          },
+          "place": {
+            "_event_priority": 3,
+            "evidence": "Venue: NH Collection Torino Santo Stefano",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2027",
+            "value": "NH Collection Torino Santo Stefano"
+          },
+          "venue": {
+            "_event_priority": 5,
+            "evidence": "Venue: NH Collection Torino Santo Stefano",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/eseiw-2027",
+            "value": "NH Collection Torino Santo Stefano"
+          }
+        },
+        []
+      ]
+    },
     "https://conf.researchr.org/dates/fm-2026|5e0c03819c3b9bfccc101c83b76eaf853875c69f696a97eed4bb4b05ec23c000": {
       "content_hash": "1dc7d56b5a48a12a782894cd40b128a65e426732ffe7224b8a6e64e1890f45ea",
       "edition_id": "fm-2026",
@@ -6390,6 +6646,45 @@
       "edition_id": "fm-2027",
       "extraction_key": "408e1258527d05db879229a62e8249592665b44b06063fbd3713f22881736bd5",
       "processed_at": "2026-12-17T22:04:44.351991+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Mon 18 - Fri 22 October 2027 Athens, Greece",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fm-2027",
+            "value": "Athens"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-10-22",
+            "evidence": "Mon 18 - Fri 22 October 2027 Athens, Greece",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fm-2027",
+            "start": "2027-10-18"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Mon 18 - Fri 22 October 2027 Athens, Greece",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fm-2027",
+            "value": "Greece"
+          },
+          "place": {
+            "evidence": "Athens, Greece",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/fm-2027",
+            "value": "Athens, Greece"
+          }
+        },
+        []
+      ]
+    },
+    "https://conf.researchr.org/dates/fm-2027|4cd4516d32932e7ece03ee31619140b54e5e80500fcd993168d8eab0c882d6cf": {
+      "content_hash": "c1437fa239ed69ef61682ddf7ee7a27a453c668987e7430d07c5549671017c89",
+      "edition_id": "fm-2027",
+      "extraction_key": "4cd4516d32932e7ece03ee31619140b54e5e80500fcd993168d8eab0c882d6cf",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
       "result": [
         {
           "city": {
@@ -6768,6 +7063,63 @@
         []
       ]
     },
+    "https://conf.researchr.org/dates/fse-2027|b990c92667b59a85a840e46df2c78f4e8fa60210f1ccd1fc9669ddc4559a781b": {
+      "content_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
+      "edition_id": "fse-2027",
+      "extraction_key": "b990c92667b59a85a840e46df2c78f4e8fa60210f1ccd1fc9669ddc4559a781b",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2027",
+            "value": "Shenzhen"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-07-16",
+            "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2027",
+            "start": "2027-07-12"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2027",
+            "value": "China"
+          },
+          "deadlines.notification": {
+            "evidence": "Wed 31 Mar 2027 | Research Papers | Final notification",
+            "precision": "date",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/fse-2027",
+            "value": "2027-03-31"
+          },
+          "deadlines.paper": {
+            "evidence": "Fri 2 Oct 2026 | Research Papers | Full paper submission",
+            "precision": "datetime",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/fse-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2026-10-02T23:59:59-12:00"
+          },
+          "place": {
+            "_event_priority": 3,
+            "evidence": "Venue: Shenzhen, China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/fse-2027",
+            "value": "Shenzhen, China"
+          }
+        },
+        []
+      ]
+    },
     "https://conf.researchr.org/dates/fse-2027|d46a96ebf3fba07b4b9ff7090fff71d9f8492c1e213aa11311b23aebda0eaf96": {
       "content_hash": "6593f29ff91782066bfd26c3d89d247b59ff5048f66be91cbcedf350e95362ab",
       "edition_id": "fse-2027",
@@ -6874,6 +7226,106 @@
       "result": [
         {
           "place": {
+            "evidence": "Venue: The Convention Centre Dublin (CCD)",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2027",
+            "value": "The Convention Centre Dublin (CCD)"
+          }
+        },
+        [
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.notification"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.notification"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.notification"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.notification"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.notification"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.paper"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.paper"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.paper"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.paper"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.abstract"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.abstract"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.paper"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.notification"
+          ]
+        ]
+      ]
+    },
+    "https://conf.researchr.org/dates/icse-2027|8def4969b476e13dc1d1b07d29d75042480e31d08d8ceb3450a0d3c21b220b55": {
+      "content_hash": "bcd6ea790ff5d759a0f2c462a4a89b36827cecef788a46fb27a36ad5b2bc52bb",
+      "edition_id": "icse-2027",
+      "extraction_key": "8def4969b476e13dc1d1b07d29d75042480e31d08d8ceb3450a0d3c21b220b55",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Sun 25 April - Sat 1 May 2027 Dublin, Ireland",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2027",
+            "value": "Dublin"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-05-01",
+            "evidence": "Sun 25 April - Sat 1 May 2027 Dublin, Ireland",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2027",
+            "start": "2027-04-25"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Sun 25 April - Sat 1 May 2027 Dublin, Ireland",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2027",
+            "value": "Ireland"
+          },
+          "place": {
+            "_event_priority": 3,
+            "evidence": "Venue: The Convention Centre Dublin (CCD)",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icse-2027",
+            "value": "The Convention Centre Dublin (CCD)"
+          },
+          "venue": {
+            "_event_priority": 5,
             "evidence": "Venue: The Convention Centre Dublin (CCD)",
             "source": "generic",
             "source_url": "https://conf.researchr.org/dates/icse-2027",
@@ -7488,6 +7940,63 @@
         ]
       ]
     },
+    "https://conf.researchr.org/dates/icst-2027|f46c889a674d7e36ee6462cf93245d12e4f5ab18c52bd0a266712a5033dfc3c2": {
+      "content_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
+      "edition_id": "icst-2027",
+      "extraction_key": "f46c889a674d7e36ee6462cf93245d12e4f5ab18c52bd0a266712a5033dfc3c2",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icst-2027",
+            "value": "San Sebastian"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-05-21",
+            "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icst-2027",
+            "start": "2027-05-17"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/icst-2027",
+            "value": "Spain"
+          },
+          "deadlines.notification": {
+            "evidence": "Sat 20 Feb 2027 | Research Papers | Final Notification",
+            "precision": "date",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/icst-2027",
+            "value": "2027-02-20"
+          },
+          "deadlines.paper": {
+            "_extended": false,
+            "evidence": "Mon 2 Nov 2026 | Research Papers | Submission Deadline",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/icst-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2026-11-02T23:59:59-12:00"
+          },
+          "place": {
+            "evidence": "San Sebastian, Spain",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/icst-2027",
+            "value": "San Sebastian, Spain"
+          }
+        },
+        []
+      ]
+    },
     "https://conf.researchr.org/dates/issre-2027|3b535c1ad2218efeaf6632825424cc4f07b2b5eddc31817ff8e09003e83c9fa6": {
       "content_hash": "b03a8b585b34e5cb6fa6ea6174c34f25ce144161df33b45582e49bc10475460f",
       "edition_id": "issre-2027",
@@ -7620,6 +8129,82 @@
       "edition_id": "issre-2027",
       "extraction_key": "7b3369ae741e13ff2019e7ce2300795697db05d4af18f42b74558e0631cf022d",
       "processed_at": "2026-12-17T13:12:45.802379+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Tue 19 - Fri 22 October 2027 Taipa, Macao SAR China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "value": "Taipa"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-10-22",
+            "evidence": "Tue 19 - Fri 22 October 2027 Taipa, Macao SAR China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "start": "2027-10-19"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Tue 19 - Fri 22 October 2027 Taipa, Macao SAR China",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "value": "China"
+          },
+          "deadlines.abstract": {
+            "_extended": false,
+            "evidence": "Fri 9 Apr 2027 | Research Track | Abstract Submission Deadline",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2027-04-09T23:59:59-12:00"
+          },
+          "deadlines.notification": {
+            "evidence": "Fri 9 Jul 2027 | Research Track | Notification to Authors",
+            "precision": "date",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "value": "2027-07-09"
+          },
+          "deadlines.paper": {
+            "_extended": false,
+            "evidence": "Fri 16 Apr 2027 | Research Track | Paper Submission Deadline",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2027-04-16T23:59:59-12:00"
+          },
+          "place": {
+            "_event_priority": 3,
+            "evidence": "Venue: Galaxy Macau",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "value": "Galaxy Macau"
+          },
+          "venue": {
+            "_event_priority": 5,
+            "evidence": "Venue: Galaxy Macau",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issre-2027",
+            "value": "Galaxy Macau"
+          }
+        },
+        []
+      ]
+    },
+    "https://conf.researchr.org/dates/issre-2027|b0ed14f4db088dd271038250628b7023f19fe95fa0a83f8e2ad15c6a76385920": {
+      "content_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
+      "edition_id": "issre-2027",
+      "extraction_key": "b0ed14f4db088dd271038250628b7023f19fe95fa0a83f8e2ad15c6a76385920",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
       "result": [
         {
           "city": {
@@ -7964,6 +8549,74 @@
         ]
       ]
     },
+    "https://conf.researchr.org/dates/issta-2027|41082d2cec71f640e3dcf4dc9c17a9c34146ec41e2705f296964a40096b09732": {
+      "content_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
+      "edition_id": "issta-2027",
+      "extraction_key": "41082d2cec71f640e3dcf4dc9c17a9c34146ec41e2705f296964a40096b09732",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issta-2027",
+            "value": "Singapore"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-09-10",
+            "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issta-2027",
+            "start": "2027-09-07"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/issta-2027",
+            "value": "Singapore"
+          },
+          "deadlines.abstract": {
+            "_extended": false,
+            "evidence": "Fri 8 Jan 2027 | Research Papers | Mandatory Abstract submission",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/issta-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2027-01-08T23:59:59-12:00"
+          },
+          "deadlines.notification": {
+            "evidence": "Thu 17 Jun 2027 | Research Papers | Final Notification",
+            "precision": "date",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/issta-2027",
+            "value": "2027-06-17"
+          },
+          "deadlines.paper": {
+            "_extended": false,
+            "evidence": "Mon 11 Jan 2027 | Research Papers | Full paper submission",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/issta-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2027-01-11T23:59:59-12:00"
+          },
+          "place": {
+            "evidence": "Singapore",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/issta-2027",
+            "value": "Singapore"
+          }
+        },
+        []
+      ]
+    },
     "https://conf.researchr.org/dates/issta-2027|9317578dca70db2651089c2ed4356c28db04e5225b7fbe87ecafd107c50cafb2": {
       "content_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
       "edition_id": "issta-2027",
@@ -8187,6 +8840,82 @@
             "conference_dates"
           ]
         ]
+      ]
+    },
+    "https://conf.researchr.org/dates/models-2027|131fab94a8b0e76390379e4c474c005ea9116e91717bde155275ffaf0cddfb0a": {
+      "content_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
+      "edition_id": "models-2027",
+      "extraction_key": "131fab94a8b0e76390379e4c474c005ea9116e91717bde155275ffaf0cddfb0a",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Sun 26 September - Fri 1 October 2027 Budapest, Hungary",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "value": "Budapest"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-10-01",
+            "evidence": "Sun 26 September - Fri 1 October 2027 Budapest, Hungary",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "start": "2027-09-26"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Sun 26 September - Fri 1 October 2027 Budapest, Hungary",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "value": "Hungary"
+          },
+          "deadlines.abstract": {
+            "_extended": false,
+            "evidence": "Fri 12 Mar 2027 | Research Papers | Abstract Submission",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2027-03-12T23:59:59-12:00"
+          },
+          "deadlines.notification": {
+            "evidence": "Fri 11 Jun 2027 | Research Papers | Author notification",
+            "precision": "date",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "value": "2027-06-11"
+          },
+          "deadlines.paper": {
+            "_extended": false,
+            "evidence": "Fri 19 Mar 2027 | Research Papers | Paper Submission",
+            "precision": "datetime",
+            "source": "researchr",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2027-03-19T23:59:59-12:00"
+          },
+          "place": {
+            "_event_priority": 3,
+            "evidence": "Venue: Danubius Hotel Helia",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "value": "Danubius Hotel Helia"
+          },
+          "venue": {
+            "_event_priority": 5,
+            "evidence": "Venue: Danubius Hotel Helia",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/models-2027",
+            "value": "Danubius Hotel Helia"
+          }
+        },
+        []
       ]
     },
     "https://conf.researchr.org/dates/models-2027|150f5de15667d12a4133558a05e156196c483ff08ac956e30a4e7f775d352baa": {
@@ -8586,6 +9315,80 @@
       "edition_id": "saner-2027",
       "extraction_key": "5b8d97a806a1144817b95f5a56e29d9110fb022e51ffc17dfc7326aea35748c8",
       "processed_at": "2026-12-17T22:04:44.351991+00:00",
+      "result": [
+        {
+          "city": {
+            "_event_priority": 4,
+            "evidence": "Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "value": "Richmond"
+          },
+          "conference_dates": {
+            "_event_priority": 3,
+            "end": "2027-03-12",
+            "evidence": "Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "start": "2027-03-09"
+          },
+          "country": {
+            "_event_priority": 4,
+            "evidence": "Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "value": "United States"
+          },
+          "deadlines.abstract": {
+            "evidence": "Mon 21 Sep 2026 | Research Track | Abstract submission (mandatory)",
+            "precision": "datetime",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2026-09-21T23:59:59-12:00"
+          },
+          "deadlines.notification": {
+            "evidence": "Tue 1 Dec 2026 | Research Track | Notification",
+            "precision": "date",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "value": "2026-12-01"
+          },
+          "deadlines.paper": {
+            "evidence": "Fri 25 Sep 2026 | Research Track | Paper submission",
+            "precision": "datetime",
+            "source": "llm",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "time_assumed": true,
+            "tz_assumed": true,
+            "tz_label": "AoE",
+            "value": "2026-09-25T23:59:59-12:00"
+          },
+          "place": {
+            "_event_priority": 3,
+            "evidence": "Venue: Virginia Commonwealth University",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "value": "Virginia Commonwealth University"
+          },
+          "venue": {
+            "_event_priority": 5,
+            "evidence": "Venue: Virginia Commonwealth University",
+            "source": "generic",
+            "source_url": "https://conf.researchr.org/dates/saner-2027",
+            "value": "Virginia Commonwealth University"
+          }
+        },
+        []
+      ]
+    },
+    "https://conf.researchr.org/dates/saner-2027|8c4f0bd11b23f5ca9320871f0f709fafeaf465d35362da9dcb6f17db9ae391cb": {
+      "content_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
+      "edition_id": "saner-2027",
+      "extraction_key": "8c4f0bd11b23f5ca9320871f0f709fafeaf465d35362da9dcb6f17db9ae391cb",
+      "processed_at": "2026-12-18T02:34:45.858595+00:00",
       "result": [
         {
           "city": {
@@ -10196,6 +10999,50 @@
         "place_text": "Hubei University of Arts and Science in Xiangyang, China"
       }
     },
+    "10e2e7f3457c0dc5b3cb498c7320f74c2241f9134ffeffb0650c3a3e5e73889a": {
+      "created_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": {
+        "cycles": [
+          {
+            "cycle_label": null,
+            "fields": {
+              "abstract": {
+                "date_text": "Fri 8 Jan 2027",
+                "evidence": "Fri 8 Jan 2027 | Research Papers | Mandatory Abstract submission",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_end": {
+                "date_text": "Fri 10 September 2027",
+                "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_start": {
+                "date_text": "Tue 7",
+                "evidence": "Tue 7 - Fri 10 September 2027 Singapore",
+                "time_text": null,
+                "tz_text": null
+              },
+              "notification": {
+                "date_text": "Thu 17 Jun 2027",
+                "evidence": "Thu 17 Jun 2027 | Research Papers | Final Notification",
+                "time_text": null,
+                "tz_text": null
+              },
+              "paper": {
+                "date_text": "Mon 11 Jan 2027",
+                "evidence": "Mon 11 Jan 2027 | Research Papers | Full paper submission",
+                "time_text": null,
+                "tz_text": null
+              }
+            }
+          }
+        ],
+        "page_is_for_year": 2027,
+        "place_text": "Singapore"
+      }
+    },
     "12151bd08885b796b5783bc2cebedcfd447237ed65e426fb289441b748d8ab77": {
       "created_at": "2026-12-17T04:43:26.464116+00:00",
       "result": {
@@ -10993,6 +11840,35 @@
         "place_text": "Richmond, Virginia, United States"
       }
     },
+    "6ba3fc83fa162b33bcea8229317ecc7bf30acd903e66c9545eb6453bfaea7bc7": {
+      "created_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": {
+        "cycles": [
+          {
+            "cycle_label": null,
+            "fields": {
+              "abstract": null,
+              "conference_end": {
+                "date_text": "Fri 22 October 2027",
+                "evidence": "Mon 18 - Fri 22 October 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_start": {
+                "date_text": "Mon 18 October 2027",
+                "evidence": "Mon 18 - Fri 22 October 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "notification": null,
+              "paper": null
+            }
+          }
+        ],
+        "page_is_for_year": 2027,
+        "place_text": "Athens, Greece"
+      }
+    },
     "6ea64bb1d2b6a92c9df9417390935c188cf02b0f67f24da2b2b8415fffe30eb4": {
       "created_at": "2026-12-17T13:12:45.802379+00:00",
       "result": {
@@ -11299,6 +12175,50 @@
         "place_text": "Dublin, Ireland"
       }
     },
+    "81800cc5f3567d9caf7bea342192344296dc0f4448172152836c0e062381ceda": {
+      "created_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": {
+        "cycles": [
+          {
+            "cycle_label": null,
+            "fields": {
+              "abstract": {
+                "date_text": "Thu 4 Mar 2027",
+                "evidence": "Thu 4 Mar 2027 | Research Papers | Abstract submission",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_end": {
+                "date_text": "Thu 28 October 2027",
+                "evidence": "Sun 24 - Thu 28 October 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_start": {
+                "date_text": "Sun 24 October 2027",
+                "evidence": "Sun 24 - Thu 28 October 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "notification": {
+                "date_text": "Thu 10 Jun 2027",
+                "evidence": "Thu 10 Jun 2027 | Research Papers | Initial notification",
+                "time_text": null,
+                "tz_text": null
+              },
+              "paper": {
+                "date_text": "Wed 10 Mar 2027",
+                "evidence": "Wed 10 Mar 2027 | Research Papers | Paper submission",
+                "time_text": null,
+                "tz_text": null
+              }
+            }
+          }
+        ],
+        "page_is_for_year": 2027,
+        "place_text": "El Paso, Texas, United States"
+      }
+    },
     "82bae47cfbb19179297acc1350196a34bcb8dcef88b4c16ad17ba7e5450318b0": {
       "created_at": "2026-12-17T13:12:45.802379+00:00",
       "result": {
@@ -11448,6 +12368,35 @@
         ],
         "page_is_for_year": 2026,
         "place_text": "München, Germany"
+      }
+    },
+    "85eb9eb2e647b28ae748e64b8cdd3da7dbbfca8b6783d14addc38d113fab5681": {
+      "created_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": {
+        "cycles": [
+          {
+            "cycle_label": null,
+            "fields": {
+              "abstract": null,
+              "conference_end": {
+                "date_text": "1 May 2027",
+                "evidence": "Sun 25 April - Sat 1 May 2027 Dublin, Ireland",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_start": {
+                "date_text": "25 April 2027",
+                "evidence": "Sun 25 April - Sat 1 May 2027 Dublin, Ireland",
+                "time_text": null,
+                "tz_text": null
+              },
+              "notification": null,
+              "paper": null
+            }
+          }
+        ],
+        "page_is_for_year": 2027,
+        "place_text": "Dublin, Ireland"
       }
     },
     "8b58dc6e516cf2070ad22a58a4ffa8bf1d75a813b71fd9f93750d796291c2741": {
@@ -11726,6 +12675,45 @@
         "place_text": null
       }
     },
+    "a31725d49096d6ba072b18907b553004d16dd12730d3fdb5290f216a5b84ed26": {
+      "created_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": {
+        "cycles": [
+          {
+            "cycle_label": null,
+            "fields": {
+              "abstract": null,
+              "conference_end": {
+                "date_text": "Fri 16 July 2027",
+                "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_start": {
+                "date_text": "Mon 12 July 2027",
+                "evidence": "Mon 12 - Fri 16 July 2027 Shenzhen, China",
+                "time_text": null,
+                "tz_text": null
+              },
+              "notification": {
+                "date_text": "Wed 31 Mar 2027",
+                "evidence": "Wed 31 Mar 2027 | Research Papers | Final notification",
+                "time_text": null,
+                "tz_text": null
+              },
+              "paper": {
+                "date_text": "Fri 2 Oct 2026",
+                "evidence": "Fri 2 Oct 2026 | Research Papers | Full paper submission",
+                "time_text": null,
+                "tz_text": null
+              }
+            }
+          }
+        ],
+        "page_is_for_year": 2027,
+        "place_text": "Shenzhen, China"
+      }
+    },
     "a7a595834b18422d4922260fc0526f74a62858107711d79cdaf481ed31507540": {
       "created_at": "2026-12-17T05:05:59.803356+00:00",
       "result": {
@@ -11838,6 +12826,35 @@
         "place_text": "Taipa, Macao SAR China"
       }
     },
+    "b05e83a7298e4e8d27abe357f0dfb8bcf3d3040b0d529ebae99d961a3be0fcac": {
+      "created_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": {
+        "cycles": [
+          {
+            "cycle_label": null,
+            "fields": {
+              "abstract": null,
+              "conference_end": {
+                "date_text": "Fri 8 October",
+                "evidence": "Mon 4 - Fri 8 October 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_start": {
+                "date_text": "Mon 4 October",
+                "evidence": "Mon 4 - Fri 8 October 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "notification": null,
+              "paper": null
+            }
+          }
+        ],
+        "page_is_for_year": 2027,
+        "place_text": "Torino, Italy"
+      }
+    },
     "b1f53e36bc212682da451045340ea6bb207a8f50d1f8bf7736fd1e4b72153456": {
       "created_at": "2026-12-17T04:53:19.866286+00:00",
       "result": {
@@ -11877,6 +12894,45 @@
         "place_text": "Hong Kong SAR"
       }
     },
+    "b6ba10275f717e3c77b303f571aaa9703b5bcafee7d93c5eeb480bc139335efc": {
+      "created_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": {
+        "cycles": [
+          {
+            "cycle_label": null,
+            "fields": {
+              "abstract": null,
+              "conference_end": {
+                "date_text": "Fri 21 May 2027",
+                "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_start": {
+                "date_text": "Mon 17 May 2027",
+                "evidence": "Mon 17 - Fri 21 May 2027 San Sebastian, Spain",
+                "time_text": null,
+                "tz_text": null
+              },
+              "notification": {
+                "date_text": "Sat 20 Feb 2027",
+                "evidence": "Sat 20 Feb 2027 | Research Papers | Final Notification",
+                "time_text": null,
+                "tz_text": null
+              },
+              "paper": {
+                "date_text": "Mon 2 Nov 2026",
+                "evidence": "Mon 2 Nov 2026 | Research Papers | Submission Deadline",
+                "time_text": null,
+                "tz_text": null
+              }
+            }
+          }
+        ],
+        "page_is_for_year": 2027,
+        "place_text": "San Sebastian, Spain"
+      }
+    },
     "b98e19948f3bc4d37ccf6fe8dd9584399bf84253a5444789a1519531e2252b80": {
       "created_at": "2026-12-17T04:53:19.866286+00:00",
       "result": {
@@ -11904,6 +12960,50 @@
         ],
         "page_is_for_year": 2027,
         "place_text": "Kunming, China"
+      }
+    },
+    "ba90836aee6bfc7270e8cd60d50ff4ad2e38c9da50762d117d25d4a9fe01f1a8": {
+      "created_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": {
+        "cycles": [
+          {
+            "cycle_label": null,
+            "fields": {
+              "abstract": {
+                "date_text": "Fri 9 Apr 2027",
+                "evidence": "Fri 9 Apr 2027 | Research Track | Abstract Submission Deadline",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_end": {
+                "date_text": "Fri 22 October 2027",
+                "evidence": "Tue 19 - Fri 22 October 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_start": {
+                "date_text": "Tue 19 October 2027",
+                "evidence": "Tue 19 - Fri 22 October 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "notification": {
+                "date_text": "Fri 9 Jul 2027",
+                "evidence": "Fri 9 Jul 2027 | Research Track | Notification to Authors",
+                "time_text": null,
+                "tz_text": null
+              },
+              "paper": {
+                "date_text": "Fri 16 Apr 2027",
+                "evidence": "Fri 16 Apr 2027 | Research Track | Paper Submission Deadline",
+                "time_text": null,
+                "tz_text": null
+              }
+            }
+          }
+        ],
+        "page_is_for_year": 2027,
+        "place_text": "Taipa, Macao SAR China"
       }
     },
     "bb8b5e5c9b91ee14ad9d9bae547371a505eeb6907af3586f09676cd50372c2d2": {
@@ -12035,6 +13135,45 @@
         ],
         "page_is_for_year": 2027,
         "place_text": "Athens, Greece"
+      }
+    },
+    "cb2d37f9dd8f62684b82b2e2a2cd245d024ab0fbfff0ef42dc8e39eed7af5380": {
+      "created_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": {
+        "cycles": [
+          {
+            "cycle_label": null,
+            "fields": {
+              "abstract": null,
+              "conference_end": {
+                "date_text": "Sat 16 January 2027",
+                "evidence": "Sun 10 - Sat 16 January 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_start": {
+                "date_text": "Sun 10 January 2027",
+                "evidence": "Sun 10 - Sat 16 January 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "notification": {
+                "date_text": "Mon 5 Oct 2026",
+                "evidence": "Mon 5 Oct 2026 | POPL | Author notification",
+                "time_text": null,
+                "tz_text": null
+              },
+              "paper": {
+                "date_text": "Thu 9 Jul 2026",
+                "evidence": "Thu 9 Jul 2026 | POPL | Paper submission deadline",
+                "time_text": null,
+                "tz_text": null
+              }
+            }
+          }
+        ],
+        "page_is_for_year": 2027,
+        "place_text": "Mexico City, Mexico"
       }
     },
     "cc5bfd4fdec1ede79c1609aaf031b932f8f3084dbf7d9e671da9d8b3f82d78ba": {
@@ -12397,6 +13536,50 @@
         "place_text": "Mexico City, Mexico"
       }
     },
+    "ed632c0437c9a68483ddd9589eec3355f80e5f2aab355b1da67f1c26a6b00579": {
+      "created_at": "2026-12-18T02:34:45.858595+00:00",
+      "result": {
+        "cycles": [
+          {
+            "cycle_label": null,
+            "fields": {
+              "abstract": {
+                "date_text": "Mon 21 Sep 2026",
+                "evidence": "Mon 21 Sep 2026 | Research Track | Abstract submission (mandatory)",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_end": {
+                "date_text": "Fri 12 March 2027",
+                "evidence": "Tue 9 - Fri 12 March 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "conference_start": {
+                "date_text": "Tue 9",
+                "evidence": "Tue 9 - Fri 12 March 2027",
+                "time_text": null,
+                "tz_text": null
+              },
+              "notification": {
+                "date_text": "Tue 1 Dec 2026",
+                "evidence": "Tue 1 Dec 2026 | Research Track | Notification",
+                "time_text": null,
+                "tz_text": null
+              },
+              "paper": {
+                "date_text": "Fri 25 Sep 2026",
+                "evidence": "Fri 25 Sep 2026 | Research Track | Paper submission",
+                "time_text": null,
+                "tz_text": null
+              }
+            }
+          }
+        ],
+        "page_is_for_year": 2027,
+        "place_text": "Richmond, Virginia, United States"
+      }
+    },
     "ed97d8537e18c38e7423b2cba228b2fe4bb1b510332f5e2ad2b3d9e0e2efa55a": {
       "created_at": "2026-12-17T04:43:26.464116+00:00",
       "result": {
@@ -12729,17 +13912,17 @@
       "prev_hash": "91467d7096bdb302d58af6a4bc8bd7332f332b5379f918418121bc3ace937673"
     },
     "https://conf.researchr.org/dates/POPL-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c",
+      "content_hash": "35ea47bc08b8ee8739b31b7fe5afba57e2a16482f9ff40b0bd5d101caf780807",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/POPL-2027",
       "key": "8b29d9414113",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "82b4a469957a1de943dd63166e30a982704f2677fceac7b3635f17d9c00d33e5"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "388a2f5cc83021d6d28118f41bf95a6aca5e5b348501591903d712430d5cc78c"
     },
     "https://conf.researchr.org/dates/POPL-2028": {
       "changed_at": null,
@@ -12786,7 +13969,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "bf2b7f30591a",
       "last_status": "not_published",
@@ -12820,17 +14003,17 @@
       "prev_hash": "724453aedc8f00b2b8ad8fd009f7fe48bcfc3faf42c2973f5cf14e387a2a0e13"
     },
     "https://conf.researchr.org/dates/ase-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206",
+      "content_hash": "bc888de0202d88b4809e809c4aa6124d6ba32296535ab90e6a0c05f4cae520a0",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/ase-2027",
       "key": "8c564d6fd76f",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "75832e526545eb69474d5fb7eec2d9ddc646ca712a9fd23dccbd319cbf0e54e5"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "3e608f047dd753bfe261138262e859dd100aa7128a2f33d96347bfb79528f206"
     },
     "https://conf.researchr.org/dates/ase-2028": {
       "changed_at": null,
@@ -12859,17 +14042,17 @@
       "prev_hash": "e7b6602fbe57dcefbb08109a262354a49119a9959c524025e9809734d74aff28"
     },
     "https://conf.researchr.org/dates/ease-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60",
+      "content_hash": "d0756bb36390f9e84ce468bcd332bb63bbd7c7b0a436d69f5070a2e7ac3d59be",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/ease-2027",
       "key": "4aafeccda4bd",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "970882be102d26ce9e8edfb2f5992c020fa0cf0b1d7cd599663cd9e991f5e325"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "bf80ac2ec8b9eb2504fd64969bd4497dd07da92dd39d404492bf57e617c2bd60"
     },
     "https://conf.researchr.org/dates/ease-2028": {
       "changed_at": null,
@@ -12898,17 +14081,17 @@
       "prev_hash": "1c06747254585f9e8c7d0dd63352a31d5f0f4e932a59bd1556840d6bfa88a4d0"
     },
     "https://conf.researchr.org/dates/eseiw-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202",
+      "content_hash": "33ddc99284f5e1ddaee95ab9d37aa7e7b7836d075bcbea248bd6ac5b58ca120c",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/eseiw-2027",
       "key": "dc2d5635abbe",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "a10f31c35c444c3fc60f76aa6fa01def5a49cbb52ce6afd486ce78fcb8351440"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "2cdb89825bb486d7dbe6be8132f05728b09e7e6fd0d585391394c0ab74600202"
     },
     "https://conf.researchr.org/dates/eseiw-2028": {
       "changed_at": null,
@@ -12937,17 +14120,17 @@
       "prev_hash": "9c1064a1bd33a62d28d5b02e587cf67349e190b837cb5e197dec490c84be26ef"
     },
     "https://conf.researchr.org/dates/fm-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "d78cc4f46dae0b7ee9ca9f09ddce73f6500a99a5994b04ffc004ca13b424913e",
+      "content_hash": "c1437fa239ed69ef61682ddf7ee7a27a453c668987e7430d07c5549671017c89",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/fm-2027",
       "key": "dc7ae5d4e6a4",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "c21ef9e5eb9e04f830b7f35a7e2e372257664c040122351abcc167d53f98da9b"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "d78cc4f46dae0b7ee9ca9f09ddce73f6500a99a5994b04ffc004ca13b424913e"
     },
     "https://conf.researchr.org/dates/fm-2028": {
       "changed_at": null,
@@ -12976,17 +14159,17 @@
       "prev_hash": "5f2f90a60c88a9837e3416e544463a0d9ad426cf7437ebc05c257567e108e0cf"
     },
     "https://conf.researchr.org/dates/fse-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5",
+      "content_hash": "4a87c29280bbc3a48f25447e8e7ba59e8fcb2bf71bfcea1b2233ba724f242150",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/fse-2027",
       "key": "458d312a34c2",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "9b06801813bca36af85366ff283543c39d76546663439ad1af8275f99d345c39"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "35a430d1f9a78c814340f93f79c46579b35f245d7963a328615cdd63c911cdc5"
     },
     "https://conf.researchr.org/dates/fse-2028": {
       "changed_at": "2026-12-17T04:43:26.464116+00:00",
@@ -13015,17 +14198,17 @@
       "prev_hash": null
     },
     "https://conf.researchr.org/dates/icse-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "f2d0771945ec1aa37305eb65f662cce6674a1bf62c9748f0d07d32571e125ef6",
+      "content_hash": "bcd6ea790ff5d759a0f2c462a4a89b36827cecef788a46fb27a36ad5b2bc52bb",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/icse-2027",
       "key": "d792962eee08",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "1301f2d1ec807745b6dc164de3cc761939e4e89892a0e1c0a540214353ff56b1"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "f2d0771945ec1aa37305eb65f662cce6674a1bf62c9748f0d07d32571e125ef6"
     },
     "https://conf.researchr.org/dates/icse-2028": {
       "changed_at": "2026-12-17T04:43:26.464116+00:00",
@@ -13054,17 +14237,17 @@
       "prev_hash": "627c045dd5f7564ac73ffe9a57760bbd116e6166c91d8efbd4cb73650e301a19"
     },
     "https://conf.researchr.org/dates/icst-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6",
+      "content_hash": "2952a567202f702ef4d45f3cdee9c65e308653ce7fae40b986a6301e0caa6897",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/icst-2027",
       "key": "3d16e102f05c",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "79fb89c4df9642101c43060cd031599bd7dfebf4ea00c3998d8883fa820aa5c2"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "95f00551a259d4a5645c366e2698f758dac05bb009f1b2861469fb72d8aa8cf6"
     },
     "https://conf.researchr.org/dates/icst-2028": {
       "changed_at": null,
@@ -13085,7 +14268,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "2f6a0addf31d",
       "last_status": "not_published",
@@ -13093,17 +14276,17 @@
       "prev_hash": null
     },
     "https://conf.researchr.org/dates/issre-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c",
+      "content_hash": "746a6b53c65be0ad62676884644147e2613f738c22c1be215a0ca1a98d9f807f",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/issre-2027",
       "key": "91839e96c3d2",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "94d7407ea17994e71394a2c2d7dcdfbd19947467440589184bed7cd2428afcb4"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "9675495ee77ea88afdacda87d57743c43c5320bef2fb6ee918d9c4029611424c"
     },
     "https://conf.researchr.org/dates/issre-2028": {
       "changed_at": null,
@@ -13132,17 +14315,17 @@
       "prev_hash": "1390f780116e9c7e7ec199b32b0cf12696eca59880298c394fe7b4689aa9c54d"
     },
     "https://conf.researchr.org/dates/issta-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e",
+      "content_hash": "2a98e823223bc97028fe3fa813ee07cc90ec66e376bba57389fb1a7b5dd82402",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/issta-2027",
       "key": "778ab29580be",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "1db8c358d6fc0ab0e4c3e89a629d0973fe2a5b90d1d1a07615dbfc225a6187ec"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "60807da13cb48a8e62386f32d7980f134478565da0e20d3621f26e5cebc3668e"
     },
     "https://conf.researchr.org/dates/issta-2028": {
       "changed_at": null,
@@ -13171,17 +14354,17 @@
       "prev_hash": "a99d142eb1b074ad050b14ef46d4c34819fa04b17861dc086000942fc6d5f011"
     },
     "https://conf.researchr.org/dates/models-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c",
+      "content_hash": "4fb1c5152c087d98d6a81a996abd5a9e8a00cbf7cfe74dfe495be48c94566113",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/models-2027",
       "key": "2dddcb7a3f78",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "b1d929add8872f6e5b44325729dcd333e94de34d54754832edf26e2f76a16248"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "5e1428f69f5557db06fee16c30df3dc065d84da19322ee56953a69e0524aa48c"
     },
     "https://conf.researchr.org/dates/models-2028": {
       "changed_at": null,
@@ -13210,17 +14393,17 @@
       "prev_hash": "4358781d36fe7743c4f6d134e694e155e6170d791c10952f57ede9b88004170a"
     },
     "https://conf.researchr.org/dates/saner-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31",
+      "content_hash": "963ae945cb13c947831d880cb2ef196ab75e158ab6aff5eafd8f16736999e9b4",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/dates/saner-2027",
       "key": "e9278b970ca6",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "865efb331b5f9cae0bc6075aac20436fc8b6b581db576ac545303bbfe30a2415"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "d0512a3f4287d93667aac96cd8e6407e3530f9fd821bedb50e89819b5485ad31"
     },
     "https://conf.researchr.org/dates/saner-2028": {
       "changed_at": null,
@@ -13236,17 +14419,17 @@
       "prev_hash": null
     },
     "https://conf.researchr.org/home/POPL-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "ab338d74b99ac7e90fa5848bbe6e96744dd23f29984bff7bf7cd0369d549fdd8",
+      "content_hash": "d2ededd98ae3e8d971b20dde63183922f97501982bb57ffad0a9c581d5b3d772",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/POPL-2027",
       "key": "c4c27832c685",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "5bf4eed6786bc32bb35f80eb222f3f82b283370792d31d64d301718f364922e3"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "ab338d74b99ac7e90fa5848bbe6e96744dd23f29984bff7bf7cd0369d549fdd8"
     },
     "https://conf.researchr.org/home/apsec-2027": {
       "changed_at": null,
@@ -13254,7 +14437,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "d89454572b7f",
       "last_status": "not_published",
@@ -13262,95 +14445,95 @@
       "prev_hash": null
     },
     "https://conf.researchr.org/home/ase-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "bc9807d7e330401e1aa6a213b875df183f5f579edd4e92b7264f282d6207e0d0",
+      "content_hash": "63c219a3c1286bf80f0fe32fbae10ae5e403dc0e89f7f1cb48ec4b0d5f2e6f95",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/ase-2027",
       "key": "77c304315684",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "b5e0818b285668ad5a8f7c0fa10bf736672505b99b3298ed96ef4eb7f3faa548"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "bc9807d7e330401e1aa6a213b875df183f5f579edd4e92b7264f282d6207e0d0"
     },
     "https://conf.researchr.org/home/ease-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "724b72a75d3729b60aa1916e1fe3e11a6696ecf51236a4f328ad07db22487ff2",
+      "content_hash": "ba4f4947d87e3ddd11928c71ecc1efc93f216771c51e2509af71308aebe23d40",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/ease-2027",
       "key": "46a920b51d4b",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "bca79cb336e3616a3cc38675f9ade32219b0142d8309a4b6dbadbc6a3390616f"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "724b72a75d3729b60aa1916e1fe3e11a6696ecf51236a4f328ad07db22487ff2"
     },
     "https://conf.researchr.org/home/eseiw-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "effeef53fdc2377042f2a353dd1bfc3f44ddffd5fdd5f77ba3a366e670fdd042",
+      "content_hash": "94c81312de96a20857fc1f12f7dce886272c57885ba9dd8ba512c2d68214097f",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/eseiw-2027",
       "key": "f683a02637ec",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "ec1d784f73f8e361356cf755b62ce0bd9aec69ec19db5630b82e20729c78ec5d"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "effeef53fdc2377042f2a353dd1bfc3f44ddffd5fdd5f77ba3a366e670fdd042"
     },
     "https://conf.researchr.org/home/fm-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "7393ce6eedd854ae6e6b528f2416ccd14eadb65bd71103373cef0464f820596e",
+      "content_hash": "194ddd5e6ac5cb94e9f803b908ea2b6bd436d20fd4c8f6460a29aaf8cca8d6c5",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/fm-2027",
       "key": "e498eb2d7f63",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "178cace5f719b7e8567349c0734d57943f21aa8c1aa67a5432ffbecd20855487"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "7393ce6eedd854ae6e6b528f2416ccd14eadb65bd71103373cef0464f820596e"
     },
     "https://conf.researchr.org/home/fse-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "6169274f7940bd8e112f830a592f52541b21cc51c9972607f6961c6b100bac8e",
+      "content_hash": "8cafc8356d0434c13fd15279d0beef913082165185ebee6a55c49d3ea85fe599",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/fse-2027",
       "key": "a4d8c49be521",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "dbaae724f9533120ed55b6cdb0eeaae5779e2213888d3eff7c2f6a2ba2ae86c8"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "6169274f7940bd8e112f830a592f52541b21cc51c9972607f6961c6b100bac8e"
     },
     "https://conf.researchr.org/home/icse-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "627da56c4628d196b2933daa0d5e61bd0acbb155bb27fddd968da01db261d9d4",
+      "content_hash": "66d01670c22a76e8d97723414b512326e15839204ba1776e64572455eedf2462",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/icse-2027",
       "key": "4bee83a1d17a",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "7fa319a63b907dc7bc0412913712a8c4ccd0ec12af2adf2c37baaebf92b5fd38"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "627da56c4628d196b2933daa0d5e61bd0acbb155bb27fddd968da01db261d9d4"
     },
     "https://conf.researchr.org/home/icst-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "cc9a2970922d5b6d2458115e97e32b19ac1e6c08e5ce1db4725d3a0194e0432c",
+      "content_hash": "6e777c88a2da9331acc4737adb093eaf159b97fdd5f55a001e3b2a04ce8251d7",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/icst-2027",
       "key": "a036bfd1fb0e",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "aede1cd5d719914e8c7ded194ce11dbfb6beffd504933ac2a1adfaf9a47c2928"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "cc9a2970922d5b6d2458115e97e32b19ac1e6c08e5ce1db4725d3a0194e0432c"
     },
     "https://conf.researchr.org/home/issre-2026": {
       "changed_at": null,
@@ -13358,7 +14541,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "4f8aafb4d86f",
       "last_status": "not_published",
@@ -13366,56 +14549,56 @@
       "prev_hash": null
     },
     "https://conf.researchr.org/home/issre-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "16cd7e926b26b7bce314596789c574327329f9766d31335924b117ba3ac3e85d",
+      "content_hash": "b06bdd5784a5d2ea8fc270a7d0ead854143d1e0388312e3bb7c38c9e67444b5d",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/issre-2027",
       "key": "362831b9def4",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "f3ccb25dde4f403322c24cd6a3eb9b024eb9f330db46343c92cb4828c7912011"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "16cd7e926b26b7bce314596789c574327329f9766d31335924b117ba3ac3e85d"
     },
     "https://conf.researchr.org/home/issta-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "bf60ae65c6794d4c7d99481f15a4e2ae24c56ace9f5e20b87ae86b19b2995807",
+      "content_hash": "54b5bf3a226bab470c9a805d6d22d460c50fbb0b553ef0f4194a13c3e8ff06d2",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/issta-2027",
       "key": "40c9230862e3",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "c8d33ec09d28902332b57c05dfb6ec2db49b1d3dc9ca44a99526339048af7506"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "bf60ae65c6794d4c7d99481f15a4e2ae24c56ace9f5e20b87ae86b19b2995807"
     },
     "https://conf.researchr.org/home/models-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "ea6d47aa9ae0ff435d5ab5b77b2a836f68f7d9aec612afbcb0d53a96d3e71817",
+      "content_hash": "3dce8f7458853c5901a8720d0ebaff210f794037b1c15e4b4e62f69960443833",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/models-2027",
       "key": "aff4c34a2ce4",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "a9e9af38b9f41ffbad2916b789c8c6b28c3edf573930a24f0ccfd8d5ba918462"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "ea6d47aa9ae0ff435d5ab5b77b2a836f68f7d9aec612afbcb0d53a96d3e71817"
     },
     "https://conf.researchr.org/home/saner-2027": {
-      "changed_at": "2026-12-17T22:04:44.351991+00:00",
+      "changed_at": "2026-12-18T02:34:45.858595+00:00",
       "consecutive_failures": 0,
       "consecutive_transient": 0,
-      "content_hash": "6b89c33f7573993397439f67f00cd60c557d1e2ae709c972fb8d89c764d82956",
+      "content_hash": "0073d9b26149ffd761f4593ff7ea92ec6df26ab71fabf09481614af33c8c8097",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conf.researchr.org/home/saner-2027",
       "key": "2ba48fc2f1dc",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
-      "prev_hash": "57954e2dd9c274df2eed95bd216598dbd0778a8c9a291131c9395b9476e8baeb"
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
+      "prev_hash": "6b89c33f7573993397439f67f00cd60c557d1e2ae709c972fb8d89c764d82956"
     },
     "https://conf.researchr.org/track/aplas-atva-2026/atva-2026": {
       "changed_at": "2026-12-17T04:43:26.464116+00:00",
@@ -13462,11 +14645,11 @@
       "consecutive_transient": 0,
       "content_hash": "10453d893bdedaaef76dfe10de0d2161d90cfb2c8d8da58b98bc466e182fc999",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conferences.i-cav.org/2027/",
       "key": "c96db90d1fea",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://conferences.i-cav.org/2027/cfp/": {
@@ -13475,11 +14658,11 @@
       "consecutive_transient": 0,
       "content_hash": "45c4ceed2b4c6e3d7f7a7eb594124a6b3331327d5ff49e3e120c463efeb6a6e1",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://conferences.i-cav.org/2027/cfp/",
       "key": "59436ad330b0",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://conferences.i-cav.org/2028/": {
@@ -13579,11 +14762,11 @@
       "consecutive_transient": 0,
       "content_hash": "fab6ff359f3828f36b7e3a1a6c3bcf500b80306df26cfb0fd6219b2fbdb8bfea",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://dsa27.techconf.org/",
       "key": "51791708a358",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://dsa27.techconf.org/call-for-papers/": {
@@ -13592,7 +14775,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "cad26056cd4a",
       "last_status": "not_published",
@@ -13605,7 +14788,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "61c41c1e25ed",
       "last_status": "not_published",
@@ -13618,7 +14801,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "ef542af74dda",
       "last_status": "not_published",
@@ -13631,7 +14814,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "33a874c2e278",
       "last_status": "not_published",
@@ -13774,11 +14957,11 @@
       "consecutive_transient": 0,
       "content_hash": "07d7df9544f4a78b9c805144237d96e0b364f70c685c19f4bcfad05a620a4407",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://dsd-seaa.com/seaa2027/",
       "key": "7ff97ecd8123",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": "96ba77a8c82c9165b5f50d856daf092d45caf3b60245a0a07f921002544d310e"
     },
     "https://dsd-seaa.com/seaa2027/call-for-papers/": {
@@ -13787,7 +14970,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "bfb16b266b9b",
       "last_status": "not_published",
@@ -13800,7 +14983,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://dsd-seaa.com/wp-content/uploads/2023/11/CFP.webp",
       "key": "f48ed736afd8",
       "last_status": "not_published",
@@ -13813,7 +14996,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "d86204159dda",
       "last_status": "not_published",
@@ -13826,11 +15009,11 @@
       "consecutive_transient": 0,
       "content_hash": "393ba9bcdf640a1ef2e6ef8543509440c2ac8dee44352ce2f07c92673b7a594e",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://dsd-seaa.com/important-dates/",
       "key": "98dc8debe626",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://dsd-seaa.com/seaa2028/": {
@@ -13904,11 +15087,11 @@
       "consecutive_transient": 0,
       "content_hash": "cee61b8eba5b9c4e987bf147b2173a9715471256441ac964cb91c83e5fd82480",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://dsn2027-berlin.github.io/",
       "key": "27a0de8d9c09",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://edcc2027.idi.ntnu.no/": {
@@ -13917,11 +15100,11 @@
       "consecutive_transient": 0,
       "content_hash": "7a9e3a76dec8e8b43171ff5dc7d695d6aa97e084cd654e82448cad11f472bd73",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://edcc2027.idi.ntnu.no/",
       "key": "d3b5cb69e2bf",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://edcc2027.idi.ntnu.no/call-for-papers/": {
@@ -13930,11 +15113,11 @@
       "consecutive_transient": 0,
       "content_hash": "ca5c1721f81d4fe57b13cb34bb712fe24dfa72687823f254a918897f08af514e",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://edcc2027.idi.ntnu.no/call-for-papers/",
       "key": "1527b4aea0b2",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://etaps.org/2026/cfp": {
@@ -13956,11 +15139,11 @@
       "consecutive_transient": 0,
       "content_hash": "40c712e365babe9fdb112513af58747473dcbedc4dc06dbc3d4ec1454d74e2c1",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://etaps.org/2027/cfp/",
       "key": "efd070687a9f",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://etaps.org/2027/conferences/tacas/": {
@@ -13969,11 +15152,11 @@
       "consecutive_transient": 0,
       "content_hash": "4882c4849e3d0f8725a6dcc426826b7b68cb1d08da7efd41cab47fce2f40fe0a",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://etaps.org/2027/conferences/tacas/",
       "key": "31234206e398",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://etaps.org/2028/cfp": {
@@ -14073,7 +15256,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "4d1fece1de3e",
       "last_status": "not_published",
@@ -14086,7 +15269,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "9f3504fc236d",
       "last_status": "not_published",
@@ -14099,7 +15282,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "dc66bb558cd8",
       "last_status": "not_published",
@@ -14112,7 +15295,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "d564f1e4bab2",
       "last_status": "not_published",
@@ -14125,7 +15308,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "f6bb2f91ff38",
       "last_status": "not_published",
@@ -14333,11 +15516,11 @@
       "consecutive_transient": 0,
       "content_hash": "1b55d409676e60a04d18b5613ebf618df279c1d8d2bb3a3d8ecd4712ecb68147",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://isssr27.techconf.org/",
       "key": "3ae54742ca6d",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://isssr27.techconf.org/call-for-papers/": {
@@ -14346,7 +15529,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "4aaa216d2a6b",
       "last_status": "not_published",
@@ -14359,7 +15542,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "70cc52b195c3",
       "last_status": "not_published",
@@ -14372,7 +15555,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "4aacae4fb65f",
       "last_status": "not_published",
@@ -14385,7 +15568,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": null,
       "key": "742c9fae9e47",
       "last_status": "not_published",
@@ -14476,11 +15659,11 @@
       "consecutive_transient": 0,
       "content_hash": "40662910c238b4745a7f85f324480b75ebf39a4fa872e32390072950236eb26c",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://prdc-symposium.org/2027/",
       "key": "f04159a49ad3",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://prdc-symposium.org/2027/call-for-papers/": {
@@ -14489,11 +15672,11 @@
       "consecutive_transient": 0,
       "content_hash": "40662910c238b4745a7f85f324480b75ebf39a4fa872e32390072950236eb26c",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://prdc-symposium.org/2027/call-for-papers/",
       "key": "4332d67c4ac1",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://prdc-symposium.org/2027/cfp/": {
@@ -14502,11 +15685,11 @@
       "consecutive_transient": 0,
       "content_hash": "40662910c238b4745a7f85f324480b75ebf39a4fa872e32390072950236eb26c",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://prdc-symposium.org/2027/cfp/",
       "key": "97e463ffb5e9",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://prdc-symposium.org/2027/dates/": {
@@ -14515,11 +15698,11 @@
       "consecutive_transient": 0,
       "content_hash": "40662910c238b4745a7f85f324480b75ebf39a4fa872e32390072950236eb26c",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://prdc-symposium.org/2027/dates/",
       "key": "8a693615268c",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://prdc-symposium.org/2027/important-dates/": {
@@ -14528,11 +15711,11 @@
       "consecutive_transient": 0,
       "content_hash": "40662910c238b4745a7f85f324480b75ebf39a4fa872e32390072950236eb26c",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://prdc-symposium.org/2027/important-dates/",
       "key": "a33cc55fd6e4",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://prdc-symposium.org/2028/": {
@@ -14632,11 +15815,11 @@
       "consecutive_transient": 0,
       "content_hash": "76c46d1ab09bcb78dae05b8888d4d47f4fa7f10e0ebc127c42fc9e1d3d96ffa7",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://qrs27.techconf.org/",
       "key": "00390aef5e16",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://qrs27.techconf.org/submission": {
@@ -14645,11 +15828,11 @@
       "consecutive_transient": 0,
       "content_hash": "ce02df024d56d8d10f6680ab53b55176e19f92f2161966233e98dacdc594a5fa",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://qrs27.techconf.org/submission",
       "key": "a94c791e357d",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": null
     },
     "https://qrs28.techconf.org/": {
@@ -14684,11 +15867,11 @@
       "consecutive_transient": 0,
       "content_hash": "59e2410b11bf9cf36ea46993711a31941e16bc92201271df4611543e378b615e",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-17T22:04:44.351991+00:00",
+      "fetched_at": "2026-12-18T02:34:45.858595+00:00",
       "final_url": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
       "key": "e666eeaa1162",
       "last_status": "ok",
-      "last_success_at": "2026-12-17T22:04:44.351991+00:00",
+      "last_success_at": "2026-12-18T02:34:45.858595+00:00",
       "prev_hash": "2cb43b35e2eb08744be27f940415987a69cf41fa761e22e938ab72d20fd24d1c"
     }
   },

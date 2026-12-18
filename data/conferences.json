@@ -77,26 +77,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Sheraton Bali Kuta Resort, Bali, Indonesia",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -175,16 +164,11 @@
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Munich, Germany",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -260,7 +244,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -276,26 +260,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "El Paso Convention Center",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -354,6 +327,7 @@
         "validation_warnings": []
       },
       "place": "The Hong Kong University of Science and Technology",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -416,6 +390,7 @@
         "validation_warnings": []
       },
       "place": null,
+      "place_source": null,
       "rankings": {
         "ccf": null,
         "icore": null
@@ -481,7 +456,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -491,6 +466,7 @@
         "validation_warnings": []
       },
       "place": "Amsterdam",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -569,16 +545,11 @@
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Madrid, Spain",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -627,7 +598,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -637,6 +608,7 @@
         "validation_warnings": []
       },
       "place": "Tokyo, Japan",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -703,16 +675,11 @@
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": null,
+      "place_source": null,
       "rankings": {
         "ccf": null,
         "icore": null
@@ -770,6 +737,7 @@
         "validation_warnings": []
       },
       "place": "Xiamen, China",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -817,7 +785,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -827,6 +795,7 @@
         "validation_warnings": []
       },
       "place": "Istanbul, Turkey",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -876,7 +845,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -886,6 +855,7 @@
         "validation_warnings": []
       },
       "place": "Berlin, Germany",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -975,26 +945,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Glasgow, Scotland",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1069,7 +1028,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1084,26 +1043,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Hanoi, Vietnam",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1197,7 +1145,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T13:12:45.802379+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1220,6 +1168,7 @@
         ]
       },
       "place": "Trondheim, Norway",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1311,26 +1260,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Science Congress Center Munich",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1379,7 +1317,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -1388,6 +1326,7 @@
         "validation_warnings": []
       },
       "place": "NH Collection Torino Santo Stefano",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1478,26 +1417,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Hitotsubashi Hall",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1545,7 +1473,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1555,6 +1483,7 @@
         "validation_warnings": []
       },
       "place": "Athens, Greece",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1646,26 +1575,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Montreal, Canada",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1698,11 +1616,11 @@
       "deadlines": {
         "abstract": null,
         "notification": {
-          "evidence": "Fri 22 Jan 2027 | Research Papers | Initial notification",
+          "evidence": "Wed 31 Mar 2027 | Research Papers | Final notification",
           "precision": "date",
           "source": "llm",
           "source_url": "https://conf.researchr.org/dates/fse-2027",
-          "value": "2027-01-22"
+          "value": "2027-03-31"
         },
         "paper": {
           "evidence": "Fri 2 Oct 2026 | Research Papers | Full paper submission",
@@ -1725,12 +1643,12 @@
           "conference_dates": 1,
           "country": 1,
           "home": 2,
-          "notification": 2,
+          "notification": 3,
           "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-17T22:04:44.351991+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_changed": "2026-12-18T02:34:45.858595+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1745,12 +1663,6 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "LLM_VALUE",
             "field": "deadlines.notification",
             "level": "warn",
@@ -1759,6 +1671,7 @@
         ]
       },
       "place": "Shenzhen, China",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1805,6 +1718,7 @@
         "validation_warnings": []
       },
       "place": null,
+      "place_source": null,
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1869,6 +1783,7 @@
         "validation_warnings": []
       },
       "place": null,
+      "place_source": null,
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1926,6 +1841,7 @@
         "validation_warnings": []
       },
       "place": "Windsor Convention Center and Hotels",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -1981,7 +1897,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2070,6 +1986,7 @@
         ]
       },
       "place": "The Convention Centre Dublin (CCD)",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2127,6 +2044,7 @@
         "validation_warnings": []
       },
       "place": "Hilton Waikoloa Village",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2205,16 +2123,11 @@
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Daejeon Convention Center (DCC)",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2279,7 +2192,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2293,16 +2206,11 @@
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "San Sebastian, Spain",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2379,7 +2287,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2395,26 +2303,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Galaxy Macau",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2474,6 +2371,7 @@
         "validation_warnings": []
       },
       "place": "Hubei University of Arts and Science in Xiangyang, China",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2522,7 +2420,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2532,6 +2430,7 @@
         "validation_warnings": []
       },
       "place": "Kunming, China",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2610,16 +2509,11 @@
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Oakland, California, United States",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2694,7 +2588,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2710,26 +2604,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Singapore",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2821,26 +2704,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Melia Costa del Sol",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -2916,7 +2788,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2931,26 +2803,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Danubius Hotel Helia",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3042,22 +2903,10 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           },
           {
             "code": "ORDER_VIOLATION",
@@ -3068,6 +2917,7 @@
         ]
       },
       "place": "le Couvent des Jacobins",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3133,7 +2983,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3146,16 +2996,11 @@
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Hilton Mexico City Reforma",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3230,6 +3075,7 @@
         ]
       },
       "place": "Hong Kong SAR",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3267,7 +3113,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3307,6 +3153,7 @@
         ]
       },
       "place": null,
+      "place_source": null,
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3353,6 +3200,7 @@
         "validation_warnings": []
       },
       "place": null,
+      "place_source": null,
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3413,6 +3261,7 @@
         "validation_warnings": []
       },
       "place": "University of Florence, Italy",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3462,7 +3311,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3472,6 +3321,7 @@
         "validation_warnings": []
       },
       "place": "Paris, France",
+      "place_source": "llm",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3562,26 +3412,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "The St. Raphael Resort – 5 *",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3657,7 +3496,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3672,26 +3511,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": "Virginia Commonwealth University",
+      "place_source": "generic",
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3748,6 +3576,7 @@
         "validation_warnings": []
       },
       "place": null,
+      "place_source": null,
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3822,7 +3651,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3836,26 +3665,15 @@
             "message": "時刻を補った"
           },
           {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.abstract",
-            "level": "warn",
-            "message": "TZ を補った"
-          },
-          {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "TZ_ASSUMED",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "TZ を補った"
           }
         ]
       },
       "place": null,
+      "place_source": null,
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3928,6 +3746,7 @@
         ]
       },
       "place": null,
+      "place_source": null,
       "rankings": {
         "ccf": null,
         "icore": null
@@ -3991,7 +3810,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T22:04:44.351991+00:00",
+        "last_checked": "2026-12-18T02:34:45.858595+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4007,6 +3826,7 @@
         ]
       },
       "place": null,
+      "place_source": null,
       "rankings": {
         "ccf": null,
         "icore": null
@@ -4021,6 +3841,6 @@
       "year": 2027
     }
   ],
-  "generated_at": "2026-12-17T22:04:44.351991+00:00",
+  "generated_at": "2026-12-18T02:34:45.858595+00:00",
   "schema_version": 4
 }

@@ -4,10 +4,10 @@ Mon 7 - Fri 11 Jun 2027 Research Track Author Rebuttal Period
 Wed 16 Jun - Fri 2 Jul 2027 Research Track Author Revision Period
 Fri 9 Apr 2027 Research Track Abstract Submission Deadline
 Fri 16 Apr 2027 Research Track Paper Submission Deadline
+Sun 30 May 2027 new RENE Track Paper Submission
 Tue 15 Jun 2027 Research Track Decisions and Early Notification
 Fri 9 Jul 2027 Research Track Notification to Authors
 Tue 20 Jul 2027 Journal First Track Proposal Submission Deadlines
-Tue 10 Aug 2027 Journal First Track Notification Deadline
 All important dates
 ISSRE 2027 Organizing Committee Announced Sat 19 Sep 2026
 Toggle navigation
@@ -17,6 +17,7 @@ Awards
 ISSRE 2027
 Research Track
 Journal First Track
+RENE Track
 ISSRE 2027 Committees
 Organizing Committee
 Track Committees
@@ -45,10 +46,10 @@ Macau, a Special Administrative Region of China, lies on the southern coast near
 Beyond the glitz, Macau offers vibrant streets, a diverse culinary scene, and colorful festivals that reflect its multicultural heritage. Landmarks like the Ruins of St. Paul’s and Senado Square offer glimpses into its storied history. Tourism drives the local economy, with gaming, hospitality, and entertainment at the forefront, providing prosperous livelihoods for residents. In essence, Macau is a captivating blend of old and new—a destination where tradition and modernity coexist in fascinating harmony.
 We look forward to welcoming you to Macau!
 ISSRE 2027 Tracks
-Research Track | Journal First Track
-Important Dates up till Tue 10 Aug 2027
+Research Track | Journal First Track | RENE Track
+Important Dates up till Tue 20 Jul 2027
 Featured News
-x Thu 17 Dec 23:04
+x Fri 18 Dec 03:34
 ISSRE 2027
 contact form
 Tracks
