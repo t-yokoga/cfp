@@ -253,3 +253,19 @@ def test_researchr_home_completes_event_details(project):
         "Example Convention Center", "Sample City", "Japan")
     assert edition["tags"] == ["Testing"]
     assert edition["urls"] == {"home":home, "cfp":dates}
+
+
+def test_deadlines_from_date_cards_with_nested_headings():
+    html = """<h5>Important Dates</h5><ul>
+      <li><h6><time datetime="2027-04-06">April 6, 2027</time></h6><span>Abstract due</span></li>
+      <li><h6><time datetime="2027-04-20">April 20, 2027</time></h6><span>Regular and Short papers due</span></li>
+      <li><h6><time datetime="2027-05-13">May 13, 2027</time></h6><span>Workshop papers due</span></li>
+      <li><h6><time datetime="2027-05-30">May 30, 2027</time></h6><span>Author notification (regular and short papers)</span></li>
+      <li><h6><time datetime="2027-06-13">June 13, 2027</time></h6><span>Author notification (except for regular and short papers)</span></li>
+    </ul>"""
+    text, _ = extract(BeautifulSoup(html, "lxml"))
+    values, warnings = parse(text, series(), 2027, None, URL)
+    assert warnings == []
+    assert values["deadlines.abstract"]["value"] == "2027-04-06T23:59:59-12:00"
+    assert values["deadlines.paper"]["value"] == "2027-04-20T23:59:59-12:00"
+    assert values["deadlines.notification"]["value"] == "2027-05-30"

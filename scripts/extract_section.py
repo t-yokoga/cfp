@@ -27,6 +27,12 @@ def extract(soup):
     for node in soup.find_all(["p","li","div","tr","h1","h2","h3","h4","h5","h6","section","aside","body"]):
         if node.name.startswith("h"):
             dates = bool(re.search("dates|deadlines", clean(node), re.I))
+        # Date cards can put the date in a heading and its label beside it.
+        if node.name == "li" and node.select_one(":scope > :is(h1,h2,h3,h4,h5,h6) time") and node.find("span", recursive=False):
+            priority.append(clean(node))
+            continue
+        if node.find_parent("li") and node.name.startswith("h") and node.find("time"):
+            continue
         if node.find(["p","li","div","tr","section","aside","h1","h2","h3","h4","h5","h6"]):
             continue
         target = priority if dates or node.name == "tr" or node.find_parent("aside") else rest

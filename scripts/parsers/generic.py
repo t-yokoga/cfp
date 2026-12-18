@@ -9,9 +9,9 @@ DATE = re.compile(rf"\b(?:20\d\d-\d\d-\d\d|(?:{MONTH} +\d{{1,2}}|\d{{1,2}} +{MON
 CLOCK = re.compile(r"\b\d{1,2}:\d\d(?::\d\d)?(?: *[ap]m)?\b", re.I)
 TZ = re.compile(r"\b(?:Anywhere on Earth|AoE|(?:UTC|GMT) *[+-]\d{1,2}(?::\d\d)?|UTC|P[SD]?T|E[SD]?T|CES?T|JST)\b", re.I)
 LABELS = {
-    "abstract": r"abstract (registration|submission|deadline)",
+    "abstract": r"abstract (registration|submission|deadline|due)",
     "notification": r"notification|acceptance",
-    "paper": r"(full )?paper submission|submission deadline|paper deadline",
+    "paper": r"(full )?paper submission|submission (deadline|due)|papers? (deadline|due)",
     "conference_dates": r"conference|main event|symposium dates",
 }
 
@@ -60,7 +60,7 @@ def parse(text, series, year, cycle, url):
                          and re.search("deadline|dates|time zone", line, re.I) and TZ.search(line)), None)
     values, warnings, pending = parse_event(lines, series, year, url), [], []
     for line, evidence in reader(lines, series.track_hint, cycle):
-        if re.search("rebuttal|camera.ready|artifact|workshop|poster", line, re.I):
+        if re.search(r"rebuttal|camera.ready|artifact|workshop|poster|industry track|notification \(except for", line, re.I):
             continue
         info = dict(source=source, evidence=evidence[:200], source_url=url)
         field = next((k for k, pattern in LABELS.items() if re.search(pattern, line, re.I)), None)
