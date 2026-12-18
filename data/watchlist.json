@@ -854,6 +854,38 @@
           "https://confest-2026.github.io/fmics/"
         ]
       }
+    },
+    {
+      "acronym": "FORMATS",
+      "active": true,
+      "auto_metadata": true,
+      "categories": [
+        "OTHER"
+      ],
+      "cycle_hints": null,
+      "full_name": "FORMATS",
+      "note": null,
+      "page_candidates": [
+        "",
+        "cfp/",
+        "dates/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "formats",
+      "tags": [],
+      "track_hint": null,
+      "updated_at": "2026-12-18T03:49:27.551Z",
+      "updated_by": "t-yokoga",
+      "url_pattern": null,
+      "urls_by_year": {
+        "2026": [
+          "https://www.qest-formats.org/"
+        ]
+      }
     }
   ]
 }
