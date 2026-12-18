@@ -1,12 +1,43 @@
 {
   "counts": {
-    "changed_pages": 26,
-    "editions": 55,
-    "series": 32,
-    "warnings": 112
+    "changed_pages": 27,
+    "editions": 57,
+    "series": 33,
+    "warnings": 84
   },
-  "errors": [],
-  "last_run": "2026-12-18T04:24:38.955188+00:00",
+  "errors": [
+    {
+      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "series_id": "seaa",
+      "stage": "fetch",
+      "url": "https://dsd-seaa.com/seaa2027/"
+    },
+    {
+      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "series_id": "seaa",
+      "stage": "fetch",
+      "url": "https://dsd-seaa.com/seaa2027/cfp/"
+    },
+    {
+      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "series_id": "seaa",
+      "stage": "fetch",
+      "url": "https://dsd-seaa.com/seaa2027/call-for-papers/"
+    },
+    {
+      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "series_id": "seaa",
+      "stage": "fetch",
+      "url": "https://dsd-seaa.com/seaa2027/important-dates/"
+    },
+    {
+      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "series_id": "seaa",
+      "stage": "fetch",
+      "url": "https://dsd-seaa.com/seaa2027/dates/"
+    }
+  ],
+  "last_run": "2026-12-18T04:38:46.674646+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
@@ -37,10 +68,10 @@
       "year": 2027
     },
     {
-      "edition_id": "icse-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
+      "edition_id": "fse-2027",
+      "kind": "warnings",
+      "reason": "LLM が読み取った締切が新しく入った、または変わった",
+      "series_id": "fse",
       "year": 2027
     },
     {
@@ -128,220 +159,10 @@
       "year": 2027
     },
     {
-      "edition_id": "popl-2027",
+      "edition_id": "icse-2027",
       "kind": "conflicts",
       "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
+      "series_id": "icse",
       "year": 2027
     },
     {
@@ -562,5 +383,5 @@
       "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50224419146"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50226115447"
 }

@@ -244,7 +244,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -456,7 +456,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -605,7 +605,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -809,7 +809,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -876,7 +876,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1059,7 +1059,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1176,7 +1176,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T13:12:45.802379+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1358,7 +1358,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T04:00:09.658279+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1522,7 +1522,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1580,7 +1580,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1700,6 +1700,60 @@
       "year": 2026
     },
     {
+      "acronym": "FMICS",
+      "categories": [
+        "FM"
+      ],
+      "city": "Athens",
+      "conference_dates": {
+        "end": "2027-10-22",
+        "evidence": null,
+        "source": "override",
+        "source_url": null,
+        "start": "2027-10-18"
+      },
+      "country": "Greece",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "Formal Methods for Industrial Critical Systems",
+      "id": "fmics-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1
+        },
+        "last_changed": "2026-12-18T04:38:46.674646+00:00",
+        "last_checked": null,
+        "monitoring": true,
+        "sources": [
+          "override"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fmics",
+      "tags": [],
+      "urls": {
+        "cfp": null,
+        "home": null
+      },
+      "venue": null,
+      "year": 2027
+    },
+    {
       "acronym": "FORMATS",
       "categories": [
         "FM"
@@ -1733,7 +1787,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T04:18:09.137432+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1896,11 +1950,11 @@
       "deadlines": {
         "abstract": null,
         "notification": {
-          "evidence": "Fri 22 Jan 2027 | Research Papers | Initial notification",
+          "evidence": "Wed 31 Mar 2027 | Research Papers | Final notification",
           "precision": "date",
           "source": "llm",
           "source_url": "https://conf.researchr.org/dates/fse-2027",
-          "value": "2027-01-22"
+          "value": "2027-03-31"
         },
         "paper": {
           "evidence": "Fri 2 Oct 2026 | Research Papers | Full paper submission",
@@ -1923,12 +1977,12 @@
           "conference_dates": 1,
           "country": 1,
           "home": 2,
-          "notification": 8,
+          "notification": 9,
           "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-18T03:38:47.980922+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_changed": "2026-12-18T04:38:46.674646+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1941,6 +1995,12 @@
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
+          },
+          {
+            "code": "LLM_VALUE",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -2171,7 +2231,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2466,7 +2526,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2561,7 +2621,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2711,7 +2771,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2886,7 +2946,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3086,7 +3146,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3281,7 +3341,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3289,192 +3349,6 @@
         ],
         "status": "announced",
         "validation_warnings": [
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
-          {
-            "code": "AMBIGUOUS_TRACK",
-            "field": "deadlines.paper",
-            "level": "warn",
-            "message": "トラックやサイクルを絞り込めなかった"
-          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
@@ -3597,7 +3471,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3822,7 +3696,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -4020,7 +3894,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -4117,7 +3991,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4522,6 +4396,102 @@
       "year": 2026
     },
     {
+      "acronym": "SPIN",
+      "categories": [
+        "FM"
+      ],
+      "city": "Copenhagen",
+      "conference_dates": {
+        "end": "2027-04-15",
+        "evidence": "April 14–15, 2027 | Symposium",
+        "source": "generic",
+        "source_url": "https://spin-web.github.io/SPIN2027/",
+        "start": "2027-04-14"
+      },
+      "country": "Denmark",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": {
+          "evidence": "January 21, 2027 | Abstract submission deadline",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://spin-web.github.io/SPIN2027/",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "AoE",
+          "value": "2027-01-21T23:59:59-12:00"
+        },
+        "notification": {
+          "evidence": "March 05, 2027 | Notification of acceptance",
+          "precision": "date",
+          "source": "generic",
+          "source_url": "https://spin-web.github.io/SPIN2027/",
+          "value": "2027-03-05"
+        },
+        "paper": {
+          "evidence": "January 28, 2027 | Paper submission deadline",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://spin-web.github.io/SPIN2027/",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "AoE",
+          "value": "2027-01-28T23:59:59-12:00"
+        }
+      },
+      "full_name": "International SPIN symposium on Model Checking of Software",
+      "id": "spin-2027",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "abstract": 1,
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "notification": 1,
+          "paper": 1
+        },
+        "last_changed": "2026-12-18T04:38:46.674646+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.abstract",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.paper",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "spin",
+      "tags": [],
+      "urls": {
+        "cfp": "https://spin-web.github.io/SPIN2027/",
+        "home": "https://spin-web.github.io/SPIN2027/"
+      },
+      "venue": null,
+      "year": 2027
+    },
+    {
       "acronym": "TACAS",
       "categories": [
         "FM"
@@ -4644,7 +4614,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4726,7 +4696,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:14:33.648501+00:00",
-        "last_checked": "2026-12-18T04:24:38.955188+00:00",
+        "last_checked": "2026-12-18T04:38:46.674646+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4757,6 +4727,6 @@
       "year": 2027
     }
   ],
-  "generated_at": "2026-12-18T04:24:38.955188+00:00",
+  "generated_at": "2026-12-18T04:38:46.674646+00:00",
   "schema_version": 4
 }
