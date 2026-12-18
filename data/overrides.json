@@ -1,4 +1,32 @@
 {
-  "editions": {},
+  "editions": {
+    "formats-2027": {
+      "create": true,
+      "cycle": null,
+      "fields": {
+        "city": {
+          "at": "2026-12-18T04:15:54.653Z",
+          "by": "t-yokoga",
+          "input": "Lucca"
+        },
+        "conference_dates": {
+          "at": "2026-12-18T04:15:54.653Z",
+          "by": "t-yokoga",
+          "input": {
+            "end": "2027-09-10",
+            "start": "2027-09-06"
+          }
+        },
+        "country": {
+          "at": "2026-12-18T04:15:54.653Z",
+          "by": "t-yokoga",
+          "input": "Italy"
+        }
+      },
+      "note": null,
+      "series_id": "formats",
+      "year": 2027
+    }
+  },
   "schema_version": 4
 }
