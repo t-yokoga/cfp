@@ -757,6 +757,38 @@
           "https://conf.researchr.org/home/VMCAI-2027"
         ]
       }
+    },
+    {
+      "acronym": "SLE",
+      "active": true,
+      "auto_metadata": true,
+      "categories": [
+        "OTHER"
+      ],
+      "cycle_hints": null,
+      "full_name": "SLE",
+      "note": null,
+      "page_candidates": [
+        "",
+        "cfp/",
+        "dates/"
+      ],
+      "platform": "researchr",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "sle",
+      "tags": [],
+      "track_hint": null,
+      "updated_at": "2026-12-18T03:13:21.006Z",
+      "updated_by": "t-yokoga",
+      "url_pattern": null,
+      "urls_by_year": {
+        "2026": [
+          "https://conf.researchr.org/home/sle-2026"
+        ]
+      }
     }
   ]
 }
