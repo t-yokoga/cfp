@@ -244,7 +244,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -468,7 +468,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -617,7 +617,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -821,7 +821,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -888,7 +888,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1071,7 +1071,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1188,7 +1188,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T13:12:45.802379+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1360,7 +1360,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -1516,7 +1516,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1691,7 +1691,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T03:14:33.648501+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1704,12 +1704,6 @@
             "field": "deadlines.paper",
             "level": "info",
             "message": "時刻を補った"
-          },
-          {
-            "code": "LLM_VALUE",
-            "field": "deadlines.notification",
-            "level": "warn",
-            "message": "LLM が読み取った締切が新しく入った、または変わった"
           }
         ]
       },
@@ -1940,7 +1934,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2235,7 +2229,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2330,7 +2324,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2480,7 +2474,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2655,7 +2649,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2855,7 +2849,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3050,7 +3044,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3180,7 +3174,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3405,7 +3399,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3603,7 +3597,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3758,7 +3752,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4130,7 +4124,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4212,7 +4206,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:14:33.648501+00:00",
-        "last_checked": "2026-12-18T03:14:33.648501+00:00",
+        "last_checked": "2026-12-18T03:16:44.965461+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4243,6 +4237,6 @@
       "year": 2027
     }
   ],
-  "generated_at": "2026-12-18T03:14:33.648501+00:00",
+  "generated_at": "2026-12-18T03:16:44.965461+00:00",
   "schema_version": 4
 }
