@@ -2,7 +2,6 @@ Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States
 Venue: Virginia Commonwealth University
 Important Dates
 When | Track | What
-Fri 18 Dec 2026 | Doctoral Symposium Track | Paper submission deadline
 Tue 22 Dec 2026 | Workshops & Tutorials (W&T) | Tutorials: Author notifications
 Tue 22 Dec 2026 | Journal First Track | Notifications
 Thu 24 Dec 2026 | Registered Report (RR) Track | Final notification of Stage 1
@@ -27,6 +26,7 @@ Fri 8 Jan 2027 | Tool Demo Track | Author registration deadline
 Mon 11 Jan 2027 | Registered Report (RR) Track | Authors submit their accepted RR report
 Mon 18 Jan 2027 | Doctoral Symposium Track | Author notifications
 Fri 29 Jan 2027 | Doctoral Symposium Track | Camera-ready
+Fri 18 Dec 2026 | Doctoral Symposium Track | Paper submission deadline
 Tue 15 Dec 2026 | Workshops & Tutorials (W&T) | Tutorials: Submission deadline
 Fri 11 Dec 2026 | Registered Report (RR) Track | Authors submit a rebuttal letter and their revised report in a single PDF
 Tue 8 Dec 2026 | Journal First Track | Paper submission deadline
@@ -59,7 +59,7 @@ Fri 25 Sep 2026 | Research Track | Paper submission
 Mon 21 Sep 2026 | Research Track | Abstract submission (mandatory)
 Mon 3 Aug 2026 | Workshops & Tutorials (W&T) | Workshops: Proposal notification
 Mon 27 Jul 2026 | Workshops & Tutorials (W&T) | Workshops: Call for proposals submission
-x Sat 19 Dec 03:50
+x Sat 19 Dec 22:18
 Toggle navigation
 Sponsors
 Keynotes
