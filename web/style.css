@@ -130,3 +130,9 @@ blockquote { padding:10px; background:#f2f6fa }
   .summary h2 { font-size:17px }
   .row { padding:15px }
 }
+
+.site-links { display:flex; gap:12px; font-size:12px }
+.site-links a { color:#e0ecff }
+body[data-domestic] header { background:linear-gradient(110deg,#102938,#174846) }
+
+.event-title { display:block; margin-top:4px; line-height:1.35 }

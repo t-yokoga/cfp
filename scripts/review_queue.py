@@ -4,7 +4,7 @@ from .resolve_urls import eligible
 from .timeutil import utc
 
 
-def review(editions, scans, now):
+def review(editions, scans, now, domestic=False):
     queue = []
     latest = {}
     for edition in editions:
@@ -12,7 +12,7 @@ def review(editions, scans, now):
         if not meta["monitoring"]:
             continue
         sid = edition["series_id"]
-        paper = edition["deadlines"]["paper"]
+        paper = edition["deadlines"].get("manuscript" if domestic else "paper")
         if paper:
             due = utc(datetime.fromisoformat(paper["value"]))
             latest[sid] = max(latest.get(sid, (edition["year"], due)), (edition["year"], due))
@@ -23,7 +23,7 @@ def review(editions, scans, now):
             if item["level"] == "warn":
                 conflict = item["code"] in {"YEAR_AMBIGUOUS", "CONFLICTING_PAGES", "AMBIGUOUS_TRACK"}
                 queue.append(dict(ref, kind="conflicts" if conflict else "warnings", reason=item["message"]))
-        for name in ("abstract", "paper"):
+        for name in (("presentation", "manuscript", "registration") if domestic else ("abstract", "paper")):
             value = edition["deadlines"][name]
             if value and not meta["confirmed"] and timedelta() <= datetime.fromisoformat(value["value"]) - now <= timedelta(days=14):
                 queue.append(dict(ref, kind="unconfirmed"))

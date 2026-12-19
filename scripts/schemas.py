@@ -7,7 +7,7 @@ from typing import Annotated, Literal
 from pydantic import (AfterValidator, AwareDatetime, BaseModel, ConfigDict, Field,
                       HttpUrl, PositiveInt, field_validator, model_validator)
 
-from .config import ENUMS
+from .config import DOMESTIC_FIELDS, ENUMS
 from .timeutil import utc
 
 SeriesId = Annotated[str, Field(pattern=r"^[a-z0-9-]+$")]
@@ -42,6 +42,10 @@ class Series(Model):
     active: bool
     auto_metadata: bool = False
     track_catalogs: bool = False
+    domestic_source: Literal["url_pattern", "ieice", "ipsj", "jssst"] = "url_pattern"
+    ieice_schedule: URL | None = None
+    ipsj_match: Text | None = None
+    ipsj_submission: Literal["presentation", "manuscript"] | None = None
     conffinder_by_year: dict[Annotated[str, Field(pattern=r"^\d{4}$")], URL] = Field(default_factory=dict)
     rankings: Rankings
     platform: Literal[*ENUMS["platforms"]]
@@ -53,6 +57,14 @@ class Series(Model):
     note: str | None
     updated_at: AwareDatetime
     updated_by: Text
+
+    @model_validator(mode="after")
+    def validate_domestic_source(self):
+        if self.domestic_source == "ieice":
+            from .domestic_schedule import ieice_url
+            if not self.ieice_schedule or not ieice_url(self.ieice_schedule):
+                raise ValueError("Expected an IEICE group programme URL")
+        return self
 
     @field_validator("conffinder_by_year")
     @classmethod
@@ -120,7 +132,8 @@ class Edit(Audit):
 INPUTS = {
     "deadlines.abstract": DeadlineInput, "deadlines.paper": DeadlineInput,
     "deadlines.notification": NotificationInput, "conference_dates": Period,
-    "place": str, "venue": str, "city": str, "country": str, "urls.cfp": str, "urls.home": str,
+    **{"deadlines." + name: DeadlineInput for name in DOMESTIC_FIELDS},
+    "place": str, "venue": str, "city": str, "prefecture": str, "country": str, "urls.cfp": str, "urls.home": str,
 }
 
 
@@ -129,6 +142,7 @@ class Override(Model):
     series_id: SeriesId
     year: int = Field(ge=1000, le=9999)
     cycle: PositiveInt | None
+    occurrence_id: Annotated[str, Field(pattern=r"^[a-f0-9]{16}$")] | None = None
     fields: dict[str, Edit]
     confirmed: Confirmation | None = None
     note: str | None = None
@@ -144,7 +158,7 @@ class Override(Model):
                 continue
             if key.startswith("urls."):
                 check_url(value)
-            elif key in ("place", "venue", "city", "country"):
+            elif key in ("place", "venue", "city", "prefecture", "country"):
                 edit.input = unicodedata.normalize("NFC", value.strip())
                 if not 1 <= len(edit.input) <= 100:
                     raise ValueError("Place exceeds 100 characters")
@@ -158,7 +172,7 @@ class Overrides(Model):
     @model_validator(mode="after")
     def verify_ids(self):
         for key, item in self.editions.items():
-            suffix = f"-c{item.cycle}" if item.cycle else ""
+            suffix = f"-e{item.occurrence_id}" if item.occurrence_id else f"-c{item.cycle}" if item.cycle else ""
             if key != f"{item.series_id}-{item.year}{suffix}":
                 raise ValueError(f"Inconsistent edition ID: {key}")
         return self
@@ -194,7 +208,7 @@ def snapshot_hash(edition):
     period = edition.get("conference_dates")
     dates = {key: period[key] for key in ("start", "end")} if period else None
     deadlines = {}
-    for key in ENUMS["deadline_fields"]:
+    for key in (*ENUMS["deadline_fields"], *(key for key in DOMESTIC_FIELDS if key in edition["deadlines"])):
         item = edition["deadlines"].get(key)
         if not item:
             deadlines[key] = None
@@ -232,10 +246,13 @@ class Deadlines(Model):
     abstract: Deadline | None
     paper: Deadline | None
     notification: Notification | None
+    presentation: Deadline | None = None
+    manuscript: Deadline | None = None
+    registration: Deadline | None = None
 
 
 class History(Evidence):
-    field: Literal["abstract", "paper"]
+    field: Literal["abstract", "paper", *DOMESTIC_FIELDS]
     old: AwareDatetime
     new: AwareDatetime
     kind: Literal["extension", "earlier"]
@@ -269,6 +286,8 @@ class Edition(Model):
     full_name: Text
     year: int
     cycle: PositiveInt | None
+    occurrence_id: Annotated[str, Field(pattern=r"^[a-f0-9]{16}$")] | None = None
+    event_title: Text | None = None
     tags: list[Tag] = Field(default_factory=list)
     categories: list[Literal[*ENUMS["categories"]]]
     rankings: Rankings
@@ -279,6 +298,7 @@ class Edition(Model):
     place_source: Literal[*ENUMS["sources"]] | None = None
     venue: str | None = None
     city: str | None = None
+    prefecture: str | None = None
     country: str | None = None
     urls: Links
     meta: Metadata

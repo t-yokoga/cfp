@@ -1,6 +1,6 @@
 from datetime import date, datetime
 
-from .config import ENUMS
+from .config import DOMESTIC_FIELDS, ENUMS
 from .timeutil import utc
 
 
@@ -9,22 +9,23 @@ def warning(code, field=None, message=None):
                 message=message or MESSAGES[code])
 
 
-def validate(edition, previous):
+def validate(edition, previous, domestic=False):
     warnings = edition["meta"]["validation_warnings"]
     period = edition["conference_dates"]
     start = date.fromisoformat(period["start"]) if period else None
     if start and start.year != edition["year"]:
         warnings.append(warning("YEAR_MISMATCH", "conference_dates"))
     dates = []
-    for name in ENUMS["deadline_fields"]:
+    for name in DOMESTIC_FIELDS if domestic else ENUMS["deadline_fields"]:
         item = edition["deadlines"][name]
         if not item:
             continue
         key = "deadlines." + name
         day = date.fromisoformat(item["value"][:10])
         instant = utc(day if name == "notification" else datetime.fromisoformat(item["value"]))
-        dates.append(instant)
-        if day.year < edition["year"] - 1 or (start and instant > utc(start)):
+        if name != "registration":
+            dates.append(instant)
+        if day.year < edition["year"] - 1 or (start and name != "registration" and (day > start if domestic else instant > utc(start))):
             warnings.append(warning("OUT_OF_RANGE", key))
         if item.get("time_assumed"):
             warnings.append(warning("TIME_ASSUMED", key))

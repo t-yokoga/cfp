@@ -1,12 +1,48 @@
+import {domesticTags} from '../shared/domestic-tags.js';
 import {main,el,box,panel,input,label,button,link,select,safe,nowYear} from './ui.js';
-import {isConfFinder,registration} from './register-series.js';
+import {domesticSource,expandPattern,isConfFinder,registration} from './register-series.js';
+
+function trackingSource(s, urlControls) {
+  const method = el('select');
+  const methods = {url_pattern:'URLパターン・年別URL', ieice:'IEICE研究会プログラム', ipsj:'IPSJカレンダー', jssst:'日本ソフトウェア科学会の大会一覧'};
+  for (const [key, title] of Object.entries(methods)) method.add(new Option(title,key));
+  method.value = s.domestic_source || 'url_pattern';
+  const address = input(s.ieice_schedule, 'url');
+  address.placeholder = 'https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn';
+  const keyword = input(s.ipsj_match);
+  keyword.placeholder = '例: SE、プログラミング・シンポジウム';
+  const submission = el('select');
+  for (const [key, title] of [['','行事名から判定'],['presentation','発表申込'],['manuscript','原稿提出']]) {
+    submission.add(new Option(title,key));
+  }
+  submission.value = s.ipsj_submission || '';
+  const ieice = box(label('IEICE研究会の一覧URL', address));
+  const ipsj = box(label('IPSJの研究会コード・行事名（空欄は略称）', keyword),
+    label('「論文等応募締切」の扱い', submission));
+  const section = panel('収集元', label('収集方法',method), ieice, ipsj);
+  method.onchange = () => {
+    ieice.hidden = method.value !== 'ieice';
+    ipsj.hidden = method.value !== 'ipsj';
+    for (const node of urlControls) node.hidden = method.value !== 'url_pattern';
+  };
+  method.onchange();
+  return {section, method, read: () => domesticSource(method.value, address.value, keyword.value, submission.value)};
+}
 
 function addSeries(app, back) {
   const acronym = input();
-  const url = input('', 'url');
-  url.placeholder = 'https://';
+  const url = input('', app.domestic ? 'text' : 'url');
+  url.placeholder = app.domestic ? 'https://example.org/{year}/' : 'https://';
+  const urlLabel = label(app.domestic ? 'URLパターンまたは開催案内URL（任意）' : '公式サイトまたはConfFinderのURL（任意）', url);
+  const tracking = app.domestic ? trackingSource({}, [urlLabel]) : null;
   const save = button('登録', async () => {
-    const item = {...registration(acronym.value, url.value, nowYear),
+    const urlValue = !tracking || tracking.method.value === 'url_pattern' ? url.value.trim() : '';
+    const pattern = app.domestic && /\{(?:year|yy)\}/.test(urlValue);
+    const expanded = pattern ? expandPattern(urlValue,nowYear) : urlValue;
+    if (pattern && /[{}]/.test(expanded)) throw Error('URLパターンの置換記号を確認してください');
+    const item = {...registration(acronym.value, expanded, nowYear),
+      ...(app.domestic ? {...tracking.read(), track_catalogs:false, page_candidates:['']} : {}),
+      ...(pattern ? {url_pattern:urlValue, urls_by_year:{}} : {}),
       updated_at:new Date().toISOString(), updated_by:app.user};
     await app.save('watchlist.json', item.series_id, data => {
       if (data.series.some(series => series.series_id === item.series_id)) {
@@ -16,9 +52,11 @@ function addSeries(app, back) {
     }, back);
   }, 'primary');
   main.replaceChildren(box(button('← シリーズ', back), el('h2', 'シリーズを追加')),
-    panel(null, label('略称', acronym), label('公式サイトまたはConfFinderのURL（任意）', url),
-      el('p', '公式サイトが未定なら、ConfFinderの会議詳細URLを入力するか、空欄でCCFDDLを追跡できます。URLから開催年を読み取れない場合は今年の開催回として登録します。', 'hint')),
-    box(save));
+    panel(null, label('略称', acronym), urlLabel,
+      el('p', app.domestic
+        ? 'URLパターンには {year} または {yy} を使えます。'
+        : '公式サイトが未定なら、ConfFinderの会議詳細URLを入力するか、空欄でCCFDDLを追跡できます。URLから開催年を読み取れない場合は今年の開催回として登録します。', 'hint')),
+    ...(tracking ? [tracking.section] : []), box(save));
   acronym.focus();
 }
 
@@ -37,6 +75,10 @@ export function editSeries(app, old, focusYear) {
   const published = app.editions.filter(e=>e.series_id===s.series_id).at(-1);
   const categories = app.enums.categories.map(c => input(s.categories?.includes(c),'checkbox'));
   const tagInput = input(s.tags?.join(', '));
+  const tagOptions = app.domestic ? domesticTags.map(tag => input(s.tags?.includes(tag), 'checkbox')) : [];
+  const tagControls = app.domestic
+    ? box(...domesticTags.map((tag, i) => label(tag, tagOptions[i])))
+    : label('タグ（カンマ区切り）',tagInput);
   const ranks = ['','A*','A','B','C'];
   const icore = select(ranks,s.rankings?.icore), ccf = select(ranks,s.rankings?.ccf);
   const platform = select(app.enums.platforms,s.platform || 'generic');
@@ -59,7 +101,7 @@ export function editSeries(app, old, focusYear) {
     for (const url of list) addUrl(year,url);
   }
   function expand(year) {
-    return pattern.value.trim().replaceAll('{year}',String(year)).replaceAll('{yy}',String(year).slice(-2));
+    return expandPattern(pattern.value.trim(),year);
   }
   pattern.oninput = () => {
     preview.replaceChildren(...[nowYear,nowYear+1].map(year=>link(expand(year))));
@@ -80,14 +122,16 @@ export function editSeries(app, old, focusYear) {
   if (app.user) tracking.append(button('＋ ConfFinderのURLを追加',()=>addListing().focus()));
   const byYear = panel('年ごとのURL',urls);
   if (app.user) byYear.append(button('＋ URLを追加',()=>addUrl().focus()));
+  const urlPattern = panel('URLパターン',label('URLパターン（{year} または {yy}）',pattern),preview,
+    label('試すパス（1行に1件、空行はトップページ）',paths));
+  const source = app.domestic ? trackingSource(s, [urlPattern, byYear, tracking]) : null;
   main.append(panel('基本情報',box(label('略称',acronym),label('シリーズID',id),label('監視する',active)),
-    label('正式名',full),label('タグ（カンマ区切り）',tagInput),box(...categories.map((c,i)=>label(app.enums.categories[i],c))),
+    label('正式名',full),tagControls,box(...categories.map((c,i)=>label(app.enums.categories[i],c))),
     label('公式ページから正式名・分野・タグを補完する',autoMetadata),
     ...(s.auto_metadata && published ? [el('p', '公開中　' + [published.full_name,
       ...published.categories, ...(published.tags || [])].join(' · '), 'hint')] : []),
     box(label('ICORE',icore),label('CCF',ccf),label('プラットフォーム',platform))),
-    panel('取得先',label('URLパターン（{year} または {yy}）',pattern),preview,
-      label('試すパス（1行に1件、空行はトップページ）',paths)),byYear,tracking,
+    ...(source ? [source.section] : []),urlPattern,byYear,tracking,
     panel('抽出条件',label('トラックの手がかり',track),label('サイクルの手がかり（カンマ区切り）',cycles),label('メモ',note)));
   if (!app.user) {
     main.querySelectorAll('input,textarea,select').forEach(n=>n.disabled=true);
@@ -127,13 +171,15 @@ export function editSeries(app, old, focusYear) {
       if (confFinderByYear[y.value]) throw Error('ConfFinderのURLは開催年ごとに1件登録できます');
       confFinderByYear[y.value] = url.value.trim();
     }
-    const tags = [...new Set(tagInput.value.split(/[,、]/).map(v=>v.trim().normalize()).filter(Boolean))];
+    const tags = app.domestic ? domesticTags.filter((_, i) => tagOptions[i].checked)
+      : [...new Set(tagInput.value.split(/[,、]/).map(v=>v.trim().normalize()).filter(Boolean))];
     if (tags.some(tag=>Array.from(tag).length>40)) throw Error('タグは1件40文字以内で入力してください');
     const hints = cycles.value.split(',').map(v=>v.trim()).filter(Boolean);
     const item = {...s,series_id:id.value,acronym:acronym.value.trim(),full_name:full.value.trim(),
       categories:selected,tags,active:active.checked,auto_metadata:autoMetadata.checked,rankings:{icore:icore.value||null,ccf:ccf.value||null},
       platform:platform.value,url_pattern:pattern.value.trim()||null,page_candidates:paths.value.split('\n').map(v=>v.trim()),
       urls_by_year:years,track_catalogs:trackCatalogs.checked,conffinder_by_year:confFinderByYear,track_hint:track.value.trim()||null,cycle_hints:hints.length?hints:null,
+      ...(source ? source.read() : {}),
       note:note.value||null,updated_at:new Date().toISOString(),updated_by:app.user};
     await app.save('watchlist.json',item.series_id,data=>{
       const index = data.series.findIndex(x=>x.series_id===item.series_id);

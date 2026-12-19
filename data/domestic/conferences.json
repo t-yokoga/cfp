@@ -1,0 +1,2026 @@
+{
+  "editions": [
+    {
+      "acronym": "DSW",
+      "categories": [
+        "SE"
+      ],
+      "city": "千代田区",
+      "conference_dates": {
+        "end": "2026-12-17",
+        "evidence": null,
+        "source": "override",
+        "source_url": null,
+        "start": "2026-12-16"
+      },
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": {
+          "evidence": null,
+          "precision": "datetime",
+          "source": "override",
+          "source_url": null,
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-12-11T23:59:59+09:00"
+        },
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": null,
+          "precision": "datetime",
+          "source": "override",
+          "source_url": null,
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-11-20T23:59:59+09:00"
+        },
+        "registration": {
+          "evidence": null,
+          "precision": "datetime",
+          "source": "override",
+          "source_url": null,
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-12-11T23:59:59+09:00"
+        }
+      },
+      "full_name": "ディペンダブルシステムワークショップ",
+      "id": "dsw-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "manuscript": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "registration": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:26:37.631226+00:00",
+        "last_checked": "2026-12-19T02:26:37.631226+00:00",
+        "monitoring": true,
+        "sources": [
+          "override"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "OVERRIDE_DIFFERS",
+            "field": "conference_dates",
+            "level": "info",
+            "message": "上書きの値と自動取得の値が違う"
+          },
+          {
+            "code": "OVERRIDE_DIFFERS",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "上書きの値と自動取得の値が違う"
+          },
+          {
+            "code": "OVERRIDE_DIFFERS",
+            "field": "venue",
+            "level": "info",
+            "message": "上書きの値と自動取得の値が違う"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.manuscript",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.registration",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "prefecture": "東京都",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "dsw",
+      "tags": [
+        "シンポジウム"
+      ],
+      "urls": {
+        "cfp": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+        "home": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0"
+      },
+      "venue": "日本大学 駿河台キャンパス",
+      "year": 2026
+    },
+    {
+      "acronym": "FOSE",
+      "categories": [
+        "SE"
+      ],
+      "city": "秋田市",
+      "conference_dates": {
+        "end": "2026-11-14",
+        "evidence": null,
+        "source": "override",
+        "source_url": null,
+        "start": "2026-11-12"
+      },
+      "country": null,
+      "cycle": null,
+      "deadline_history": [
+        {
+          "detected_at": "2026-12-19T02:22:53.780694+00:00",
+          "evidence": null,
+          "field": "registration",
+          "kind": "earlier",
+          "new": "2026-10-15T23:59:59+09:00",
+          "old": "2026-11-12T23:59:59+09:00",
+          "source": "override"
+        }
+      ],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": {
+          "evidence": null,
+          "precision": "datetime",
+          "source": "override",
+          "source_url": null,
+          "time_assumed": false,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-07-31T17:00:00+09:00"
+        },
+        "notification": null,
+        "paper": null,
+        "presentation": null,
+        "registration": {
+          "evidence": null,
+          "precision": "datetime",
+          "source": "override",
+          "source_url": null,
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-10-15T23:59:59+09:00"
+        }
+      },
+      "full_name": "ソフトウェア工学の基礎ワークショップ",
+      "id": "fose-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 2,
+          "city": 1,
+          "conference_dates": 1,
+          "home": 2,
+          "manuscript": 1,
+          "prefecture": 1,
+          "registration": 2,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:22:53.780694+00:00",
+        "last_checked": "2026-12-19T02:22:53.780694+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "override"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "OVERRIDE_DIFFERS",
+            "field": "deadlines.registration",
+            "level": "info",
+            "message": "上書きの値と自動取得の値が違う"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.registration",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "prefecture": "秋田県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fose",
+      "tags": [
+        "シンポジウム",
+        "査読有"
+      ],
+      "urls": {
+        "cfp": "https://fose.jssst.or.jp/fose2026/cfp.html",
+        "home": "https://fose.jssst.or.jp/fose2026/cfp.html"
+      },
+      "venue": "秋田温泉さとみ",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE DC",
+      "categories": [
+        "SE"
+      ],
+      "city": "文京区",
+      "conference_dates": {
+        "end": "2026-05-14",
+        "evidence": "2026年5月13日(水) - 5月14日(木)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+        "start": "2026-05-13"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 4月22日(水) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-04-22T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "LSIとシステムのワークショップ2026",
+      "full_name": "ディペンダブルコンピューティング研究会",
+      "id": "ieice-dc-2026-e009d67a75a5ba4dd",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:36:49.171037+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "009d67a75a5ba4dd",
+      "place": "東京大学武田先端知ビル５階 (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "place_source": "generic",
+      "prefecture": "東京都",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-dc",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": null,
+        "home": null
+      },
+      "venue": "東京大学武田先端知ビル５階",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE DC",
+      "categories": [
+        "SE"
+      ],
+      "city": "仙台市",
+      "conference_dates": {
+        "end": "2026-06-03",
+        "evidence": "2026年6月1日(月) - 6月3日(水)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+        "start": "2026-06-01"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 4月3日(金) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-04-03T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "【HotSPA2026】 アーキテクチャ，コンピュータシステム，ディペンダブルコンピューティング， リコンフィギャラブルシステム，および一般",
+      "full_name": "ディペンダブルコンピューティング研究会",
+      "id": "ieice-dc-2026-e165eeaf55b9f5da3",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:36:49.171037+00:00",
+        "last_checked": "2026-12-19T02:36:49.171037+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "165eeaf55b9f5da3",
+      "place": "秋保リゾートホテルクレセント (宮城県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "place_source": "generic",
+      "prefecture": "宮城県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-dc",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=19cb1006ef6c17464392d393ced39f48643f9c2d42a62461e3c8150060dba278&tgid=IEICE-DC",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=19cb1006ef6c17464392d393ced39f48643f9c2d42a62461e3c8150060dba278&tgid=IEICE-DC"
+      },
+      "venue": "秋保リゾートホテルクレセント",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE DC",
+      "categories": [
+        "SE"
+      ],
+      "city": "高山市",
+      "conference_dates": {
+        "end": "2026-08-07",
+        "evidence": "2026年8月5日(水) - 8月7日(金)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+        "start": "2026-08-05"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 5月19日(火) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-05-19T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "SWoPP2026: 並列／分散／協調システムとディペンダブルコンピューティングおよび一般",
+      "full_name": "ディペンダブルコンピューティング研究会",
+      "id": "ieice-dc-2026-e22b8d3a5598334e3",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:36:49.171037+00:00",
+        "last_checked": "2026-12-19T02:36:49.171037+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "22b8d3a5598334e3",
+      "place": "飛騨・世界生活文化センター（通称：飛騨センター） (岐阜県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "place_source": "generic",
+      "prefecture": "岐阜県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-dc",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=6d8a7f427b86e61b62ee3c80b6ceb98cb4afa32c347ea78d780b6759911b1685&tgid=IEICE-DC",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=6d8a7f427b86e61b62ee3c80b6ceb98cb4afa32c347ea78d780b6759911b1685&tgid=IEICE-DC"
+      },
+      "venue": "飛騨・世界生活文化センター（通称：飛騨センター）",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE DC",
+      "categories": [
+        "SE"
+      ],
+      "city": "那覇市",
+      "conference_dates": {
+        "end": "2026-12-11",
+        "evidence": "2026年12月11日(金)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+        "start": "2026-12-11"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 10月16日(金) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-10-16T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "Winter Workshop on Safety（安全性に関する冬のワークショップ） 安全性、その他一般",
+      "full_name": "ディペンダブルコンピューティング研究会",
+      "id": "ieice-dc-2026-e6b3c1984fb083200",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:36:49.171037+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "6b3c1984fb083200",
+      "place": "沖縄タイムスビル５階会議室 (沖縄県)",
+      "place_source": "generic",
+      "prefecture": "沖縄県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-dc",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2116d57d2426491be5b7ce72666f8124fc902c3f2422c102400ef02c94bcddca&tgid=IEICE-DC",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2116d57d2426491be5b7ce72666f8124fc902c3f2422c102400ef02c94bcddca&tgid=IEICE-DC"
+      },
+      "venue": "沖縄タイムスビル５階会議室",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE DC",
+      "categories": [
+        "SE"
+      ],
+      "city": "札幌市",
+      "conference_dates": {
+        "end": "2026-12-04",
+        "evidence": "2026年12月2日(水) - 12月4日(金)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+        "start": "2026-12-02"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 9月18日(金) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-09-18T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "デザインガイア2026 -VLSI設計の新しい大地-",
+      "full_name": "ディペンダブルコンピューティング研究会",
+      "id": "ieice-dc-2026-ed00e20887cbd9d63",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:36:49.171037+00:00",
+        "last_checked": "2026-12-19T02:36:49.171037+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "d00e20887cbd9d63",
+      "place": "札幌市教育文化会館(札幌) (北海道)",
+      "place_source": "generic",
+      "prefecture": "北海道",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-dc",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=355b9e4b4c4793390de201960594717f2ce1882b16305f716094582c4d28838c&tgid=IEICE-DC",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=355b9e4b4c4793390de201960594717f2ce1882b16305f716094582c4d28838c&tgid=IEICE-DC"
+      },
+      "venue": "札幌市教育文化会館(札幌)",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE DC",
+      "categories": [
+        "SE"
+      ],
+      "city": "大島町",
+      "conference_dates": {
+        "end": "2027-03-30",
+        "evidence": "2027年3月28日(日) - 3月30日(火)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+        "start": "2027-03-28"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[1月19日(火)]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2027-01-19T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "組込み技術とネットワークに関するワークショップ ETNET2027",
+      "full_name": "ディペンダブルコンピューティング研究会",
+      "id": "ieice-dc-2027-e270652b49a39f658",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:36:49.171037+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "270652b49a39f658",
+      "place": "大島町開発総合センター (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "place_source": "generic",
+      "prefecture": "東京都",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-dc",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": null,
+        "home": null
+      },
+      "venue": "大島町開発総合センター",
+      "year": 2027
+    },
+    {
+      "acronym": "IEICE DC",
+      "categories": [
+        "SE"
+      ],
+      "city": "港区",
+      "conference_dates": {
+        "end": "2027-02-22",
+        "evidence": "2027年2月22日(月)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+        "start": "2027-02-22"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 12月17日(木) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-12-17T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "VLSI設計とテストおよび一般",
+      "full_name": "ディペンダブルコンピューティング研究会",
+      "id": "ieice-dc-2027-ee17130c696c4e959",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:36:49.171037+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "e17130c696c4e959",
+      "place": "機械振興会館 (東京都)",
+      "place_source": "generic",
+      "prefecture": "東京都",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-dc",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2cab1ad92decc38487ec4410497e0abf710c6290dc52a808700d1337a1fe43c3&tgid=IEICE-DC",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2cab1ad92decc38487ec4410497e0abf710c6290dc52a808700d1337a1fe43c3&tgid=IEICE-DC"
+      },
+      "venue": "機械振興会館",
+      "year": 2027
+    },
+    {
+      "acronym": "IEICE KBSE",
+      "categories": [
+        "SE"
+      ],
+      "city": "札幌市",
+      "conference_dates": {
+        "end": "2026-07-24",
+        "evidence": "2026年7月22日(水) - 7月24日(金)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+        "start": "2026-07-22"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 5月20日(水) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-05-20T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "ソフトウェア工学全般／知能ソフトウェア工学全般／ソフトウェアサイエンス全般",
+      "full_name": "知能ソフトウェア工学研究会",
+      "id": "ieice-kbse-2026-edc8f42fd7f169d47",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:26:37.631226+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "dc8f42fd7f169d47",
+      "place": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "place_source": "generic",
+      "prefecture": "北海道",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-kbse",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-KBSE",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-KBSE"
+      },
+      "venue": "札幌市教育文化会館",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE KBSE",
+      "categories": [
+        "SE"
+      ],
+      "city": "松山市",
+      "conference_dates": {
+        "end": "2026-11-20",
+        "evidence": "2026年11月19日(木) - 11月20日(金)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+        "start": "2026-11-19"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 8月31日(月) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-08-31T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "一般",
+      "full_name": "知能ソフトウェア工学研究会",
+      "id": "ieice-kbse-2026-ee71d3c776f574388",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "e71d3c776f574388",
+      "place": "愛媛大学 校友会館 (愛媛県)",
+      "place_source": "generic",
+      "prefecture": "愛媛県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-kbse",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=fbfcf9cab0283f86ab3d6f35f620a1200cb902292e0a17078cfc14465ff8ccc0&tgid=IEICE-KBSE",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=fbfcf9cab0283f86ab3d6f35f620a1200cb902292e0a17078cfc14465ff8ccc0&tgid=IEICE-KBSE"
+      },
+      "venue": "愛媛大学 校友会館",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE KBSE",
+      "categories": [
+        "SE"
+      ],
+      "city": "大阪市",
+      "conference_dates": {
+        "end": "2027-01-10",
+        "evidence": "2027年1月9日(土) - 1月10日(日)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+        "start": "2027-01-09"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 11月13日(金) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-11-13T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "一般",
+      "full_name": "知能ソフトウェア工学研究会",
+      "id": "ieice-kbse-2027-ea44e09a8619a84b6",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "a44e09a8619a84b6",
+      "place": "大阪公立大学 森之宮キャンパス (大阪府)",
+      "place_source": "generic",
+      "prefecture": "大阪府",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-kbse",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=792275e33e7460daf7c11b9e018af630d82d147a098ced99eb5a7d5c16e398bf&tgid=IEICE-KBSE",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=792275e33e7460daf7c11b9e018af630d82d147a098ced99eb5a7d5c16e398bf&tgid=IEICE-KBSE"
+      },
+      "venue": "大阪公立大学 森之宮キャンパス",
+      "year": 2027
+    },
+    {
+      "acronym": "IEICE KBSE",
+      "categories": [
+        "SE"
+      ],
+      "city": "石垣市",
+      "conference_dates": {
+        "end": "2027-03-19",
+        "evidence": "2027年3月18日(木) - 3月19日(金) (予定)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+        "start": "2027-03-18"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[1月12日(火)]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2027-01-12T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "一般",
+      "full_name": "知能ソフトウェア工学研究会",
+      "id": "ieice-kbse-2027-ee3f413f80278cb17",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "e3f413f80278cb17",
+      "place": "大濱信泉記念館（石垣島） (沖縄県)",
+      "place_source": "generic",
+      "prefecture": "沖縄県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-kbse",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": null,
+        "home": null
+      },
+      "venue": "大濱信泉記念館（石垣島）",
+      "year": 2027
+    },
+    {
+      "acronym": "IEICE MSS",
+      "categories": [
+        "SE"
+      ],
+      "city": "那覇市",
+      "conference_dates": {
+        "end": "2026-06-12",
+        "evidence": "2026年6月11日(木) - 6月12日(金)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+        "start": "2026-06-11"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 4月18日(土) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-04-18T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "システムデザイン技術および一般",
+      "full_name": "システム数理と応用研究会",
+      "id": "ieice-mss-2026-e0efa29f42291ea29",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "0efa29f42291ea29",
+      "place": "沖縄県青年会館 会議室（梯梧の間（2F）） (沖縄県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "place_source": "generic",
+      "prefecture": "沖縄県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-mss",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4210706c31af803e76141cbe9e645e0f4c860aecad4f2ea325b7d4ec251c242a&tgid=IEICE-MSS",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4210706c31af803e76141cbe9e645e0f4c860aecad4f2ea325b7d4ec251c242a&tgid=IEICE-MSS"
+      },
+      "venue": "沖縄県青年会館 会議室（梯梧の間（2F））",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE MSS",
+      "categories": [
+        "SE"
+      ],
+      "city": "松江市",
+      "conference_dates": {
+        "end": "2026-11-13",
+        "evidence": "2026年11月12日(木) - 11月13日(金)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+        "start": "2026-11-12"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 9月11日(金) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-09-11T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "システムのモデリングと制御・検証・最適化の手法，機械学習的アプローチ及び一般",
+      "full_name": "システム数理と応用研究会",
+      "id": "ieice-mss-2026-e199fb3170dfef5a2",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "199fb3170dfef5a2",
+      "place": "松江テルサ (島根県)",
+      "place_source": "generic",
+      "prefecture": "島根県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-mss",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=99104443e8093727fa90e7a8861b0f811e4fe37f6b26694b740bde747842e4ad&tgid=IEICE-MSS",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=99104443e8093727fa90e7a8861b0f811e4fe37f6b26694b740bde747842e4ad&tgid=IEICE-MSS"
+      },
+      "venue": "松江テルサ",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE MSS",
+      "categories": [
+        "SE"
+      ],
+      "city": "奈良市",
+      "conference_dates": {
+        "end": "2027-03-17",
+        "evidence": "2027年3月16日(火) - 3月17日(水)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+        "start": "2027-03-16"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[1月8日(金)]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2027-01-08T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "NLP, MSS， 一般",
+      "full_name": "システム数理と応用研究会",
+      "id": "ieice-mss-2027-e5eca99033df8bfac",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "5eca99033df8bfac",
+      "place": "エルトピア奈良 (奈良県)",
+      "place_source": "generic",
+      "prefecture": "奈良県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-mss",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": null,
+        "home": null
+      },
+      "venue": "エルトピア奈良",
+      "year": 2027
+    },
+    {
+      "acronym": "IEICE MSS",
+      "categories": [
+        "SE"
+      ],
+      "city": null,
+      "conference_dates": {
+        "end": "2027-01-07",
+        "evidence": "2027年1月7日(木)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+        "start": "2027-01-07"
+      },
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 11月18日(水) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-11-18T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "システム数理と応用，一般",
+      "full_name": "システム数理と応用研究会",
+      "id": "ieice-mss-2027-ef1a902c87a95dd22",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "place": 1,
+          "presentation": 1
+        },
+        "last_changed": "2026-12-19T02:26:37.631226+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "f1a902c87a95dd22",
+      "place": "オンライン開催",
+      "place_source": "generic",
+      "prefecture": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-mss",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=22626ae9cddd77e8c1889e321e87d41fa83e90ce84ecf48ea1d57e8f63eea146&tgid=IEICE-MSS",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=22626ae9cddd77e8c1889e321e87d41fa83e90ce84ecf48ea1d57e8f63eea146&tgid=IEICE-MSS"
+      },
+      "venue": null,
+      "year": 2027
+    },
+    {
+      "acronym": "IEICE SS",
+      "categories": [
+        "SE"
+      ],
+      "city": "高知市",
+      "conference_dates": {
+        "end": "2026-12-11",
+        "evidence": "2026年12月10日(木) - 12月11日(金)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+        "start": "2026-12-10"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 10月13日(火) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-10-13T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "ソフトウェアサイエンスおよび一般",
+      "full_name": "ソフトウェアサイエンス研究会",
+      "id": "ieice-ss-2026-e35913cafb9c984d4",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:19:52.708026+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "35913cafb9c984d4",
+      "place": "高知工科大学 永国寺キャンパス (高知県)",
+      "place_source": "generic",
+      "prefecture": "高知県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-ss",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4af97f1842e4cbf648c23372091a7c3281801cc073b34f93c4bfa2a1fd4d45b0&tgid=IEICE-SS",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4af97f1842e4cbf648c23372091a7c3281801cc073b34f93c4bfa2a1fd4d45b0&tgid=IEICE-SS"
+      },
+      "venue": "高知工科大学 永国寺キャンパス",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE SS",
+      "categories": [
+        "SE"
+      ],
+      "city": "札幌市",
+      "conference_dates": {
+        "end": "2026-07-24",
+        "evidence": "2026年7月22日(水) - 7月24日(金)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+        "start": "2026-07-22"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[ 5月20日(水) ]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-05-20T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "ソフトウェア工学全般／知能ソフトウェア工学全般／ソフトウェアサイエンス全般",
+      "full_name": "ソフトウェアサイエンス研究会",
+      "id": "ieice-ss-2026-edc8f42fd7f169d47",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:19:52.708026+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "dc8f42fd7f169d47",
+      "place": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+      "place_source": "generic",
+      "prefecture": "北海道",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-ss",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-SS",
+        "home": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-SS"
+      },
+      "venue": "札幌市教育文化会館",
+      "year": 2026
+    },
+    {
+      "acronym": "IEICE SS",
+      "categories": [
+        "SE"
+      ],
+      "city": "那覇市",
+      "conference_dates": {
+        "end": "2027-03-06",
+        "evidence": "2027年3月4日(木) - 3月6日(土)",
+        "source": "generic",
+        "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+        "start": "2027-03-04"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "[1月8日(金)]",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2027-01-08T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "ソフトウェアサイエンスおよび一般",
+      "full_name": "ソフトウェアサイエンス研究会",
+      "id": "ieice-ss-2027-eef44a82b6eefe959",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:19:52.708026+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "ef44a82b6eefe959",
+      "place": "沖縄県立博物館・美術館 (沖縄県)",
+      "place_source": "generic",
+      "prefecture": "沖縄県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-ss",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": null,
+        "home": null
+      },
+      "venue": "沖縄県立博物館・美術館",
+      "year": 2027
+    },
+    {
+      "acronym": "IPSJ EMB",
+      "categories": [
+        "SE"
+      ],
+      "city": "大島町",
+      "conference_dates": {
+        "end": "2027-03-30",
+        "evidence": "3月28日(日)～3月30日(火)",
+        "source": "generic",
+        "source_url": "https://www.ipsj.or.jp/cgi-bin/ipsj_calendar.cgi",
+        "start": "2027-03-28"
+      },
+      "country": "日本",
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": null,
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": "1月19日(火)",
+          "precision": "datetime",
+          "source": "generic",
+          "source_url": "https://www.ipsj.or.jp/cgi-bin/ipsj_calendar.cgi",
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2027-01-19T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "event_title": "〔ARC260SLDM214EMB74〕第260回システム・アーキテクチャ・第214回システムとLSIの設計技術・第74回組込みシステム合同研究発表会（ETNET2027）",
+      "full_name": "組込みシステム研究会",
+      "id": "ipsj-emb-2027-e5aebc10ac00a656a",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "country": 1,
+          "home": 1,
+          "place": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:35:01.475400+00:00",
+        "last_checked": "2026-12-19T02:35:01.475400+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.manuscript",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "occurrence_id": "5aebc10ac00a656a",
+      "place": "大島町開発総合センター and オンライン",
+      "place_source": "generic",
+      "prefecture": "東京都",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ipsj-emb",
+      "tags": [
+        "研究会"
+      ],
+      "urls": {
+        "cfp": "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html",
+        "home": "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html"
+      },
+      "venue": "大島町開発総合センター",
+      "year": 2027
+    },
+    {
+      "acronym": "JSSST大会",
+      "categories": [
+        "SE"
+      ],
+      "city": "函館市",
+      "conference_dates": {
+        "end": "2026-09-10",
+        "evidence": null,
+        "source": "override",
+        "source_url": null,
+        "start": "2026-09-07"
+      },
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": {
+          "evidence": null,
+          "precision": "datetime",
+          "source": "override",
+          "source_url": null,
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-08-10T23:59:59+09:00"
+        },
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": null,
+          "precision": "datetime",
+          "source": "override",
+          "source_url": null,
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-07-24T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "full_name": "日本ソフトウェア科学会大会",
+      "id": "jssst-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "manuscript": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:26:37.631226+00:00",
+        "last_checked": "2026-12-19T02:26:37.631226+00:00",
+        "monitoring": true,
+        "sources": [
+          "override"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.manuscript",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "prefecture": "北海道",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "jssst",
+      "tags": [
+        "シンポジウム"
+      ],
+      "urls": {
+        "cfp": "https://jssst2026.wordpress.com/cfp/",
+        "home": "https://jssst2026.wordpress.com/"
+      },
+      "venue": "公立はこだて未来大学",
+      "year": 2026
+    },
+    {
+      "acronym": "SES",
+      "categories": [
+        "SE"
+      ],
+      "city": "横浜市",
+      "conference_dates": {
+        "end": "2026-09-12",
+        "evidence": null,
+        "source": "override",
+        "source_url": null,
+        "start": "2026-09-10"
+      },
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "manuscript": {
+          "evidence": null,
+          "precision": "datetime",
+          "source": "override",
+          "source_url": null,
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-08-14T23:59:59+09:00"
+        },
+        "notification": null,
+        "paper": null,
+        "presentation": {
+          "evidence": null,
+          "precision": "datetime",
+          "source": "override",
+          "source_url": null,
+          "time_assumed": true,
+          "tz_assumed": false,
+          "tz_label": "JST",
+          "value": "2026-07-31T23:59:59+09:00"
+        },
+        "registration": null
+      },
+      "full_name": "ソフトウェアエンジニアリングシンポジウム",
+      "id": "ses-2026",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "city": 1,
+          "conference_dates": 1,
+          "home": 1,
+          "manuscript": 1,
+          "prefecture": 1,
+          "presentation": 1,
+          "venue": 1
+        },
+        "last_changed": "2026-12-19T02:22:53.780694+00:00",
+        "last_checked": "2026-12-19T02:22:53.780694+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic",
+          "override"
+        ],
+        "status": "announced",
+        "validation_warnings": [
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.presentation",
+            "level": "info",
+            "message": "時刻を補った"
+          },
+          {
+            "code": "TIME_ASSUMED",
+            "field": "deadlines.manuscript",
+            "level": "info",
+            "message": "時刻を補った"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "prefecture": "神奈川県",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ses",
+      "tags": [
+        "シンポジウム",
+        "査読有"
+      ],
+      "urls": {
+        "cfp": "https://ses.sigse.jp/2026/",
+        "home": "https://ses.sigse.jp/2026/"
+      },
+      "venue": "慶應義塾大学 日吉キャンパス",
+      "year": 2026
+    }
+  ],
+  "generated_at": "2026-12-19T02:36:49.171037+00:00",
+  "schema_version": 4
+}

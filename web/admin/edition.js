@@ -3,16 +3,22 @@ import {snapshot,hash,canonicalJson} from '../shared/json.js';
 import {automatic} from './github.js';
 import {main,el,box,panel,input,label,button,select,safe,display,evidence,nowYear} from './ui.js';
 
-const titles = {
-  'deadlines.abstract':'概要締切','deadlines.paper':'論文締切','deadlines.notification':'採否通知',
-  conference_dates:'会期',venue:'会場',city:'開催都市',country:'開催国',place:'開催地（自由記述）','urls.cfp':'CFP URL','urls.home':'公式サイト'
+const internationalDeadlines = {
+  'deadlines.abstract':'概要締切','deadlines.paper':'論文締切','deadlines.notification':'採否通知'
 };
-const timed = key => ['deadlines.abstract','deadlines.paper'].includes(key);
+const domesticDeadlines = {
+  'deadlines.presentation':'発表申込','deadlines.manuscript':'原稿提出','deadlines.registration':'参加登録'
+};
+const eventFields = {
+  conference_dates:'会期',venue:'会場',city:'開催都市',prefecture:'都道府県',country:'開催国',place:'開催地（自由記述）','urls.cfp':'CFP URL','urls.home':'公式サイト'
+};
+const timed = key => key.startsWith('deadlines.') && key !== 'deadlines.notification';
 const published = (entry,key) => key.split('.').reduce((obj,k)=>obj?.[k],entry);
 
-function editor(key, existing, live, zones, changed) {
+function editor(key, title, existing, live, zones, changed, domestic) {
   const fields = box();
   const value = existing ?? live;
+  const defaultZone = domestic ? 'JST' : 'AoE';
   const text = el('small');
   let read;
   if (key.startsWith('deadlines.')) {
@@ -26,12 +32,12 @@ function editor(key, existing, live, zones, changed) {
       clock.disabled = missing.checked;
       missing.onchange = () => { clock.disabled = missing.checked; };
       const labels = zones.map(z=>z.label);
-      const current = existing ? existing.tz_label : live?.tz_assumed ? null : live?.tz_label || 'AoE';
+      const current = existing ? existing.tz_label : live?.tz_assumed ? null : live?.tz_label || defaultZone;
       const zone = select([...labels,'TZ不明'],current || 'TZ不明');
       if (!zone.value) zone.value = 'TZ不明';
       fields.append(label('時刻',clock),label('時刻なし',missing),label('TZ',zone));
       read = () => ({date:date.value,time:missing.checked ? null : clock.value,
-                     tz_label:zone.value === 'TZ不明' ? null : zone.value});
+                     tz_label:zone.value === 'TZ不明' ? (domestic ? 'JST' : null) : zone.value});
     }
   } else if (key === 'conference_dates') {
     const start = input(value?.start,'date'), end = input(value?.end,'date');
@@ -39,12 +45,12 @@ function editor(key, existing, live, zones, changed) {
     read = () => ({start:start.value,end:end.value});
   } else {
     const control = input(value,key.startsWith('urls.')?'url':'text');
-    fields.append(label(titles[key],control));
+    fields.append(label(title,control));
     read = () => control.value.trim().normalize();
   }
   function refresh() {
     if (timed(key)) {
-      try { text.textContent = preview(read(),zones); }
+      try { text.textContent = domestic ? (read().time ? read().time + ' ' + read().tz_label : '時刻未記載') : preview(read(),zones); }
       catch (error) { text.textContent = error.message; }
     }
     changed();
@@ -55,10 +61,12 @@ function editor(key, existing, live, zones, changed) {
 }
 
 export function editEdition(app, series, edition, id) {
+  const titles = {...(app.domestic ? domesticDeadlines : internationalDeadlines), ...eventFields};
   const saved = app.overrides.editions[id];
   const live = edition || saved;
   const fresh = !live;
-  const year = input(live?.year ?? nowYear + 1,'number'), cycle = input(live?.cycle,'number');
+  if (!app.domestic) delete titles.prefecture;
+  const year = input(live?.year ?? (app.domestic ? nowYear : nowYear + 1),'number'), cycle = input(live?.cycle,'number');
   year.disabled = cycle.disabled = !fresh;
   const heading = box(button('← 開催回',()=>app.navigate(2)),el('h2',id || series.acronym + ' の開催回を追加'));
   main.replaceChildren(heading);
@@ -71,7 +79,7 @@ export function editEdition(app, series, edition, id) {
   const selected = {};
   let state;
   const autoStatus = el('div');
-  main.append(panel(series.full_name,box(label('開催年',year),label('サイクル（任意）',cycle)),autoStatus,check));
+  main.append(panel(series.full_name,box(label('開催年',year),label(app.domestic ? '開催回番号（任意）' : 'サイクル（任意）',cycle)),autoStatus,check));
   if (edition) {
     const warnings = new Set(edition.meta.validation_warnings.map(w=>w.message));
     for (const message of warnings) main.append(el('p',message,'hint'));
@@ -79,7 +87,7 @@ export function editEdition(app, series, edition, id) {
 
   function checkOrder() {
     const instants = [];
-    for (const key of Object.keys(titles).slice(0,4)) {
+    for (const key of Object.keys(titles).slice(0,4).filter(key=>key !== "deadlines.registration")) {
       const current = published(edition,key);
       const mode = changed.get(key);
       const value = mode === 'release' ? state && automatic(state,id,key)
@@ -92,7 +100,7 @@ export function editEdition(app, series, edition, id) {
       } catch { /* Incomplete inputs are checked on save. */ }
     }
     check.textContent = instants.some((v,i)=>i && v<instants[i-1]) ?
-      '概要締切・論文締切・採否通知・会期の順序を確認してください。保存は可能です。' : '';
+      '締切と会期の順序を確認してください。保存は可能です。' : '';
   }
 
   for (const [key,title] of Object.entries(titles)) {
@@ -123,7 +131,7 @@ export function editEdition(app, series, edition, id) {
       selected[key].textContent = {set:'上書き予定',clear:'空欄に変更予定',release:'解除予定'}[mode] || '';
       checkOrder();
     }
-    const ctrl = editor(key,edit?.input,current,app.enums.tz_labels,()=>selectMode('set'));
+    const ctrl = editor(key,title,edit?.input,current,app.enums.tz_labels,()=>selectMode('set'),app.domestic);
     controls[key] = ctrl;
     selected[key] = el('b',null,'hint');
     if (edit?.input || current) {
@@ -185,7 +193,7 @@ export function editEdition(app, series, edition, id) {
         }
         if (field.startsWith('deadlines.') && !/^\d{4}-\d\d-\d\d$/.test(v.date)) throw Error('日付を確認してください');
         if (field === 'conference_dates' && (!v.start || !v.end || v.end < v.start)) throw Error('会期を確認してください');
-        if (['place','venue','city','country'].includes(field) && (!v || Array.from(v).length>100)) throw Error('開催地は1〜100文字で入力してください');
+        if (['place','venue','city','prefecture','country'].includes(field) && (!v || Array.from(v).length>100)) throw Error('開催地は1〜100文字で入力してください');
         if (field.startsWith('urls.') && !safe(v)) throw Error('http(s) URL を指定してください');
         changes[field] = v;
       }
@@ -195,7 +203,8 @@ export function editEdition(app, series, edition, id) {
     await app.save('overrides.json',key,data=>{
       const latest = data.editions[key];
       if (fresh && latest) throw Error('同じ開催回が登録済みです');
-      const target = latest ?? {create:fresh,series_id:series.series_id,year:y,cycle:c,fields:{},note:null};
+      const target = latest ?? {create:fresh,series_id:series.series_id,year:y,cycle:c,fields:{},note:null,
+        ...(edition?.occurrence_id ? {occurrence_id:edition.occurrence_id} : {})};
       if (confirmOnly) target.confirmed = changes.confirmed;
       else {
         for (const [field,mode] of modes) {

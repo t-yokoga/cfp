@@ -1,0 +1,524 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CFP//Conference deadlines//EN
+X-WR-CALNAME:国内研究会・シンポジウム
+BEGIN:VEVENT
+SUMMARY:[DSW 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261218
+DTSTAMP:20261219T022637Z
+UID:domestic-dsw-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-12-16 – 2026-12-17\nhttps://sites.google.com/site/jssst
+ dsw/dsw2026?authuser=0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DSW 2026] 原稿提出 (unconfirmed)
+DTSTART;VALUE=DATE:20261211
+DTSTAMP:20261219T022637Z
+UID:domestic-dsw-2026-manuscript@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-12-11T23:59:59+09:00\nJST\nhttps://sites.google.com/site/
+ jssstdsw/dsw2026?authuser=0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DSW 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20261120
+DTSTAMP:20261219T022637Z
+UID:domestic-dsw-2026-presentation@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-11-20T23:59:59+09:00\nJST\nhttps://sites.google.com/site/
+ jssstdsw/dsw2026?authuser=0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DSW 2026] 参加登録 (unconfirmed)
+DTSTART;VALUE=DATE:20261211
+DTSTAMP:20261219T022637Z
+UID:domestic-dsw-2026-registration@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-12-11T23:59:59+09:00\nJST\nhttps://sites.google.com/site/
+ jssstdsw/dsw2026?authuser=0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FOSE 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261115
+DTSTAMP:20261219T022253Z
+UID:domestic-fose-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-11-12 – 2026-11-14\nhttps://fose.jssst.or.jp/fose2026/c
+ fp.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FOSE 2026] 原稿提出 (unconfirmed)
+DTSTART:20260731T080000Z
+DTSTAMP:20261219T022253Z
+UID:domestic-fose-2026-manuscript@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-07-31T17:00:00+09:00\nJST\nhttps://fose.jssst.or.jp/fose2
+ 026/cfp.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FOSE 2026] 参加登録 (unconfirmed)
+DTSTART;VALUE=DATE:20261015
+DTSTAMP:20261219T022253Z
+UID:domestic-fose-2026-registration@t-yokoga.github.io
+SEQUENCE:2
+DESCRIPTION:2026-10-15T23:59:59+09:00\nJST\nhttps://fose.jssst.or.jp/fose2
+ 026/cfp.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260515
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-dc-2026-e009d67a75a5ba4dd-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2026-05-13 – 2026-05-14\n2026年5月13日(水) - 5月14日(
+ 木)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260422
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-dc-2026-e009d67a75a5ba4dd-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2026-04-22T23:59:59+09:00\nJST\n[ 4月22日(水) ]\nhttps://ke
+ n.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260604
+DTSTAMP:20261219T023649Z
+UID:domestic-ieice-dc-2026-e165eeaf55b9f5da3-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2026-06-01 – 2026-06-03\n2026年6月1日(月) - 6月3日(水
+ )\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260403
+DTSTAMP:20261219T023649Z
+UID:domestic-ieice-dc-2026-e165eeaf55b9f5da3-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2026-04-03T23:59:59+09:00\nJST\n[ 4月3日(金) ]\nhttps://ken
+ .ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260808
+DTSTAMP:20261219T023649Z
+UID:domestic-ieice-dc-2026-e22b8d3a5598334e3-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2026-08-05 – 2026-08-07\n2026年8月5日(水) - 8月7日(金
+ )\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260519
+DTSTAMP:20261219T023649Z
+UID:domestic-ieice-dc-2026-e22b8d3a5598334e3-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2026-05-19T23:59:59+09:00\nJST\n[ 5月19日(火) ]\nhttps://ke
+ n.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-dc-2026-e6b3c1984fb083200-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2026-12-11 – 2026-12-11\n2026年12月11日(金)\nhttps://ken
+ .ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20261016
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-dc-2026-e6b3c1984fb083200-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2026-10-16T23:59:59+09:00\nJST\n[ 10月16日(金) ]\nhttps://k
+ en.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261205
+DTSTAMP:20261219T023649Z
+UID:domestic-ieice-dc-2026-ed00e20887cbd9d63-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2026-12-02 – 2026-12-04\n2026年12月2日(水) - 12月4日(
+ 金)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260918
+DTSTAMP:20261219T023649Z
+UID:domestic-ieice-dc-2026-ed00e20887cbd9d63-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2026-09-18T23:59:59+09:00\nJST\n[ 9月18日(金) ]\nhttps://ke
+ n.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2027] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270331
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-dc-2027-e270652b49a39f658-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2027-03-28 – 2027-03-30\n2027年3月28日(日) - 3月30日(
+ 火)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2027] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20270119
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-dc-2027-e270652b49a39f658-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2027-01-19T23:59:59+09:00\nJST\n[1月19日(火)]\nhttps://ken.
+ ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2027] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-dc-2027-ee17130c696c4e959-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2027-02-22 – 2027-02-22\n2027年2月22日(月)\nhttps://ken.
+ ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE DC 2027] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20261217
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-dc-2027-ee17130c696c4e959-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2026-12-17T23:59:59+09:00\nJST\n[ 12月17日(木) ]\nhttps://k
+ en.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE KBSE 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260725
+DTSTAMP:20261219T022637Z
+UID:domestic-ieice-kbse-2026-edc8f42fd7f169d47-conference_dates@t-yokoga.g
+ ithub.io
+SEQUENCE:1
+DESCRIPTION:2026-07-22 – 2026-07-24\n2026年7月22日(水) - 7月24日(
+ 金)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE KBSE 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260520
+DTSTAMP:20261219T022637Z
+UID:domestic-ieice-kbse-2026-edc8f42fd7f169d47-presentation@t-yokoga.githu
+ b.io
+SEQUENCE:1
+DESCRIPTION:2026-05-20T23:59:59+09:00\nJST\n[ 5月20日(水) ]\nhttps://ke
+ n.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE KBSE 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261121
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-kbse-2026-ee71d3c776f574388-conference_dates@t-yokoga.g
+ ithub.io
+SEQUENCE:1
+DESCRIPTION:2026-11-19 – 2026-11-20\n2026年11月19日(木) - 11月20日
+ (金)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jp
+ n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE KBSE 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260831
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-kbse-2026-ee71d3c776f574388-presentation@t-yokoga.githu
+ b.io
+SEQUENCE:1
+DESCRIPTION:2026-08-31T23:59:59+09:00\nJST\n[ 8月31日(月) ]\nhttps://ke
+ n.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE KBSE 2027] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-kbse-2027-ea44e09a8619a84b6-conference_dates@t-yokoga.g
+ ithub.io
+SEQUENCE:1
+DESCRIPTION:2027-01-09 – 2027-01-10\n2027年1月9日(土) - 1月10日(
+ 日)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE KBSE 2027] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20261113
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-kbse-2027-ea44e09a8619a84b6-presentation@t-yokoga.githu
+ b.io
+SEQUENCE:1
+DESCRIPTION:2026-11-13T23:59:59+09:00\nJST\n[ 11月13日(金) ]\nhttps://k
+ en.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE KBSE 2027] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-kbse-2027-ee3f413f80278cb17-conference_dates@t-yokoga.g
+ ithub.io
+SEQUENCE:1
+DESCRIPTION:2027-03-18 – 2027-03-19\n2027年3月18日(木) - 3月19日(
+ 金) (予定)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE
+ &lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE KBSE 2027] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20270112
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-kbse-2027-ee3f413f80278cb17-presentation@t-yokoga.githu
+ b.io
+SEQUENCE:1
+DESCRIPTION:2027-01-12T23:59:59+09:00\nJST\n[1月12日(火)]\nhttps://ken.
+ ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE MSS 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260613
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-mss-2026-e0efa29f42291ea29-conference_dates@t-yokoga.gi
+ thub.io
+SEQUENCE:1
+DESCRIPTION:2026-06-11 – 2026-06-12\n2026年6月11日(木) - 6月12日(
+ 金)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE MSS 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260418
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-mss-2026-e0efa29f42291ea29-presentation@t-yokoga.github
+ .io
+SEQUENCE:1
+DESCRIPTION:2026-04-18T23:59:59+09:00\nJST\n[ 4月18日(土) ]\nhttps://ke
+ n.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE MSS 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261114
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-mss-2026-e199fb3170dfef5a2-conference_dates@t-yokoga.gi
+ thub.io
+SEQUENCE:1
+DESCRIPTION:2026-11-12 – 2026-11-13\n2026年11月12日(木) - 11月13日
+ (金)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE MSS 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260911
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-mss-2026-e199fb3170dfef5a2-presentation@t-yokoga.github
+ .io
+SEQUENCE:1
+DESCRIPTION:2026-09-11T23:59:59+09:00\nJST\n[ 9月11日(金) ]\nhttps://ke
+ n.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE MSS 2027] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-mss-2027-e5eca99033df8bfac-conference_dates@t-yokoga.gi
+ thub.io
+SEQUENCE:1
+DESCRIPTION:2027-03-16 – 2027-03-17\n2027年3月16日(火) - 3月17日(
+ 水)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE MSS 2027] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20270108
+DTSTAMP:20261219T023501Z
+UID:domestic-ieice-mss-2027-e5eca99033df8bfac-presentation@t-yokoga.github
+ .io
+SEQUENCE:1
+DESCRIPTION:2027-01-08T23:59:59+09:00\nJST\n[1月8日(金)]\nhttps://ken.i
+ eice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE MSS 2027] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+DTSTAMP:20261219T022637Z
+UID:domestic-ieice-mss-2027-ef1a902c87a95dd22-conference_dates@t-yokoga.gi
+ thub.io
+SEQUENCE:1
+DESCRIPTION:2027-01-07 – 2027-01-07\n2027年1月7日(木)\nhttps://ken.i
+ eice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE MSS 2027] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20261118
+DTSTAMP:20261219T022637Z
+UID:domestic-ieice-mss-2027-ef1a902c87a95dd22-presentation@t-yokoga.github
+ .io
+SEQUENCE:1
+DESCRIPTION:2026-11-18T23:59:59+09:00\nJST\n[ 11月18日(水) ]\nhttps://k
+ en.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE SS 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261219T021952Z
+UID:domestic-ieice-ss-2026-e35913cafb9c984d4-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2026-12-10 – 2026-12-11\n2026年12月10日(木) - 12月11日
+ (金)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE SS 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20261013
+DTSTAMP:20261219T021952Z
+UID:domestic-ieice-ss-2026-e35913cafb9c984d4-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2026-10-13T23:59:59+09:00\nJST\n[ 10月13日(火) ]\nhttps://k
+ en.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE SS 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260725
+DTSTAMP:20261219T021952Z
+UID:domestic-ieice-ss-2026-edc8f42fd7f169d47-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2026-07-22 – 2026-07-24\n2026年7月22日(水) - 7月24日(
+ 金)\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE SS 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260520
+DTSTAMP:20261219T021952Z
+UID:domestic-ieice-ss-2026-edc8f42fd7f169d47-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2026-05-20T23:59:59+09:00\nJST\n[ 5月20日(水) ]\nhttps://ke
+ n.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE SS 2027] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+DTSTAMP:20261219T021952Z
+UID:domestic-ieice-ss-2027-eef44a82b6eefe959-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2027-03-04 – 2027-03-06\n2027年3月4日(木) - 3月6日(土
+ )\nhttps://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IEICE SS 2027] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20270108
+DTSTAMP:20261219T021952Z
+UID:domestic-ieice-ss-2027-eef44a82b6eefe959-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2027-01-08T23:59:59+09:00\nJST\n[1月8日(金)]\nhttps://ken.i
+ eice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IPSJ EMB 2027] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270331
+DTSTAMP:20261219T023501Z
+UID:domestic-ipsj-emb-2027-e5aebc10ac00a656a-conference_dates@t-yokoga.git
+ hub.io
+SEQUENCE:1
+DESCRIPTION:2027-03-28 – 2027-03-30\n3月28日(日)～3月30日(火)\nht
+ tps://www.ipsj.or.jp/cgi-bin/ipsj_calendar.cgi
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IPSJ EMB 2027] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20270119
+DTSTAMP:20261219T023501Z
+UID:domestic-ipsj-emb-2027-e5aebc10ac00a656a-presentation@t-yokoga.github.
+ io
+SEQUENCE:1
+DESCRIPTION:2027-01-19T23:59:59+09:00\nJST\n1月19日(火)\nhttps://www.ip
+ sj.or.jp/cgi-bin/ipsj_calendar.cgi
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[JSSST大会 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260911
+DTSTAMP:20261219T022637Z
+UID:domestic-jssst-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-09-07 – 2026-09-10\nhttps://jssst2026.wordpress.com/cfp
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[JSSST大会 2026] 原稿提出 (unconfirmed)
+DTSTART;VALUE=DATE:20260810
+DTSTAMP:20261219T022637Z
+UID:domestic-jssst-2026-manuscript@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-08-10T23:59:59+09:00\nJST\nhttps://jssst2026.wordpress.co
+ m/cfp/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[JSSST大会 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260724
+DTSTAMP:20261219T022637Z
+UID:domestic-jssst-2026-presentation@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-07-24T23:59:59+09:00\nJST\nhttps://jssst2026.wordpress.co
+ m/cfp/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SES 2026] 会期 (unconfirmed)
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260913
+DTSTAMP:20261219T022253Z
+UID:domestic-ses-2026-conference_dates@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-09-10 – 2026-09-12\nhttps://ses.sigse.jp/2026/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SES 2026] 原稿提出 (unconfirmed)
+DTSTART;VALUE=DATE:20260814
+DTSTAMP:20261219T022253Z
+UID:domestic-ses-2026-manuscript@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-08-14T23:59:59+09:00\nJST\nhttps://ses.sigse.jp/2026/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SES 2026] 発表申込 (unconfirmed)
+DTSTART;VALUE=DATE:20260731
+DTSTAMP:20261219T022253Z
+UID:domestic-ses-2026-presentation@t-yokoga.github.io
+SEQUENCE:1
+DESCRIPTION:2026-07-31T23:59:59+09:00\nJST\nhttps://ses.sigse.jp/2026/
+END:VEVENT
+END:VCALENDAR

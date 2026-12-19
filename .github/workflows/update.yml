@@ -4,11 +4,21 @@ on:
   schedule:
     - cron: "17 18 * * *" # 03:17 JST
   workflow_dispatch:
+    inputs:
+      dataset:
+        description: "Collection target (international / domestic / both)"
+        type: choice
+        options:
+          - both
+          - international
+          - domestic
+        default: both
   push:
     branches: [main]
     paths:
       - "web/**"
       - "data/overrides.json"
+      - "data/domestic/overrides.json"
       - "scripts/**"
       - "requirements.txt"
       - ".github/workflows/update.yml"
@@ -45,13 +55,14 @@ jobs:
 
       - name: Collect conference dates
         env:
+          DATASET: ${{ inputs.dataset || 'both' }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           LLM_PROVIDERS: ${{ vars.LLM_PROVIDERS || 'gemini' }}
           COMPATIBLE_URL: ${{ vars.COMPATIBLE_URL }}
           COMPATIBLE_MODEL: ${{ vars.COMPATIBLE_MODEL }}
           COMPATIBLE_API_KEY: ${{ secrets.COMPATIBLE_API_KEY }}
-        run: python -m scripts.main
+        run: python -m scripts.main --dataset "$DATASET"
 
       - name: Test Python and JavaScript
         run: |
@@ -65,7 +76,8 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- data/conferences.json data/calendar.ics data/status.json cache/
+          git add -- data/conferences.json data/calendar.ics data/status.json \
+            data/domestic/conferences.json data/domestic/calendar.ics data/domestic/status.json cache/
           if git diff --cached --quiet; then
             exit 0
           fi
@@ -77,7 +89,7 @@ jobs:
             git fetch origin main
             base=$(git rev-parse HEAD^)
             # A later scheduled or manual run can collect using the newer inputs.
-            if ! git diff --quiet "$base" FETCH_HEAD -- scripts web data/watchlist.json data/overrides.json requirements.txt .github/workflows/update.yml; then
+            if ! git diff --quiet "$base" FETCH_HEAD -- scripts web data/watchlist.json data/overrides.json data/domestic/watchlist.json data/domestic/overrides.json requirements.txt .github/workflows/update.yml; then
               echo "superseded=true" >> "$GITHUB_OUTPUT"
               echo "::notice::A newer update changed collection inputs. Skipping this publication."
               exit 0
@@ -90,13 +102,7 @@ jobs:
 
       - name: Assemble Pages site
         if: steps.commit.outputs.superseded != 'true'
-        run: |
-          mkdir -p _site
-          cp -R web/. _site/
-          cp -R data _site/data
-          test -s _site/data/conferences.json
-          test -s _site/data/calendar.ics
-          test -s _site/data/status.json
+        run: python -m scripts.site _site
       - uses: actions/upload-pages-artifact@v3
         if: steps.commit.outputs.superseded != 'true'
         with:

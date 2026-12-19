@@ -11,8 +11,9 @@ function base64(text) {
 
 export class GitHub {
   #token;
-  constructor(owner, repo, token = '') {
+  constructor(owner, repo, token = '', domestic = false) {
     if (![owner,repo].every(s => /^[\w.-]+$/.test(s) && !/^\.+$/.test(s))) throw Error('所有者とリポジトリ名を確認してください');
+    this.dataPath = domestic ? 'data/domestic/' : 'data/';
     this.path = '/repos/' + owner + '/' + repo;
     this.#token = token;
   }
@@ -51,7 +52,7 @@ export class GitHub {
 
   async save(file, summary, change) {
     if (!this.#token || !['watchlist.json','overrides.json'].includes(file)) throw Error('編集にはログインが必要です');
-    const path = 'data/' + file;
+    const path = this.dataPath + file;
     for (let attempt = 0; attempt < 2; attempt++) {
       const {text,sha} = await this.read(path);
       const data = JSON.parse(text);

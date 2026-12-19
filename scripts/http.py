@@ -16,15 +16,19 @@ class Client:
         self.session.headers["User-Agent"] = UA
         self.last = {}
         self.robots = {}
+        self.delays = {}
         self.responses = {}
 
-    def request(self, url):
+    def wait_for_host(self, url):
         host = urlsplit(url).hostname
+        wait = self.last.get(host, -float("inf")) + self.delays.get(host, 1) - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        self.last[host] = time.monotonic()
+
+    def request(self, url):
         for attempt in range(2):
-            wait = self.last.get(host, -1) + 1 - time.monotonic()
-            if wait > 0:
-                time.sleep(wait)
-            self.last[host] = time.monotonic()
+            self.wait_for_host(url)
             try:
                 response = self.session.get(url, timeout=20, allow_redirects=False)
                 if response.status_code < 500 or attempt:
@@ -45,6 +49,9 @@ class Client:
             else:
                 parser.disallow_all = True
             self.robots[robots_url] = parser
+            host = urlsplit(url).hostname
+            # IEICE supplies a site-wide delay without a User-Agent group.
+            self.delays[host] = max(7 if host == "ken.ieice.org" else 1, parser.crawl_delay(UA) or 1)
         return self.robots[robots_url].can_fetch(UA, url)
 
     def get(self, url):

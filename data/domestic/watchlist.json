@@ -1,0 +1,278 @@
+{
+  "schema_version": 4,
+  "series": [
+    {
+      "acronym": "IEICE SS",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "domestic_source": "ieice",
+      "full_name": "ソフトウェアサイエンス研究会",
+      "ieice_schedule": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-ss",
+      "tags": [
+        "研究会"
+      ],
+      "track_hint": null,
+      "updated_at": "2026-12-19T02:45:06.168838+00:00",
+      "updated_by": "local",
+      "url_pattern": null,
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "SES",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "domestic_source": "url_pattern",
+      "full_name": "ソフトウェアエンジニアリングシンポジウム",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ses",
+      "tags": [
+        "シンポジウム",
+        "査読有"
+      ],
+      "track_hint": null,
+      "updated_at": "2026-12-19T02:45:06.168838+00:00",
+      "updated_by": "local",
+      "url_pattern": "https://ses.sigse.jp/{year}/",
+      "urls_by_year": {
+        "2026": [
+          "https://ses.sigse.jp/2026/"
+        ]
+      }
+    },
+    {
+      "acronym": "FOSE",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "domestic_source": "url_pattern",
+      "full_name": "ソフトウェア工学の基礎ワークショップ",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "fose",
+      "tags": [
+        "シンポジウム",
+        "査読有"
+      ],
+      "track_hint": null,
+      "updated_at": "2026-12-19T02:45:06.168838+00:00",
+      "updated_by": "local",
+      "url_pattern": "https://fose.jssst.or.jp/fose{year}/",
+      "urls_by_year": {
+        "2026": [
+          "https://fose.jssst.or.jp/fose2026/"
+        ]
+      }
+    },
+    {
+      "acronym": "DSW",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "domestic_source": "url_pattern",
+      "full_name": "ディペンダブルシステムワークショップ",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "dsw",
+      "tags": [
+        "シンポジウム"
+      ],
+      "track_hint": null,
+      "updated_at": "2026-12-19T02:45:06.168838+00:00",
+      "updated_by": "local",
+      "url_pattern": "https://sites.google.com/site/jssstdsw/dsw{year}",
+      "urls_by_year": {
+        "2026": [
+          "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0"
+        ]
+      }
+    },
+    {
+      "acronym": "JSSST大会",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "domestic_source": "jssst",
+      "full_name": "日本ソフトウェア科学会大会",
+      "note": null,
+      "page_candidates": [
+        "",
+        "cfp/"
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "jssst",
+      "tags": [
+        "シンポジウム"
+      ],
+      "track_hint": null,
+      "updated_at": "2026-12-19T02:45:06.168838+00:00",
+      "updated_by": "local",
+      "url_pattern": null,
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "IPSJ EMB",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "domestic_source": "ipsj",
+      "full_name": "組込みシステム研究会",
+      "ipsj_match": "EMB",
+      "ipsj_submission": "presentation",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ipsj-emb",
+      "tags": [
+        "研究会"
+      ],
+      "track_hint": null,
+      "updated_at": "2026-12-19T02:45:06.168838+00:00",
+      "updated_by": "local",
+      "url_pattern": null,
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "IEICE MSS",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "domestic_source": "ieice",
+      "full_name": "システム数理と応用研究会",
+      "ieice_schedule": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-mss",
+      "tags": [
+        "研究会"
+      ],
+      "track_hint": null,
+      "updated_at": "2026-12-19T02:45:06.168838+00:00",
+      "updated_by": "local",
+      "url_pattern": null,
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "IEICE DC",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "domestic_source": "ieice",
+      "full_name": "ディペンダブルコンピューティング研究会",
+      "ieice_schedule": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-dc",
+      "tags": [
+        "研究会"
+      ],
+      "track_hint": null,
+      "updated_at": "2026-12-19T02:45:06.168838+00:00",
+      "updated_by": "local",
+      "url_pattern": null,
+      "urls_by_year": {}
+    },
+    {
+      "acronym": "IEICE KBSE",
+      "active": true,
+      "categories": [
+        "SE"
+      ],
+      "cycle_hints": null,
+      "domestic_source": "ieice",
+      "full_name": "知能ソフトウェア工学研究会",
+      "ieice_schedule": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+      "note": null,
+      "page_candidates": [
+        ""
+      ],
+      "platform": "generic",
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ieice-kbse",
+      "tags": [
+        "研究会"
+      ],
+      "track_hint": null,
+      "updated_at": "2026-12-19T02:45:06.168838+00:00",
+      "updated_by": "local",
+      "url_pattern": null,
+      "urls_by_year": {}
+    }
+  ]
+}

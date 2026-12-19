@@ -5,7 +5,7 @@ import {stableJson,canonicalJson,hash,snapshot} from '../web/shared/json.js';
 import {diff} from '../web/shared/diff.js';
 import {preview,previewInstant} from '../web/shared/time.js';
 import {GitHub,automatic} from '../web/admin/github.js';
-import {registration} from '../web/admin/register-series.js';
+import {domesticSource,expandPattern,registration} from '../web/admin/register-series.js';
 
 const load = path => JSON.parse(readFileSync(path,'utf8'));
 const zones = load('web/shared/enums.json').tz_labels;
@@ -85,4 +85,14 @@ test('new series can be registered with only an acronym and conference URL', () 
   const listing = registration('Example', 'https://conffinder.com/conference/example-2027', 2026);
   assert.deepEqual(listing.urls_by_year, {});
   assert.equal(listing.conffinder_by_year['2027'], 'https://conffinder.com/conference/example-2027');
+});
+
+test('domestic series use an official URL pattern or a selected schedule source', () => {
+  assert.equal(expandPattern('https://example.org/{year}/ws{yy}', 2027), 'https://example.org/2027/ws27');
+  const ieice = 'https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn';
+  assert.equal(domesticSource('ieice', ieice, '', '').ieice_schedule, ieice);
+  assert.throws(() => domesticSource('ieice', ieice + '&tgs_regid=meeting', '', ''));
+  assert.deepEqual(domesticSource('ipsj', 'unused', ' SE ', 'presentation'), {
+    domestic_source:'ipsj', ieice_schedule:null, ipsj_match:'SE', ipsj_submission:'presentation'
+  });
 });

@@ -6,6 +6,8 @@ import re
 from copy import deepcopy
 from datetime import UTC, datetime
 from pathlib import Path
+from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 from pydantic import ValidationError
 from tempfile import NamedTemporaryFile
 
@@ -14,11 +16,15 @@ from bs4 import BeautifulSoup
 
 from . import config
 from .catalogs import Catalogs, official_url
+from .domestic_schedule import IEICE_HEADERS, IPSJ_CALENDAR, header_rows, ieice_url, parse_ieice, parse_ipsj
 from .extract_section import extract
 from .generate_ics import generate
 from .http import Client, record, unpublished
-from .merge import merge
+from .ieice_browser import IEICEBrowser
+from .jssst import JSSST_DIRECTORY, conference_websites
+from .merge import merge, update_auto
 from .llm.extract import Extractor, PROMPT_VERSION, SCHEMA_VERSION, verified
+from .parsers.domestic import extract as extract_domestic
 from .parsers.event import parse_event
 from .parsers.generic import parse
 from .resolve_urls import eligible, homepage, matches_year, probe_years, researchr_home, urls
@@ -26,6 +32,7 @@ from .review_queue import review
 from .schemas import CacheState, Conferences, Overrides, RunStatus, Watchlist, canonical_json
 from .series_metadata import VERSION as METADATA_VERSION, extract_metadata, with_metadata
 from .validate import warning
+from .venue_access import page_url, resolve_venue, venue_link, venue_key
 
 
 def digest(text):
@@ -61,9 +68,11 @@ def write_files(outputs):
 
 
 class Pipeline:
-    def __init__(self, root, now, client, force, no_llm=False):
-        self.llm = Extractor(enabled=not no_llm)
-        self.root = root
+    def __init__(self, root, now, client, force, no_llm=False, domestic=False, ieice_snapshots=None, ieice_browser=False):
+        self.llm = Extractor(enabled=not no_llm and not domestic)
+        self.domestic = domestic
+        self.data_dir = root / "data" / ("domestic" if domestic else "")
+        self.cache_dir = root / "cache" / ("domestic" if domestic else "")
         self.now = now
         self.stamp = now.isoformat()
         self.client = client
@@ -73,8 +82,13 @@ class Pipeline:
         self.errors = []
         self.scans = {}
         self.finals = {}
-        self.state_path = root / "cache/state.json"
-        self.public_path = root / "data/conferences.json"
+        self.schedule_pages = {}
+        self.venue_links = {}
+        self.venue_locations = {}
+        self.ieice_snapshots = ieice_snapshots or {}
+        self.ieice_browser = IEICEBrowser(client) if domestic and ieice_browser else None
+        self.state_path = self.cache_dir / "state.json"
+        self.public_path = self.data_dir / "conferences.json"
         self.state = CacheState().model_dump()
         if self.state_path.exists():
             raw = self.state_path.read_bytes()
@@ -86,16 +100,16 @@ class Pipeline:
             Conferences.model_validate_json(raw)
             self.previous = {e["id"]: e for e in json.loads(raw)["editions"]}
         self.editions = {}
-        self.overrides = Overrides.model_validate_json((root / "data/overrides.json").read_bytes()).editions
+        self.overrides = Overrides.model_validate_json((self.data_dir / "overrides.json").read_bytes()).editions
 
-    def fetch(self, series, year, url, *, discovered=False):
+    def fetch(self, series, year, url, *, discovered=False, browser=False):
         key = hashlib.sha1(url.encode()).hexdigest()[:12]
         page = self.state["pages"].setdefault(url, dict(
             key=key, final_url=None, content_hash=None, prev_hash=None,
             changed_at=None, ever_succeeded=False, last_success_at=None))
         self.scans[series.series_id, year][url] = page
         try:
-            response = self.client.get(url)
+            response = (self.ieice_browser if browser else self.client).get(url)
         except requests.RequestException as exc:
             record(page, self.stamp, "not_published" if unpublished(exc) else "transient")
             if page["last_status"] != "not_published":
@@ -128,11 +142,17 @@ class Pipeline:
                     known[key] = value
             if preferred or metadata:
                 known["version"] = METADATA_VERSION
+        if self.domestic:
+            self.venue_links[response.url] = [
+                (anchor.get_text(" ", strip=True), link)
+                for anchor in soup.select("a[href]")
+                if (link := page_url(response.url, anchor["href"]))
+            ]
         text, short_text = extract(soup)
         record(page, self.stamp, "ok")
         content_hash = digest(text)
         if content_hash != page["content_hash"]:
-            path = self.root / "cache/pages" / f"{key}.txt"
+            path = self.cache_dir / "pages" / f"{key}.txt"
             if path.exists():
                 self.files[path.with_suffix(".prev.txt")] = path.read_bytes()
             self.files[path] = text.encode()
@@ -140,6 +160,8 @@ class Pipeline:
         return text, short_text, content_hash, response.url
 
     def extract_page(self, series, year, hint, text, final, content_hash):
+        if self.domestic:
+            return extract_domestic(text, year, hint, final), True
         values, issues = parse(text, series, year, hint, final)
         missing_event = ("conference_dates" not in values or
                          not ("place" in values or {"city", "country"} <= values.keys()))
@@ -190,10 +212,10 @@ class Pipeline:
                 return
         fallback.update(values)
 
-    def collect(self, series, year, cycles):
-        self.scans[series.series_id, year] = {}
-        candidates = urls(series, year)
-        home = homepage(series, year)
+    def collect(self, series, year, cycles, edition_urls=None):
+        self.scans.setdefault((series.series_id, year), {})
+        candidates = edition_urls or urls(series, year)
+        home = candidates[0] if edition_urls else homepage(series, year)
         pages = {key: [] for key in cycles}
         warnings = {key: [] for key in cycles}
         cache = self.state["extractions"]
@@ -211,7 +233,7 @@ class Pipeline:
                 home_verified = True
             researchr_landing = url == home and researchr_home(url) == url and (
                 url not in series.urls_by_year.get(str(year), []))
-            if (deadlines_found and str(year) not in series.urls_by_year) or researchr_landing:
+            if not self.domestic and ((deadlines_found and str(year) not in series.urls_by_year) or researchr_landing):
                 event = parse_event(text.splitlines(), series, year, final)
                 for value in event.values():
                     value["_hash"] = content_hash
@@ -220,6 +242,8 @@ class Pipeline:
                 continue
             for key, (_, hint) in cycles.items():
                 token = extraction_key(series, year, content_hash, hint, self.llm.context)
+                if self.domestic:
+                    token = digest("domestic@1:" + token)
                 index = f"{url}|{token}"
                 if self.force or index not in cache:
                     parsed, success = self.extract_page(series, year, hint, text, final, content_hash)
@@ -230,7 +254,7 @@ class Pipeline:
                     parsed = cache[index]["result"]
                 values, issues = deepcopy(parsed)
                 warnings[key].extend(warning(code, field) for code, field in issues)
-                if short:
+                if short and (not self.domestic or not any(field.startswith("deadlines.") for field in values)):
                     warnings[key].append(warning("JS_RENDERED"))
                 for value in values.values():
                     value["_hash"] = content_hash
@@ -240,7 +264,8 @@ class Pipeline:
             if fallback:
                 items.append(deepcopy(fallback))
             if official_origin:
-                source = next((page["deadlines.paper"] for page in items if "deadlines.paper" in page), None)
+                manuscript = "deadlines.manuscript" if self.domestic else "deadlines.paper"
+                source = next((page[manuscript] for page in items if manuscript in page), None)
                 origin = source["source_url"] if source else next(
                     (value["source_url"] for page in items for value in page.values()), official_origin)
                 items[0]["urls.cfp"] = dict(value=origin, source="generic", source_url=origin)
@@ -251,14 +276,155 @@ class Pipeline:
                     items[0]["urls.home"] = dict(value=home, source="generic", source_url=home)
         return pages, warnings
 
+    def schedule_meetings(self, series):
+        ieice = series.domestic_source == "ieice"
+        url = series.ieice_schedule if ieice else IPSJ_CALENDAR
+        if url not in self.schedule_pages:
+            try:
+                if url in self.ieice_snapshots:
+                    source = url
+                    html = self.ieice_snapshots[url].read_bytes()
+                else:
+                    fetcher = self.ieice_browser if ieice and self.ieice_browser else self.client
+                    response = fetcher.get(url)
+                    source, html = response.url, response.content
+                if ieice and not ieice_url(source):
+                    raise ValueError("Unexpected IEICE schedule URL")
+                soup = BeautifulSoup(html, "lxml")
+                if ieice and not next(header_rows(soup, IEICE_HEADERS), None):
+                    raise ValueError("The IEICE HTML does not contain the group schedule table")
+                self.schedule_pages[url] = (soup, source, None)
+            except (OSError, requests.RequestException, ValueError) as exc:
+                self.schedule_pages[url] = (None, url, str(exc))
+        soup, source, error = self.schedule_pages[url]
+        if error:
+            self.errors.append(dict(series_id=series.series_id, stage="schedule", url=url, message=error))
+            return []
+        return (parse_ieice(soup, source) if ieice else
+                parse_ipsj(soup, source, series.ipsj_match or series.acronym, series.ipsj_submission))
+
+    def venue_geography(self, values, previous, *, url=None, event_url=None):
+        def value(field):
+            return (values.get(field) or {}).get("value") or previous.get(field)
+
+        venue = value("venue")
+        if not venue:
+            return {}
+        same_venue = venue_key(venue) == venue_key(previous.get("venue") or "")
+        city, prefecture = ((values.get(field) or {}).get("value")
+                            or (previous.get(field) if same_venue else None)
+                            for field in ("city", "prefecture"))
+        if city and prefecture:
+            return {}
+        source = (values.get("venue") or {}).get("source_url")
+        url = url or venue_link(self.venue_links.get(source or event_url, []), venue)
+        if not url and event_url and source != event_url:
+            url = venue_link(self.venue_links.get(event_url, []), venue)
+        key = (venue_key(venue), url, city, prefecture)
+        if key not in self.venue_locations:
+            self.venue_locations[key] = resolve_venue(self.client, venue, url, city, prefecture)
+        return {field: info for field, info in self.venue_locations[key].items()
+                if not (city if field == "city" else prefecture)}
+
+    def process_schedule(self, series, today):
+        sid = series.series_id
+        previous = {key:edition for key, edition in self.previous.items()
+                    if edition["series_id"] == sid and eligible(edition, today, retain=True)}
+        listed = self.schedule_meetings(series) if series.active else []
+        for item in listed:
+            if not eligible(item.values, today, retain=True):
+                continue
+            key = f"{sid}-{item.year}-e{item.key}"
+            if key not in previous:
+                same_day = [e for e in previous.values() if e.get("occurrence_id") and
+                            (e.get("conference_dates") or {}).get("start") == item.values["conference_dates"]["start"]]
+                unique_day = sum(other.values["conference_dates"]["start"] == item.values["conference_dates"]["start"]
+                                 for other in listed) == 1
+                if len(same_day) == 1 and unique_day:
+                    key = same_day[0]["id"]
+            old = previous.pop(key, {})
+            auto = self.state["auto_values"].setdefault(key, {})
+            values = item.values.copy()
+            if item.detail:
+                values["urls.home"] = dict(value=item.detail, source="generic", source_url=item.detail)
+                values["urls.cfp"] = values["urls.home"].copy()
+            issues = []
+            current = eligible(values, today)
+            if current and item.detail and series.ieice_schedule not in self.ieice_snapshots:
+                self.scans.setdefault((sid, item.year), {})
+                source_series = series.model_copy(update={"auto_metadata":False})
+                if result := self.fetch(source_series, item.year, item.detail,
+                                        browser=bool(self.ieice_browser and series.domestic_source == "ieice")):
+                    text, _, content_hash, final = result
+                    fields, parsed_issues = extract_domestic(text, item.year, None, final)
+                    issues = [warning(code, field) for code, field in parsed_issues if field not in values]
+                    for field, value in fields.items():
+                        values.setdefault(field, dict(value, _hash=content_hash))
+            if series.ieice_schedule not in self.ieice_snapshots:
+                values.update(self.venue_geography(values, old, url=item.venue_url, event_url=item.detail))
+            effective = with_metadata(series, self.state.get("series_metadata", {}).get(sid))
+            edition = merge(effective, item.year, None, key, old, self.overrides.get(key), auto,
+                            [values], issues, self.stamp, current, domestic=True)
+            edition.update(occurrence_id=key.rsplit("-e", 1)[-1], event_title=item.title or None)
+            self.editions[key] = edition
+
+        for key, edit in self.overrides.items():
+            if edit.series_id == sid and edit.create and key not in self.editions:
+                previous.setdefault(key, {"id":key, "year":edit.year, "cycle":edit.cycle})
+
+        # A vanished listing or failed network request must not erase a previous meeting.
+        for key, old in previous.items():
+            auto = self.state["auto_values"].setdefault(key, {})
+            if not auto and key not in self.overrides:
+                self.editions[key] = old
+                continue
+            if series.active and series.ieice_schedule not in self.ieice_snapshots:
+                if location := self.venue_geography({}, old):
+                    update_auto(auto, [location], self.stamp, [])
+            edition = merge(series, old["year"], old["cycle"], key, old, self.overrides.get(key), auto,
+                            [], [], self.stamp, False, domestic=True)
+            for field in ("occurrence_id", "event_title"):
+                if field in old:
+                    edition[field] = old[field]
+            if eligible(edition, today, retain=True):
+                self.editions[key] = edition
+
+    def with_jssst_websites(self, series, current_year):
+        try:
+            response = self.client.get(JSSST_DIRECTORY)
+            soup = BeautifulSoup(response.content, "lxml")
+            websites = conference_websites(soup)
+            if not websites:
+                raise ValueError("The JSSST directory contains no annual conference websites")
+        except (requests.RequestException, ValueError) as exc:
+            self.errors.append(dict(series_id=series.series_id, stage="directory",
+                                    url=JSSST_DIRECTORY, message=str(exc)))
+            websites = {str(item["year"]): item["urls"]["home"]
+                        for item in self.previous.values()
+                        if item["series_id"] == series.series_id and official_url(item["urls"]["home"])}
+        candidates = {**series.urls_by_year}
+        for year, home in websites.items():
+            if int(year) >= current_year:
+                candidates[year] = [home, *(urljoin(home.rstrip("/") + "/", path)
+                                            for path in series.page_candidates if path)]
+        return series.model_copy(update={"urls_by_year": candidates, "url_pattern": None})
+
     def process(self, series):
         sid = series.series_id
-        today = self.now.date()
+        today = self.now.astimezone(ZoneInfo("Asia/Tokyo")).date() if self.domestic else self.now.date()
+        if self.domestic:
+            if series.domestic_source in ("ieice", "ipsj"):
+                self.process_schedule(series, today)
+                return
+            if series.domestic_source == "jssst" and series.active:
+                series = self.with_jssst_websites(series, today.year)
         targets = {}
         if series.active:
             probes = self.state["probes"].setdefault(sid, {})
             years = set(probe_years(self.now, probes))
             years.update(int(year) for year in series.conffinder_by_year if int(year) >= today.year)
+            if self.domestic and series.domestic_source == "jssst":
+                years = {int(year) for year in series.urls_by_year if int(year) >= today.year}
             for year in sorted(years):
                 for number, hint in enumerate(series.cycle_hints or [None], 1):
                     cycle = number if series.cycle_hints else None
@@ -271,21 +437,42 @@ class Pipeline:
         for key, edit in self.overrides.items():
             if edit.series_id == sid and edit.create:
                 targets.setdefault(key, (edit.year, edit.cycle, None))
+                if self.domestic and series.active:
+                    scheduled.add(key)
         for year in sorted({row[0] for row in targets.values()}):
             matching = {k:(c,h) for k,(y,c,h) in targets.items() if y == year}
             current = {k:v for k,v in matching.items() if k in scheduled and eligible(
                 self.previous.get(k, {"year":year}), today)}
             pages, warnings = {}, {}
-            if current:
-                pages, warnings = self.collect(series, year, current)
+            shared = current.copy()
+            if self.domestic:
+                for key in current:
+                    edit = self.overrides.get(key)
+                    links = [edit.fields[name].input for name in ("urls.home", "urls.cfp")
+                             if edit and name in edit.fields and edit.fields[name].input]
+                    if links:
+                        found, issues = self.collect(series, year, {key:(current[key][0], None)},
+                                                     list(dict.fromkeys(links)))
+                        pages.update(found)
+                        warnings.update(issues)
+                        shared.pop(key)
+            if shared:
+                found, issues = self.collect(series, year, shared)
+                pages.update(found)
+                warnings.update(issues)
             for key, (cycle, _) in matching.items():
                 old = self.previous.get(key, {})
                 edit = self.overrides.get(key)
                 auto = self.state["auto_values"].setdefault(key, {})
                 if not (pages.get(key) or old or (edit and edit.create)):
                     continue
+                if self.domestic and series.active:
+                    page_values = {field: val for page in reversed(pages.get(key, [])) for field, val in page.items()}
+                    location = self.venue_geography(page_values, old)
+                    if location:
+                        update_auto(auto, [location], self.stamp, [])
                 edition = merge(series, year, cycle, key, old, edit, auto, pages.get(key, []),
-                                warnings.get(key, []), self.stamp, key in current)
+                                warnings.get(key, []), self.stamp, key in current, domestic=self.domestic)
                 if not auto and not (edit and (edit.create or edit.fields)):
                     continue
                 if eligible(edition, today, retain=True):
@@ -308,7 +495,7 @@ class Pipeline:
                                       categories=effective.categories, tags=effective.tags)
 
     def run(self, only=None, dry_run=False):
-        series = Watchlist.model_validate_json((self.root / "data/watchlist.json").read_bytes()).series
+        series = Watchlist.model_validate_json((self.data_dir / "watchlist.json").read_bytes()).series
         for item in series:
             previous = {k:e for k,e in self.previous.items() if e["series_id"] == item.series_id}
             if only and item.series_id not in only:
@@ -345,14 +532,14 @@ class Pipeline:
                       changed_pages=sum(p["changed_at"] == self.stamp for p in self.state["pages"].values()))
         status = dict(last_run=self.stamp, counts=counts, errors=self.errors,
                       run_url=f"https://github.com/{config.REPOSITORY}/actions/runs/{run_id}" if run_id else None,
-                      review_queue=review(editions, self.scans, self.now),
+                      review_queue=review(editions, self.scans, self.now, domestic=self.domestic),
                       llm=self.llm.stats)
         for path, model, value in [(self.public_path, Conferences, public),
                                    (self.state_path, CacheState, self.state),
-                                   (self.root / "data/status.json", RunStatus, status)]:
+                                   (self.data_dir / "status.json", RunStatus, status)]:
             self.files[path] = encode(value)
             model.model_validate_json(self.files[path])
-        self.files[self.root / "data/calendar.ics"] = generate(editions)
+        self.files[self.data_dir / "calendar.ics"] = generate(editions, domestic=self.domestic)
         if not dry_run:
             write_files(self.files)
         return status
@@ -361,12 +548,30 @@ class Pipeline:
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--only")
+    parser.add_argument("--ieice-browser", action="store_true", help="Collect IEICE public programmes with local macOS WebKit")
+    parser.add_argument("--ieice-snapshot", nargs=2, action="append", default=[],
+                        metavar=("IEICE_URL", "HTML"), help="Read an IEICE group schedule saved in a browser")
+    parser.add_argument("--dataset", choices=("international", "domestic", "both"), default="international")
     for flag in ("dry-run", "force", "no-llm"):
         parser.add_argument("--" + flag, action="store_true")
     args = parser.parse_args()
-    pipeline = Pipeline(config.ROOT, datetime.now(UTC), Client(), args.force, no_llm=args.no_llm)
-    status = pipeline.run(args.only.split(",") if args.only else None, args.dry_run)
-    print(json.dumps(status, ensure_ascii=False, indent=2))
+    if (args.ieice_snapshot or args.ieice_browser) and args.dataset == "international":
+        parser.error("IEICE collection options require --dataset domestic or both")
+    snapshots = {}
+    for url, path in args.ieice_snapshot:
+        if not ieice_url(url):
+            parser.error("--ieice-snapshot requires the configured IEICE group schedule URL")
+        if url in snapshots:
+            parser.error("Only one snapshot can be supplied per IEICE URL")
+        snapshots[url] = Path(path)
+    datasets = ("international", "domestic") if args.dataset == "both" else (args.dataset,)
+    for dataset in datasets:
+        pipeline = Pipeline(config.ROOT, datetime.now(UTC), Client(), args.force, no_llm=args.no_llm,
+                            domestic=dataset == "domestic",
+                            ieice_snapshots=snapshots if dataset == "domestic" else None,
+                            ieice_browser=args.ieice_browser)
+        status = pipeline.run(args.only.split(",") if args.only else None, args.dry_run)
+        print(json.dumps(status, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

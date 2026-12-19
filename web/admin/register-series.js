@@ -38,3 +38,26 @@ export function registration(acronymInput, urlInput, currentYear) {
     track_hint:null, cycle_hints:null, note:null
   };
 }
+
+export function expandPattern(pattern, year) {
+  return pattern.replaceAll('{year}', String(year)).replaceAll('{yy}', String(year).slice(-2));
+}
+
+export function domesticSource(method, ieice, match, submission) {
+  let url = null;
+  if (method === 'ieice') {
+    try {
+      url = new URL(ieice.trim());
+    } catch {
+      throw Error('IEICE研究会の一覧URLを入力してください');
+    }
+    const groups = url.searchParams.getAll('tgid');
+    if (url.origin !== 'https://ken.ieice.org' || url.username || url.password ||
+        url.pathname !== '/ken/program/index.php' || groups.length !== 1 ||
+        !/^IEICE-[A-Z0-9_-]+$/.test(groups[0]) || url.searchParams.has('tgs_regid')) {
+      throw Error('IEICE研究会の一覧URL（tgid=IEICE-…）を入力してください');
+    }
+  }
+  return {domestic_source:method, ieice_schedule:url?.href ?? null,
+    ipsj_match:match.trim() || null, ipsj_submission:submission || null};
+}

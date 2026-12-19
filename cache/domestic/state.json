@@ -1,0 +1,2667 @@
+{
+  "auto_values": {
+    "dsw-2026": {
+      "city": {
+        "generic": {
+          "content_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+            "evidence": "会場: 日本大学 駿河台キャンパス （東京都千代田区）",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "value": "千代田区"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+            "end": "2026-12-01",
+            "evidence": "日程: 202 6 年12月1 6 日 ( 水 )・1 7 日 ( 木 )",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "start": "2026-12-01"
+          }
+        }
+      },
+      "deadlines.manuscript": {
+        "generic": {
+          "content_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+            "evidence": "論文投稿締切 2026年12月11日 (金)",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-12-11T23:59:59+09:00"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+            "evidence": "インタラクティブ発表申込み締切 ~~2026年11月27日 (金)~~ 2026年12月7日 (月)",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-12-07T23:59:59+09:00"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+            "evidence": "会場: 日本大学 駿河台キャンパス （東京都千代田区）",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "value": "東京都"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "value": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "value": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+            "evidence": "会場: 日本大学 駿河台キャンパス （東京都千代田区）",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "value": "日本大学 駿河台キャンパス (東京都千代田区)"
+          }
+        }
+      }
+    },
+    "fose-2026": {
+      "deadlines.registration": {
+        "generic": {
+          "content_hash": "b5cb4b802865e651292b609c669c5bcd01eee952a94674789e5da143487cacaa",
+          "observed_at": "2026-12-19T02:22:12.605109+00:00",
+          "value": {
+            "_hash": "b5cb4b802865e651292b609c669c5bcd01eee952a94674789e5da143487cacaa",
+            "evidence": "2026/11/12 お知らせ | FOSE2026を開催しました（参加登録者数 115 名）．",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://fose.jssst.or.jp/fose2026/",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-11-12T23:59:59+09:00"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:22:53.780694+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://fose.jssst.or.jp/fose2026/cfp.html",
+            "value": "https://fose.jssst.or.jp/fose2026/cfp.html"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:22:53.780694+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://fose.jssst.or.jp/fose2026/cfp.html",
+            "value": "https://fose.jssst.or.jp/fose2026/cfp.html"
+          }
+        }
+      }
+    },
+    "ieice-dc-2026-e009d67a75a5ba4dd": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒113-8654 文京区本郷7",
+            "source": "generic",
+            "source_url": "https://www.u-tokyo.ac.jp/campusmap/cam01_04_16_j.html",
+            "value": "文京区"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "end": "2026-05-14",
+            "evidence": "2026年5月13日(水) - 5月14日(木)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "start": "2026-05-13"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "東京大学武田先端知ビル５階 (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "[ 4月22日(水) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-04-22T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "東京大学武田先端知ビル５階 (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "東京大学武田先端知ビル５階 (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "東京大学武田先端知ビル５階 (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "東京都"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "東京大学武田先端知ビル５階 (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "東京大学武田先端知ビル５階"
+          }
+        }
+      }
+    },
+    "ieice-dc-2026-e165eeaf55b9f5da3": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "住所 〒982-0241 宮城県仙台市太白区秋保町湯元字行沢1-2",
+            "source": "generic",
+            "source_url": "https://www.sentabi.jp/spots/179",
+            "value": "仙台市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "end": "2026-06-03",
+            "evidence": "2026年6月1日(月) - 6月3日(水)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "start": "2026-06-01"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "秋保リゾートホテルクレセント (宮城県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "[ 4月3日(金) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-04-03T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "秋保リゾートホテルクレセント (宮城県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "秋保リゾートホテルクレセント (宮城県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "秋保リゾートホテルクレセント (宮城県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "宮城県"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=19cb1006ef6c17464392d393ced39f48643f9c2d42a62461e3c8150060dba278&tgid=IEICE-DC",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=19cb1006ef6c17464392d393ced39f48643f9c2d42a62461e3c8150060dba278&tgid=IEICE-DC"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=19cb1006ef6c17464392d393ced39f48643f9c2d42a62461e3c8150060dba278&tgid=IEICE-DC",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=19cb1006ef6c17464392d393ced39f48643f9c2d42a62461e3c8150060dba278&tgid=IEICE-DC"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "秋保リゾートホテルクレセント (宮城県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "秋保リゾートホテルクレセント"
+          }
+        }
+      }
+    },
+    "ieice-dc-2026-e22b8d3a5598334e3": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "住所 〒506-0032高山市千島町900−1",
+            "source": "generic",
+            "source_url": "https://www.pref.gifu.lg.jp/page/17805.html",
+            "value": "高山市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "end": "2026-08-07",
+            "evidence": "2026年8月5日(水) - 8月7日(金)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "start": "2026-08-05"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "飛騨・世界生活文化センター（通称：飛騨センター） (岐阜県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "[ 5月19日(火) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-05-19T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "飛騨・世界生活文化センター（通称：飛騨センター） (岐阜県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "飛騨・世界生活文化センター（通称：飛騨センター） (岐阜県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "飛騨・世界生活文化センター（通称：飛騨センター） (岐阜県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "岐阜県"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=6d8a7f427b86e61b62ee3c80b6ceb98cb4afa32c347ea78d780b6759911b1685&tgid=IEICE-DC",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=6d8a7f427b86e61b62ee3c80b6ceb98cb4afa32c347ea78d780b6759911b1685&tgid=IEICE-DC"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=6d8a7f427b86e61b62ee3c80b6ceb98cb4afa32c347ea78d780b6759911b1685&tgid=IEICE-DC",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=6d8a7f427b86e61b62ee3c80b6ceb98cb4afa32c347ea78d780b6759911b1685&tgid=IEICE-DC"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "飛騨・世界生活文化センター（通称：飛騨センター） (岐阜県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "飛騨・世界生活文化センター（通称：飛騨センター）"
+          }
+        }
+      }
+    },
+    "ieice-dc-2026-e6b3c1984fb083200": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒900-8678 沖縄県那覇市久茂地2",
+            "source": "generic",
+            "source_url": "https://okinawatimes.jp/recruit/",
+            "value": "那覇市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "end": "2026-12-11",
+            "evidence": "2026年12月11日(金)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "start": "2026-12-11"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "沖縄タイムスビル５階会議室 (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "[ 10月16日(金) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-10-16T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "沖縄タイムスビル５階会議室 (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "沖縄タイムスビル５階会議室 (沖縄県)"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "沖縄タイムスビル５階会議室 (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "沖縄県"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2116d57d2426491be5b7ce72666f8124fc902c3f2422c102400ef02c94bcddca&tgid=IEICE-DC",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2116d57d2426491be5b7ce72666f8124fc902c3f2422c102400ef02c94bcddca&tgid=IEICE-DC"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2116d57d2426491be5b7ce72666f8124fc902c3f2422c102400ef02c94bcddca&tgid=IEICE-DC",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2116d57d2426491be5b7ce72666f8124fc902c3f2422c102400ef02c94bcddca&tgid=IEICE-DC"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "沖縄タイムスビル５階会議室 (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "沖縄タイムスビル５階会議室"
+          }
+        }
+      }
+    },
+    "ieice-dc-2026-ed00e20887cbd9d63": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "〒060-0001 北海道札幌市中央区北1",
+            "source": "generic",
+            "source_url": "https://kyobun.org/access.html",
+            "value": "札幌市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "end": "2026-12-04",
+            "evidence": "2026年12月2日(水) - 12月4日(金)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "start": "2026-12-02"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館(札幌) (北海道)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "[ 9月18日(金) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-09-18T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館(札幌) (北海道)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "札幌市教育文化会館(札幌) (北海道)"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館(札幌) (北海道)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "北海道"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=355b9e4b4c4793390de201960594717f2ce1882b16305f716094582c4d28838c&tgid=IEICE-DC",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=355b9e4b4c4793390de201960594717f2ce1882b16305f716094582c4d28838c&tgid=IEICE-DC"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=355b9e4b4c4793390de201960594717f2ce1882b16305f716094582c4d28838c&tgid=IEICE-DC",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=355b9e4b4c4793390de201960594717f2ce1882b16305f716094582c4d28838c&tgid=IEICE-DC"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館(札幌) (北海道)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "札幌市教育文化会館(札幌)"
+          }
+        }
+      }
+    },
+    "ieice-dc-2027-e270652b49a39f658": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒100-0101 東京都大島町元町1",
+            "source": "generic",
+            "source_url": "https://www.town.oshima.tokyo.jp/soshiki/soumu/public-office.html",
+            "value": "大島町"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "end": "2027-03-30",
+            "evidence": "2027年3月28日(日) - 3月30日(火)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "start": "2027-03-28"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "大島町開発総合センター (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "[1月19日(火)]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2027-01-19T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "大島町開発総合センター (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "大島町開発総合センター (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "大島町開発総合センター (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "東京都"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "大島町開発総合センター (東京都, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "大島町開発総合センター"
+          }
+        }
+      }
+    },
+    "ieice-dc-2027-ee17130c696c4e959": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒105-0011 東京都港区芝公園3",
+            "source": "generic",
+            "source_url": "https://www.jspmi.or.jp/kaigishitsu/access.html",
+            "value": "港区"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "end": "2027-02-22",
+            "evidence": "2027年2月22日(月)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "start": "2027-02-22"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "機械振興会館 (東京都)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "[ 12月17日(木) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-12-17T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "機械振興会館 (東京都)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "機械振興会館 (東京都)"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "機械振興会館 (東京都)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "東京都"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2cab1ad92decc38487ec4410497e0abf710c6290dc52a808700d1337a1fe43c3&tgid=IEICE-DC",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2cab1ad92decc38487ec4410497e0abf710c6290dc52a808700d1337a1fe43c3&tgid=IEICE-DC"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2cab1ad92decc38487ec4410497e0abf710c6290dc52a808700d1337a1fe43c3&tgid=IEICE-DC",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2cab1ad92decc38487ec4410497e0abf710c6290dc52a808700d1337a1fe43c3&tgid=IEICE-DC"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:36:49.171037+00:00",
+          "value": {
+            "evidence": "機械振興会館 (東京都)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+            "value": "機械振興会館"
+          }
+        }
+      }
+    },
+    "ieice-kbse-2026-edc8f42fd7f169d47": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "北海道札幌市",
+            "source": "generic",
+            "source_url": "https://www.kyobun.org/",
+            "value": "札幌市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2026-07-24",
+            "evidence": "2026年7月22日(水) - 7月24日(金)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "start": "2026-07-22"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[ 5月20日(水) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-05-20T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "北海道"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-KBSE",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-KBSE"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-KBSE",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-KBSE"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "札幌市教育文化会館"
+          }
+        }
+      }
+    },
+    "ieice-kbse-2026-ee71d3c776f574388": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒790-8577愛媛県松山市道後樋又1",
+            "source": "generic",
+            "source_url": "https://www.ehime-u.ac.jp/",
+            "value": "松山市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2026-11-20",
+            "evidence": "2026年11月19日(木) - 11月20日(金)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "start": "2026-11-19"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "愛媛大学 校友会館 (愛媛県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[ 8月31日(月) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-08-31T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "愛媛大学 校友会館 (愛媛県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "愛媛大学 校友会館 (愛媛県)"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "愛媛大学 校友会館 (愛媛県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "愛媛県"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=fbfcf9cab0283f86ab3d6f35f620a1200cb902292e0a17078cfc14465ff8ccc0&tgid=IEICE-KBSE",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=fbfcf9cab0283f86ab3d6f35f620a1200cb902292e0a17078cfc14465ff8ccc0&tgid=IEICE-KBSE"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=fbfcf9cab0283f86ab3d6f35f620a1200cb902292e0a17078cfc14465ff8ccc0&tgid=IEICE-KBSE",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=fbfcf9cab0283f86ab3d6f35f620a1200cb902292e0a17078cfc14465ff8ccc0&tgid=IEICE-KBSE"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "愛媛大学 校友会館 (愛媛県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "愛媛大学 校友会館"
+          }
+        }
+      }
+    },
+    "ieice-kbse-2027-ea44e09a8619a84b6": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒536-8525 大阪府大阪市城東区森之宮2",
+            "source": "generic",
+            "source_url": "https://www.omu.ac.jp/about/campus/morinomiya",
+            "value": "大阪市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2027-01-10",
+            "evidence": "2027年1月9日(土) - 1月10日(日)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "start": "2027-01-09"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "大阪公立大学 森之宮キャンパス (大阪府)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[ 11月13日(金) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-11-13T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "大阪公立大学 森之宮キャンパス (大阪府)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "大阪公立大学 森之宮キャンパス (大阪府)"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "大阪公立大学 森之宮キャンパス (大阪府)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "大阪府"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=792275e33e7460daf7c11b9e018af630d82d147a098ced99eb5a7d5c16e398bf&tgid=IEICE-KBSE",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=792275e33e7460daf7c11b9e018af630d82d147a098ced99eb5a7d5c16e398bf&tgid=IEICE-KBSE"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=792275e33e7460daf7c11b9e018af630d82d147a098ced99eb5a7d5c16e398bf&tgid=IEICE-KBSE",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=792275e33e7460daf7c11b9e018af630d82d147a098ced99eb5a7d5c16e398bf&tgid=IEICE-KBSE"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "大阪公立大学 森之宮キャンパス (大阪府)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "大阪公立大学 森之宮キャンパス"
+          }
+        }
+      }
+    },
+    "ieice-kbse-2027-ee3f413f80278cb17": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒907-0004 沖縄県石垣市登野城2",
+            "source": "generic",
+            "source_url": "https://ohamanobumoto.net/access/",
+            "value": "石垣市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2027-03-19",
+            "evidence": "2027年3月18日(木) - 3月19日(金) (予定)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "start": "2027-03-18"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "大濱信泉記念館（石垣島） (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[1月12日(火)]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2027-01-12T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "大濱信泉記念館（石垣島） (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "大濱信泉記念館（石垣島） (沖縄県)"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "大濱信泉記念館（石垣島） (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "沖縄県"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "大濱信泉記念館（石垣島） (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+            "value": "大濱信泉記念館（石垣島）"
+          }
+        }
+      }
+    },
+    "ieice-mss-2026-e0efa29f42291ea29": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒900-0033 沖縄県那覇市久米2",
+            "source": "generic",
+            "source_url": "https://www.okiseikan.or.jp/user.php?CMD=115401600000000",
+            "value": "那覇市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2026-06-12",
+            "evidence": "2026年6月11日(木) - 6月12日(金)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "start": "2026-06-11"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "沖縄県青年会館 会議室（梯梧の間（2F）） (沖縄県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[ 4月18日(土) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-04-18T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "沖縄県青年会館 会議室（梯梧の間（2F）） (沖縄県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "沖縄県青年会館 会議室（梯梧の間（2F）） (沖縄県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "沖縄県青年会館 会議室（梯梧の間（2F）） (沖縄県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "沖縄県"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4210706c31af803e76141cbe9e645e0f4c860aecad4f2ea325b7d4ec251c242a&tgid=IEICE-MSS",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4210706c31af803e76141cbe9e645e0f4c860aecad4f2ea325b7d4ec251c242a&tgid=IEICE-MSS"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4210706c31af803e76141cbe9e645e0f4c860aecad4f2ea325b7d4ec251c242a&tgid=IEICE-MSS",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4210706c31af803e76141cbe9e645e0f4c860aecad4f2ea325b7d4ec251c242a&tgid=IEICE-MSS"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "沖縄県青年会館 会議室（梯梧の間（2F）） (沖縄県, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "沖縄県青年会館 会議室（梯梧の間（2F））"
+          }
+        }
+      }
+    },
+    "ieice-mss-2026-e199fb3170dfef5a2": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒690-0003 島根県松江市朝日町4",
+            "source": "generic",
+            "source_url": "https://www.matsue-terrsa.jp/%E6%9D%BE%E6%B1%9F%E3%83%86%E3%83%AB%E3%82%B5%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/%E4%BA%A4%E9%80%9A%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+            "value": "松江市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2026-11-13",
+            "evidence": "2026年11月12日(木) - 11月13日(金)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "start": "2026-11-12"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "松江テルサ (島根県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[ 9月11日(金) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-09-11T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "松江テルサ (島根県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "松江テルサ (島根県)"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "松江テルサ (島根県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "島根県"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=99104443e8093727fa90e7a8861b0f811e4fe37f6b26694b740bde747842e4ad&tgid=IEICE-MSS",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=99104443e8093727fa90e7a8861b0f811e4fe37f6b26694b740bde747842e4ad&tgid=IEICE-MSS"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=99104443e8093727fa90e7a8861b0f811e4fe37f6b26694b740bde747842e4ad&tgid=IEICE-MSS",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=99104443e8093727fa90e7a8861b0f811e4fe37f6b26694b740bde747842e4ad&tgid=IEICE-MSS"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "松江テルサ (島根県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "松江テルサ"
+          }
+        }
+      }
+    },
+    "ieice-mss-2027-e5eca99033df8bfac": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒630-8501 奈良市登大路町3",
+            "source": "generic",
+            "source_url": "https://www.pref.nara.lg.jp/n102/15735.html",
+            "value": "奈良市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2027-03-17",
+            "evidence": "2027年3月16日(火) - 3月17日(水)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "start": "2027-03-16"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "エルトピア奈良 (奈良県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[1月8日(金)]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2027-01-08T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "エルトピア奈良 (奈良県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "エルトピア奈良 (奈良県)"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "エルトピア奈良 (奈良県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "奈良県"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "エルトピア奈良 (奈良県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "エルトピア奈良"
+          }
+        }
+      }
+    },
+    "ieice-mss-2027-ef1a902c87a95dd22": {
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2027-01-07",
+            "evidence": "2027年1月7日(木)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "start": "2027-01-07"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[ 11月18日(水) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-11-18T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "オンライン開催",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+            "value": "オンライン開催"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=22626ae9cddd77e8c1889e321e87d41fa83e90ce84ecf48ea1d57e8f63eea146&tgid=IEICE-MSS",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=22626ae9cddd77e8c1889e321e87d41fa83e90ce84ecf48ea1d57e8f63eea146&tgid=IEICE-MSS"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=22626ae9cddd77e8c1889e321e87d41fa83e90ce84ecf48ea1d57e8f63eea146&tgid=IEICE-MSS",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=22626ae9cddd77e8c1889e321e87d41fa83e90ce84ecf48ea1d57e8f63eea146&tgid=IEICE-MSS"
+          }
+        }
+      }
+    },
+    "ieice-ss-2026-e35913cafb9c984d4": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "高知県高知市",
+            "source": "generic",
+            "source_url": "https://www.kochi-tech.ac.jp/about/contact/",
+            "value": "高知市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2026-12-11",
+            "evidence": "2026年12月10日(木) - 12月11日(金)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "start": "2026-12-10"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "高知工科大学 永国寺キャンパス (高知県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[ 10月13日(火) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-10-13T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "高知工科大学 永国寺キャンパス (高知県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "高知工科大学 永国寺キャンパス (高知県)"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "高知工科大学 永国寺キャンパス (高知県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "高知県"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4af97f1842e4cbf648c23372091a7c3281801cc073b34f93c4bfa2a1fd4d45b0&tgid=IEICE-SS",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4af97f1842e4cbf648c23372091a7c3281801cc073b34f93c4bfa2a1fd4d45b0&tgid=IEICE-SS"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4af97f1842e4cbf648c23372091a7c3281801cc073b34f93c4bfa2a1fd4d45b0&tgid=IEICE-SS",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=4af97f1842e4cbf648c23372091a7c3281801cc073b34f93c4bfa2a1fd4d45b0&tgid=IEICE-SS"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "高知工科大学 永国寺キャンパス (高知県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "高知工科大学 永国寺キャンパス"
+          }
+        }
+      }
+    },
+    "ieice-ss-2026-edc8f42fd7f169d47": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "北海道札幌市",
+            "source": "generic",
+            "source_url": "https://www.kyobun.org/",
+            "value": "札幌市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2026-07-24",
+            "evidence": "2026年7月22日(水) - 7月24日(金)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "start": "2026-07-22"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[ 5月20日(水) ]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-05-20T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "北海道"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-SS",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-SS"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-SS",
+            "value": "https://ken.ieice.org/ken/program/index.php?tgs_regid=9599107d9f9e66cdd1b69baa2dd3b46a91d6a18621fc549c4c264c744bcaf234&tgid=IEICE-SS"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "札幌市教育文化会館 (北海道, オンライン) （ハイブリッド開催，主：現地開催，副：オンライン開催）",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "札幌市教育文化会館"
+          }
+        }
+      }
+    },
+    "ieice-ss-2027-eef44a82b6eefe959": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "沖縄県那覇市",
+            "source": "generic",
+            "source_url": "https://www.pref.okinawa.jp/bunkakoryu/bunkageijutsu/1023582/1017734.html",
+            "value": "那覇市"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2027-03-06",
+            "evidence": "2027年3月4日(木) - 3月6日(土)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "start": "2027-03-04"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "沖縄県立博物館・美術館 (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "[1月8日(金)]",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2027-01-08T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "沖縄県立博物館・美術館 (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "沖縄県立博物館・美術館 (沖縄県)"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "沖縄県立博物館・美術館 (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "沖縄県"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "沖縄県立博物館・美術館 (沖縄県)",
+            "source": "generic",
+            "source_url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+            "value": "沖縄県立博物館・美術館"
+          }
+        }
+      }
+    },
+    "ipsj-emb-2027-e5aebc10ac00a656a": {
+      "city": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒100-0101 東京都大島町元町1",
+            "source": "generic",
+            "source_url": "https://www.town.oshima.tokyo.jp/soshiki/soumu/public-office.html",
+            "value": "大島町"
+          }
+        }
+      },
+      "conference_dates": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "end": "2027-03-30",
+            "evidence": "3月28日(日)～3月30日(火)",
+            "source": "generic",
+            "source_url": "https://www.ipsj.or.jp/cgi-bin/ipsj_calendar.cgi",
+            "start": "2027-03-28"
+          }
+        }
+      },
+      "country": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〔関東〕大島町開発総合センター and オンライン",
+            "source": "generic",
+            "source_url": "https://www.ipsj.or.jp/cgi-bin/ipsj_calendar.cgi",
+            "value": "日本"
+          }
+        }
+      },
+      "deadlines.presentation": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "1月19日(火)",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://www.ipsj.or.jp/cgi-bin/ipsj_calendar.cgi",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2027-01-19T23:59:59+09:00"
+          }
+        }
+      },
+      "place": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "大島町開発総合センター and オンライン",
+            "source": "generic",
+            "source_url": "https://www.ipsj.or.jp/cgi-bin/ipsj_calendar.cgi",
+            "value": "大島町開発総合センター and オンライン"
+          }
+        }
+      },
+      "prefecture": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〒100-0101 東京都大島町元町1",
+            "source": "generic",
+            "source_url": "https://www.town.oshima.tokyo.jp/soshiki/soumu/public-office.html",
+            "value": "東京都"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html",
+            "value": "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html",
+            "value": "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html"
+          }
+        }
+      },
+      "venue": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:35:01.475400+00:00",
+          "value": {
+            "evidence": "〔関東〕大島町開発総合センター and オンライン",
+            "source": "generic",
+            "source_url": "https://www.ipsj.or.jp/cgi-bin/ipsj_calendar.cgi",
+            "value": "大島町開発総合センター"
+          }
+        }
+      }
+    },
+    "jssst-2026": {
+      "conference_dates": {
+        "generic": {
+          "content_hash": "15b84271287d382a84095bf34e241a6fdd0cfca555f5e573ca9e8167c33129bc",
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "_hash": "15b84271287d382a84095bf34e241a6fdd0cfca555f5e573ca9e8167c33129bc",
+            "end": "2026-09-10",
+            "evidence": "開催日程：2026年9月7日(月)～9月10日(木)",
+            "source": "generic",
+            "source_url": "https://jssst2026.wordpress.com/",
+            "start": "2026-09-07"
+          }
+        }
+      },
+      "deadlines.manuscript": {
+        "generic": {
+          "content_hash": "3893a8d4690fca1f70cffd25b864b0fbb8866a06eb5cc4d6f7e15fc2c483ca6d",
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "_hash": "3893a8d4690fca1f70cffd25b864b0fbb8866a06eb5cc4d6f7e15fc2c483ca6d",
+            "evidence": "講演論文原稿締切 | 2026年8月10日(月)",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://jssst2026.wordpress.com/cfp/",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-08-10T23:59:59+09:00"
+          }
+        }
+      },
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://jssst2026.wordpress.com/cfp/",
+            "value": "https://jssst2026.wordpress.com/cfp/"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:26:37.631226+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://jssst2026.wordpress.com/",
+            "value": "https://jssst2026.wordpress.com/"
+          }
+        }
+      }
+    },
+    "ses-2026": {
+      "urls.cfp": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:22:53.780694+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ses.sigse.jp/2026/",
+            "value": "https://ses.sigse.jp/2026/"
+          }
+        }
+      },
+      "urls.home": {
+        "generic": {
+          "content_hash": null,
+          "observed_at": "2026-12-19T02:22:53.780694+00:00",
+          "value": {
+            "source": "generic",
+            "source_url": "https://ses.sigse.jp/2026/",
+            "value": "https://ses.sigse.jp/2026/"
+          }
+        }
+      }
+    }
+  },
+  "extractions": {
+    "https://fose.jssst.or.jp/fose2026/cfp.html|fd487bb45b9fe4f5b16a15a9339b032960e77f2468a76804ec7aa56264b0e102": {
+      "content_hash": "222d186b3b4a9c0a9b452cd37f53a3daedf338d3dddd83589221993c97e50cfd",
+      "edition_id": "fose-2026",
+      "extraction_key": "fd487bb45b9fe4f5b16a15a9339b032960e77f2468a76804ec7aa56264b0e102",
+      "processed_at": "2026-12-19T02:22:53.780694+00:00",
+      "result": [
+        {},
+        []
+      ]
+    },
+    "https://fose.jssst.or.jp/fose2026/|29d2d9ae9a314d78c2597299d3e2274e7fc8d9352b7b765d6774506ad9f7c655": {
+      "content_hash": "b5cb4b802865e651292b609c669c5bcd01eee952a94674789e5da143487cacaa",
+      "edition_id": "fose-2026",
+      "extraction_key": "29d2d9ae9a314d78c2597299d3e2274e7fc8d9352b7b765d6774506ad9f7c655",
+      "processed_at": "2026-12-19T02:22:12.605109+00:00",
+      "result": [
+        {
+          "deadlines.registration": {
+            "evidence": "2026/11/12 お知らせ | FOSE2026を開催しました（参加登録者数 115 名）．",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://fose.jssst.or.jp/fose2026/",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-11-12T23:59:59+09:00"
+          }
+        },
+        []
+      ]
+    },
+    "https://jssst2026.wordpress.com/cfp/|775633e2d4512ddbc9be43e68b7d6c77aa4fc8ae5a92ce0c472d38e4bb3906a2": {
+      "content_hash": "3893a8d4690fca1f70cffd25b864b0fbb8866a06eb5cc4d6f7e15fc2c483ca6d",
+      "edition_id": "jssst-2026",
+      "extraction_key": "775633e2d4512ddbc9be43e68b7d6c77aa4fc8ae5a92ce0c472d38e4bb3906a2",
+      "processed_at": "2026-12-19T02:26:37.631226+00:00",
+      "result": [
+        {
+          "conference_dates": {
+            "end": "2026-09-10",
+            "evidence": "開催日程：2026年9月7日(月)～9月10日(木)",
+            "source": "generic",
+            "source_url": "https://jssst2026.wordpress.com/cfp/",
+            "start": "2026-09-07"
+          },
+          "deadlines.manuscript": {
+            "evidence": "講演論文原稿締切 | 2026年8月10日(月)",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://jssst2026.wordpress.com/cfp/",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-08-10T23:59:59+09:00"
+          }
+        },
+        [
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.presentation"
+          ]
+        ]
+      ]
+    },
+    "https://jssst2026.wordpress.com/|aa63cebf266cc60687ae7a80b7d2ab4c52072458cb45b3751319cfd19cd0d64c": {
+      "content_hash": "15b84271287d382a84095bf34e241a6fdd0cfca555f5e573ca9e8167c33129bc",
+      "edition_id": "jssst-2026",
+      "extraction_key": "aa63cebf266cc60687ae7a80b7d2ab4c52072458cb45b3751319cfd19cd0d64c",
+      "processed_at": "2026-12-19T02:26:37.631226+00:00",
+      "result": [
+        {
+          "conference_dates": {
+            "end": "2026-09-10",
+            "evidence": "開催日程：2026年9月7日(月)～9月10日(木)",
+            "source": "generic",
+            "source_url": "https://jssst2026.wordpress.com/",
+            "start": "2026-09-07"
+          }
+        },
+        []
+      ]
+    },
+    "https://ses.sigse.jp/2026/|a32bc7a991137e390bfd966ed215ead231199316d2f4c3f2d2676ece9b135b15": {
+      "content_hash": "b600f220c4338cde45d8c8205c1344fe5102c971cd221453665e5f2937ea969e",
+      "edition_id": "ses-2026",
+      "extraction_key": "a32bc7a991137e390bfd966ed215ead231199316d2f4c3f2d2676ece9b135b15",
+      "processed_at": "2026-12-19T02:22:12.605109+00:00",
+      "result": [
+        {},
+        [
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.presentation"
+          ],
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.manuscript"
+          ]
+        ]
+      ]
+    },
+    "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0|6cfdc1bb0a5bd7cb7dad90fa63b64458ea6ceaacc62af25c78aaa4b8fb5ee2c7": {
+      "content_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+      "edition_id": "dsw-2026",
+      "extraction_key": "6cfdc1bb0a5bd7cb7dad90fa63b64458ea6ceaacc62af25c78aaa4b8fb5ee2c7",
+      "processed_at": "2026-12-19T02:26:37.631226+00:00",
+      "result": [
+        {
+          "city": {
+            "evidence": "会場: 日本大学 駿河台キャンパス （東京都千代田区）",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "value": "千代田区"
+          },
+          "conference_dates": {
+            "end": "2026-12-01",
+            "evidence": "日程: 202 6 年12月1 6 日 ( 水 )・1 7 日 ( 木 )",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "start": "2026-12-01"
+          },
+          "deadlines.manuscript": {
+            "evidence": "論文投稿締切 2026年12月11日 (金)",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-12-11T23:59:59+09:00"
+          },
+          "deadlines.presentation": {
+            "evidence": "インタラクティブ発表申込み締切 ~~2026年11月27日 (金)~~ 2026年12月7日 (月)",
+            "precision": "datetime",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "time_assumed": true,
+            "tz_assumed": false,
+            "tz_label": "JST",
+            "value": "2026-12-07T23:59:59+09:00"
+          },
+          "prefecture": {
+            "evidence": "会場: 日本大学 駿河台キャンパス （東京都千代田区）",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "value": "東京都"
+          },
+          "venue": {
+            "evidence": "会場: 日本大学 駿河台キャンパス （東京都千代田区）",
+            "source": "generic",
+            "source_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+            "value": "日本大学 駿河台キャンパス (東京都千代田区)"
+          }
+        },
+        [
+          [
+            "AMBIGUOUS_TRACK",
+            "deadlines.registration"
+          ]
+        ]
+      ]
+    }
+  },
+  "llm_cache": {},
+  "pages": {
+    "https://fose.jssst.or.jp/fose2026/": {
+      "changed_at": "2026-12-19T02:22:12.605109+00:00",
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": "b5cb4b802865e651292b609c669c5bcd01eee952a94674789e5da143487cacaa",
+      "ever_succeeded": true,
+      "fetched_at": "2026-12-19T02:22:12.605109+00:00",
+      "final_url": "https://fose.jssst.or.jp/fose2026/",
+      "key": "e40dff5bd4b1",
+      "last_status": "ok",
+      "last_success_at": "2026-12-19T02:22:12.605109+00:00",
+      "prev_hash": null
+    },
+    "https://fose.jssst.or.jp/fose2026/cfp.html": {
+      "changed_at": "2026-12-19T02:22:53.780694+00:00",
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": "222d186b3b4a9c0a9b452cd37f53a3daedf338d3dddd83589221993c97e50cfd",
+      "ever_succeeded": true,
+      "fetched_at": "2026-12-19T02:22:53.780694+00:00",
+      "final_url": "https://fose.jssst.or.jp/fose2026/cfp.html",
+      "key": "454af10cc3c9",
+      "last_status": "ok",
+      "last_success_at": "2026-12-19T02:22:53.780694+00:00",
+      "prev_hash": null
+    },
+    "https://fose.jssst.or.jp/fose2027/": {
+      "changed_at": null,
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": null,
+      "ever_succeeded": false,
+      "fetched_at": "2026-12-19T02:35:01.475400+00:00",
+      "final_url": null,
+      "key": "ed5d42b0c3fa",
+      "last_status": "not_published",
+      "last_success_at": null,
+      "prev_hash": null
+    },
+    "https://fose.jssst.or.jp/fose2028/": {
+      "changed_at": null,
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": null,
+      "ever_succeeded": false,
+      "fetched_at": "2026-12-19T02:22:12.605109+00:00",
+      "final_url": null,
+      "key": "6d7964005f02",
+      "last_status": "not_published",
+      "last_success_at": null,
+      "prev_hash": null
+    },
+    "https://jssst2026.wordpress.com/": {
+      "changed_at": "2026-12-19T02:26:37.631226+00:00",
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": "15b84271287d382a84095bf34e241a6fdd0cfca555f5e573ca9e8167c33129bc",
+      "ever_succeeded": true,
+      "fetched_at": "2026-12-19T02:26:37.631226+00:00",
+      "final_url": "https://jssst2026.wordpress.com/",
+      "key": "29512ae945c2",
+      "last_status": "ok",
+      "last_success_at": "2026-12-19T02:26:37.631226+00:00",
+      "prev_hash": null
+    },
+    "https://jssst2026.wordpress.com/cfp/": {
+      "changed_at": "2026-12-19T02:26:37.631226+00:00",
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": "3893a8d4690fca1f70cffd25b864b0fbb8866a06eb5cc4d6f7e15fc2c483ca6d",
+      "ever_succeeded": true,
+      "fetched_at": "2026-12-19T02:26:37.631226+00:00",
+      "final_url": "https://jssst2026.wordpress.com/cfp/",
+      "key": "4ebfbbf93607",
+      "last_status": "ok",
+      "last_success_at": "2026-12-19T02:26:37.631226+00:00",
+      "prev_hash": null
+    },
+    "https://jssst2027.wordpress.com/": {
+      "changed_at": null,
+      "consecutive_failures": 0,
+      "consecutive_transient": 1,
+      "content_hash": null,
+      "ever_succeeded": false,
+      "fetched_at": "2026-12-19T02:26:37.631226+00:00",
+      "final_url": null,
+      "key": "1d2ef3219746",
+      "last_status": "transient",
+      "last_success_at": null,
+      "prev_hash": null
+    },
+    "https://jssst2027.wordpress.com/cfp/": {
+      "changed_at": null,
+      "consecutive_failures": 0,
+      "consecutive_transient": 1,
+      "content_hash": null,
+      "ever_succeeded": false,
+      "fetched_at": "2026-12-19T02:26:37.631226+00:00",
+      "final_url": null,
+      "key": "61acc944fb3f",
+      "last_status": "transient",
+      "last_success_at": null,
+      "prev_hash": null
+    },
+    "https://jssst2028.wordpress.com/": {
+      "changed_at": null,
+      "consecutive_failures": 0,
+      "consecutive_transient": 1,
+      "content_hash": null,
+      "ever_succeeded": false,
+      "fetched_at": "2026-12-19T02:26:37.631226+00:00",
+      "final_url": null,
+      "key": "e24a852b5b83",
+      "last_status": "transient",
+      "last_success_at": null,
+      "prev_hash": null
+    },
+    "https://jssst2028.wordpress.com/cfp/": {
+      "changed_at": null,
+      "consecutive_failures": 0,
+      "consecutive_transient": 1,
+      "content_hash": null,
+      "ever_succeeded": false,
+      "fetched_at": "2026-12-19T02:26:37.631226+00:00",
+      "final_url": null,
+      "key": "3447717a0b79",
+      "last_status": "transient",
+      "last_success_at": null,
+      "prev_hash": null
+    },
+    "https://ken.ieice.org/ken/program/index.php?tgs_regid=22626ae9cddd77e8c1889e321e87d41fa83e90ce84ecf48ea1d57e8f63eea146&tgid=IEICE-MSS": {
+      "changed_at": "2026-12-19T02:26:37.631226+00:00",
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": "d4ee2c8cbd663137007f3fce08d27fdad7bc2c0f9cee9da2320917668a85a335",
+      "ever_succeeded": true,
+      "fetched_at": "2026-12-19T02:35:01.475400+00:00",
+      "final_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=22626ae9cddd77e8c1889e321e87d41fa83e90ce84ecf48ea1d57e8f63eea146&tgid=IEICE-MSS",
+      "key": "b2559df13b4f",
+      "last_status": "ok",
+      "last_success_at": "2026-12-19T02:35:01.475400+00:00",
+      "prev_hash": null
+    },
+    "https://ken.ieice.org/ken/program/index.php?tgs_regid=2cab1ad92decc38487ec4410497e0abf710c6290dc52a808700d1337a1fe43c3&tgid=IEICE-DC": {
+      "changed_at": "2026-12-19T02:26:37.631226+00:00",
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": "19e1c466e6f4363efe8038ebdcd34116a9d70e8acda4ac35480dbc2b28a89595",
+      "ever_succeeded": true,
+      "fetched_at": "2026-12-19T02:36:49.171037+00:00",
+      "final_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=2cab1ad92decc38487ec4410497e0abf710c6290dc52a808700d1337a1fe43c3&tgid=IEICE-DC",
+      "key": "d65a3d3fb6cf",
+      "last_status": "ok",
+      "last_success_at": "2026-12-19T02:36:49.171037+00:00",
+      "prev_hash": null
+    },
+    "https://ken.ieice.org/ken/program/index.php?tgs_regid=792275e33e7460daf7c11b9e018af630d82d147a098ced99eb5a7d5c16e398bf&tgid=IEICE-KBSE": {
+      "changed_at": "2026-12-19T02:26:37.631226+00:00",
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": "63a58c50ea7968610535615d18204d2f5163c2be26fb86556bc10ecc904f12e1",
+      "ever_succeeded": true,
+      "fetched_at": "2026-12-19T02:35:01.475400+00:00",
+      "final_url": "https://ken.ieice.org/ken/program/index.php?tgs_regid=792275e33e7460daf7c11b9e018af630d82d147a098ced99eb5a7d5c16e398bf&tgid=IEICE-KBSE",
+      "key": "0a26d6297942",
+      "last_status": "ok",
+      "last_success_at": "2026-12-19T02:35:01.475400+00:00",
+      "prev_hash": null
+    },
+    "https://ses.sigse.jp/2026/": {
+      "changed_at": "2026-12-19T02:22:12.605109+00:00",
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": "b600f220c4338cde45d8c8205c1344fe5102c971cd221453665e5f2937ea969e",
+      "ever_succeeded": true,
+      "fetched_at": "2026-12-19T02:22:53.780694+00:00",
+      "final_url": "https://ses.sigse.jp/2026/",
+      "key": "f22655f3ec47",
+      "last_status": "ok",
+      "last_success_at": "2026-12-19T02:22:53.780694+00:00",
+      "prev_hash": null
+    },
+    "https://ses.sigse.jp/2027/": {
+      "changed_at": null,
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": null,
+      "ever_succeeded": false,
+      "fetched_at": "2026-12-19T02:35:01.475400+00:00",
+      "final_url": null,
+      "key": "c664e1ec6d3d",
+      "last_status": "not_published",
+      "last_success_at": null,
+      "prev_hash": null
+    },
+    "https://ses.sigse.jp/2028/": {
+      "changed_at": null,
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": null,
+      "ever_succeeded": false,
+      "fetched_at": "2026-12-19T02:22:12.605109+00:00",
+      "final_url": null,
+      "key": "b73a91a08f45",
+      "last_status": "not_published",
+      "last_success_at": null,
+      "prev_hash": null
+    },
+    "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0": {
+      "changed_at": "2026-12-19T02:26:37.631226+00:00",
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": "ec2811764279d96ff21379f638a6605ebc00aee3f89fab0aa29168c98552e7ff",
+      "ever_succeeded": true,
+      "fetched_at": "2026-12-19T02:26:37.631226+00:00",
+      "final_url": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+      "key": "2e150733f070",
+      "last_status": "ok",
+      "last_success_at": "2026-12-19T02:26:37.631226+00:00",
+      "prev_hash": null
+    },
+    "https://sites.google.com/site/jssstdsw/dsw2027": {
+      "changed_at": null,
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": null,
+      "ever_succeeded": false,
+      "fetched_at": "2026-12-19T02:35:01.475400+00:00",
+      "final_url": null,
+      "key": "282b3000bdb4",
+      "last_status": "not_published",
+      "last_success_at": null,
+      "prev_hash": null
+    },
+    "https://sites.google.com/site/jssstdsw/dsw2028": {
+      "changed_at": null,
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": null,
+      "ever_succeeded": false,
+      "fetched_at": "2026-12-19T02:26:37.631226+00:00",
+      "final_url": null,
+      "key": "33e1e84c0a5d",
+      "last_status": "not_published",
+      "last_success_at": null,
+      "prev_hash": null
+    },
+    "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html": {
+      "changed_at": "2026-12-19T02:26:37.631226+00:00",
+      "consecutive_failures": 0,
+      "consecutive_transient": 0,
+      "content_hash": "23a3b50cf176bea99ab95de99256699737e158878a095f7a8d33ed9b78fe969f",
+      "ever_succeeded": true,
+      "fetched_at": "2026-12-19T02:35:01.475400+00:00",
+      "final_url": "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html",
+      "key": "b3d3258a7968",
+      "last_status": "ok",
+      "last_success_at": "2026-12-19T02:35:01.475400+00:00",
+      "prev_hash": null
+    }
+  },
+  "probes": {
+    "dsw": {
+      "2028": "2026-12-19T02:26:37.631226+00:00"
+    },
+    "fose": {
+      "2028": "2026-12-19T02:22:12.605109+00:00"
+    },
+    "jssst": {
+      "2028": "2026-12-19T02:26:37.631226+00:00"
+    },
+    "ses": {
+      "2028": "2026-12-19T02:22:12.605109+00:00"
+    }
+  },
+  "schema_version": 4,
+  "series_metadata": {}
+}

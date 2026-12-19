@@ -54,3 +54,14 @@ test('conference start sorting works both ways and puts unscheduled conferences 
   assert.deepEqual(view('start'), [first, second, sample]);
   assert.deepEqual(view('start-desc'), [second, first, sample]);
 });
+
+test('domestic next deadline excludes participation registration unless enabled', () => {
+  const domestic = {...sample, deadlines:{
+    presentation:{value:'2027-02-03T17:00:00+09:00'},
+    manuscript:{value:'2027-02-09T23:59:59+09:00'},
+    registration:{value:'2027-02-01T23:59:59+09:00'}
+  }};
+  const view = deadlineFields => filterEditions([domestic], {query:'', deadlineFields}, now)[0];
+  assert.equal(view(['presentation','manuscript']).next.key, 'presentation');
+  assert.equal(view(['presentation','manuscript','registration']).next.key, 'registration');
+});

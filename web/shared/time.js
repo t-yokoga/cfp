@@ -22,8 +22,8 @@ export function remaining(ms) {
   return Math.floor(minutes / 1440) + '日 ' + Math.floor(minutes / 60) % 24 + '時間';
 }
 
-export function nextDeadline(edition, now) {
-  const dates = ['abstract', 'paper'].filter(key => edition.deadlines[key]).map(key => ({
+export function nextDeadline(edition, now, fields = ['abstract', 'paper']) {
+  const dates = fields.filter(key => edition.deadlines[key]).map(key => ({
     key, item: edition.deadlines[key], at: Date.parse(edition.deadlines[key].value)
   })).sort((a, b) => a.at - b.at);
   return dates.find(date => date.at > now) ?? dates.at(-1) ?? null;
@@ -36,9 +36,9 @@ export function filterEditions(editions, filters, now) {
   for (const edition of editions) {
     if (!filters.paused && !edition.meta.monitoring) continue;
     if (filters.category && !edition.categories.includes(filters.category)) continue;
-    if (query && ![edition.acronym, edition.full_name, edition.venue, edition.city, edition.country,
+    if (query && ![edition.acronym, edition.full_name, edition.venue, edition.city, edition.prefecture, edition.country,
       edition.place, ...(edition.tags || [])].some(value => value?.toLowerCase().includes(query))) continue;
-    const next = nextDeadline(edition, now);
+    const next = nextDeadline(edition, now, filters.deadlineFields);
     const closed = next !== null && next.at <= now;
     const end = edition.conference_dates?.end;
     const ended = end && end < today;

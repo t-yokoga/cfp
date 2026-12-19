@@ -391,3 +391,259 @@ def test_ended_edition_refreshes_metadata_without_recollecting_deadlines(project
         <p>International Conference on Software Engineering and Formal Methods (SEFM)</p>""")
     assert second["full_name"] == "International Conference on Software Engineering and Formal Methods"
     assert second["deadlines"] == first["deadlines"]
+
+
+@responses.activate
+def test_domestic_pipeline_uses_separate_data_and_round_urls(project):
+    domestic = project / "data/domestic"
+    domestic.mkdir()
+    item = series(urls_by_year={})
+    (domestic / "watchlist.json").write_text(json.dumps(
+        dict(schema_version=4, series=[item.model_dump(mode="json")])))
+    first = URL + "round1"
+    second = URL + "round2"
+    audit = dict(by="test", at=NOW.isoformat())
+    overrides = {f"sample-2027-c{i}":dict(create=True, series_id="sample", year=2027, cycle=i,
+                                         fields={"urls.home":dict(audit, input=url)})
+                 for i, url in enumerate((first, second), 1)}
+    (domestic / "overrides.json").write_text(json.dumps(dict(schema_version=4, editions=overrides)))
+    responses.get("https://example.org/robots.txt", status=404)
+    for url, month in ((first, 2), (second, 4)):
+        responses.get(url, body=f"""<h1>研究会 2027</h1><table>
+          <tr><th>会期</th><td>2027年{month}月20日〜21日</td></tr>
+          <tr><th>発表申込締切</th><td>{month}月5日 17:00</td></tr>
+          <tr><th>原稿提出締切</th><td>{month}月10日</td></tr>
+          <tr><th>参加登録締切</th><td>{month}月1日</td></tr>
+          <tr><th>会場</th><td>中央会議室</td></tr>
+          </table>""")
+
+    pipeline = Pipeline(project, NOW, Client(), False, domestic=True)
+    report = pipeline.run()
+    assert not report["errors"]
+    assert not (project / "data/conferences.json").exists()
+    assert (project / "cache/domestic/state.json").exists()
+    for event, month in zip(pipeline.editions.values(), (2, 4), strict=True):
+        assert event["deadlines"]["presentation"]["value"] == f"2027-{month:02d}-05T17:00:00+09:00"
+        assert event["deadlines"]["manuscript"]["time_assumed"]
+        assert event["deadlines"]["registration"]["value"] == f"2027-{month:02d}-01T23:59:59+09:00"
+        assert event["conference_dates"]["end"] == f"2027-{month:02d}-21"
+        assert event["venue"] == "中央会議室"
+    events = Calendar.from_ical((domestic / "calendar.ics").read_bytes()).walk("VEVENT")
+    assert len(events) == 8
+    assert all(str(event["uid"]).startswith("domestic-") for event in events)
+    registration = next(event for event in events if "参加登録" in event["summary"])
+    assert registration["dtstart"].params["VALUE"] == "DATE"
+
+
+@responses.activate
+def test_domestic_ieice_schedule_tracks_distinct_meetings_and_survives_failure(project):
+    domestic = project / "data/domestic"
+    domestic.mkdir()
+    url = "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn"
+    past = "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&tgs_regid=first"
+    item = series(domestic_source="ieice", ieice_schedule=url, urls_by_year={})
+    (domestic / "watchlist.json").write_text(json.dumps(dict(schema_version=4, series=[item.model_dump(mode="json")])))
+    (domestic / "overrides.json").write_text('{"schema_version":4,"editions":{}}')
+    responses.get("https://ken.ieice.org/robots.txt", status=404)
+    responses.get(url, body=f"""<table><tr>
+      <th>開催日</th><th>開催地</th><th>テーマ</th><th>共催/併催</th><th>発表申込締切</th><th>選択してください</th>
+      </tr><tr><td>2026年12月10日(木)<br>- 12月11日(金)</td><td><a href="/">第一会場</a></td>
+      <td>研究テーマA</td><td></td><td>[<s>10月13日(火)</s>]</td><td><a href="{past}">開催プログラム</a></td>
+      </tr><tr><td>2027年3月4日(木)<br>- 3月6日(土)</td><td><a href="/">第二会場</a></td>
+      <td>研究テーマB</td><td></td><td>[1月8日(金)]</td><td>
+      <a href="/ken/form/index.php?tgid=IEICE-SS&amp;tgs_regid=second">発表申込受付中</a></td></tr></table>""")
+    pipeline = Pipeline(project, NOW, Client(), False, domestic=True)
+    pipeline.run()
+    by_year = {e["year"]:e for e in pipeline.editions.values()}
+    assert by_year[2026]["deadlines"]["presentation"]["value"] == "2026-10-13T23:59:59+09:00"
+    upcoming = by_year[2027]
+    assert upcoming["conference_dates"]["end"] == "2027-03-06"
+    assert upcoming["venue"] == "第二会場"
+    assert upcoming["event_title"] == "研究テーマB"
+    assert upcoming["deadlines"]["manuscript"] is None
+    assert all("form/index.php" not in call.request.url for call in responses.calls)
+    responses.replace(responses.GET, url, status=403)
+    retry = Pipeline(project, NOW + timedelta(days=1), Client(), False, domestic=True)
+    report = retry.run()
+    assert report["errors"][0]["stage"] == "schedule"
+    assert retry.editions[upcoming["id"]]["conference_dates"] == upcoming["conference_dates"]
+
+
+@responses.activate
+def test_domestic_ipsj_calendar_matches_group_and_follows_event_details(project):
+    from scripts.domestic_schedule import IPSJ_CALENDAR
+
+    domestic = project / "data/domestic"
+    domestic.mkdir()
+    items = [series(series_id="dbs", acronym="DBS", domestic_source="ipsj", urls_by_year={}),
+             series(series_id="ai", acronym="AI", domestic_source="ipsj", urls_by_year={})]
+    (domestic / "watchlist.json").write_text(json.dumps(
+        dict(schema_version=4, series=[item.model_dump(mode="json") for item in items])))
+    (domestic / "overrides.json").write_text('{"schema_version":4,"editions":{}}')
+    responses.get("https://www.ipsj.or.jp/robots.txt", status=404)
+    responses.get(IPSJ_CALENDAR, body="""<strong>2027年</strong><table><tr>
+      <td>開催日</td><td>名称</td><td>論文等応募締切日</td><td>参加締切日</td><td>開催地</td></tr>
+      <tr><td>1月20日(水)～1月21日(木)</td><td><a href="/kenkyukai/event/dbs184.html">〔DBS184IFAT165〕合同研究発表会</a></td>
+      <td>11月16日(月)</td><td>当日可 ※早期割引は12/23迄</td><td>〔関西〕第一会場</td></tr>
+      <tr><td>1月25日(月)</td><td>AIシンポジウム</td><td>11月5日(木)</td><td>1月15日(金)</td><td>第二会場</td></tr></table>""")
+    detail = "https://www.ipsj.or.jp/kenkyukai/event/dbs184.html"
+    responses.get(detail, body='<h1>DBS研究発表会 2027</h1><p>原稿締切: 2026年12月14日 17:00</p>')
+    pipeline = Pipeline(project, NOW, Client(), False, domestic=True)
+    report = pipeline.run()
+    assert not report["errors"]
+    records = {e["series_id"]: e for e in pipeline.editions.values()}
+    assert records["dbs"]["deadlines"]["presentation"]["value"] == "2026-11-16T23:59:59+09:00"
+    assert records["dbs"]["deadlines"]["manuscript"]["source_url"] == detail
+    assert records["dbs"]["deadlines"]["registration"] is None
+    assert records["ai"]["deadlines"]["manuscript"]["value"] == "2026-11-05T23:59:59+09:00"
+    assert records["ai"]["deadlines"]["registration"]["value"] == "2027-01-15T23:59:59+09:00"
+    assert sum(call.request.url == IPSJ_CALENDAR for call in responses.calls) == 1
+
+
+def test_domestic_ieice_browser_snapshot_works_without_direct_access(project, monkeypatch):
+    domestic = project / "data/domestic"
+    domestic.mkdir()
+    source = "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn"
+    item = series(domestic_source="ieice", ieice_schedule=source, urls_by_year={})
+    (domestic / "watchlist.json").write_text(json.dumps(dict(schema_version=4, series=[item.model_dump(mode="json")])))
+    (domestic / "overrides.json").write_text('{"schema_version":4,"editions":{}}')
+    snapshot = project / "saved.html"
+    snapshot.write_text("""<meta charset="utf-8"><table>
+      <tr><td>開催日</td><td>開催地</td><td>テーマ</td><td>発表申込締切</td><td>選択してください</td></tr>
+      <tr><td>2027年3月4日(木)<br>- 3月6日(土)</td><td><a href="https://okimu.jp/">沖縄県立博物館・美術館</a> (沖縄県)</td><td>研究会</td><td>[1月8日(金)]</td>
+      <td><a href="https://ken.ieice.org/ken/program/index.php?tgs_regid=sample&amp;tgid=IEICE-SS">開催プログラム</a></td>
+      </tr></table>""")
+    client = Client()
+
+    def no_network(url):
+        pytest.fail(f"Browser snapshot unexpectedly requested {url}")
+
+    monkeypatch.setattr(client, "get", no_network)
+    pipeline = Pipeline(project, NOW, client, False, domestic=True, ieice_snapshots={source:snapshot})
+    status = pipeline.run()
+    assert status["errors"] == []
+    edition, = pipeline.editions.values()
+    assert (edition["city"], edition["prefecture"]) == ("那覇市", "沖縄県")
+    assert edition["conference_dates"]["source_url"] == source
+    assert edition["conference_dates"]["start"] == "2027-03-04"
+    assert edition["deadlines"]["presentation"]["value"] == "2027-01-08T23:59:59+09:00"
+
+    snapshot.write_text("<h1>403 Forbidden</h1>")
+    retry = Pipeline(project, NOW, client, False, domestic=True, ieice_snapshots={source:snapshot})
+    assert retry.run()["errors"][0]["stage"] == "schedule"
+    assert retry.editions[edition["id"]]["conference_dates"] == edition["conference_dates"]
+
+
+def test_domestic_ieice_browser_collects_live_html_through_adapter(project, monkeypatch):
+    from types import SimpleNamespace
+    from scripts.ieice_browser import IEICEBrowser
+
+    domestic = project / "data/domestic"
+    domestic.mkdir()
+    source = "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn"
+    item = series(domestic_source="ieice", ieice_schedule=source, urls_by_year={})
+    (domestic / "watchlist.json").write_text(json.dumps(dict(schema_version=4, series=[item.model_dump(mode="json")])))
+    (domestic / "overrides.json").write_text('{"schema_version":4,"editions":{}}')
+    html = """<table><tr><th>開催日</th><th>開催地</th><th>テーマ</th><th>発表申込締切</th></tr>
+      <tr><td>2027年3月4日～6日</td><td>会議室</td><td>研究会</td><td>1月8日</td></tr></table>"""
+
+    def browser_get(self, url):
+        assert url == source
+        return SimpleNamespace(url=url, content=html.encode(), encoding="UTF-8")
+
+    client = Client()
+    monkeypatch.setattr(client, "get", lambda url: pytest.fail(f"Unexpected direct request {url}"))
+    monkeypatch.setattr(IEICEBrowser, "get", browser_get)
+    pipeline = Pipeline(project, NOW, client, False, domestic=True, ieice_browser=True)
+    assert pipeline.run()["errors"] == []
+    edition, = pipeline.editions.values()
+    assert edition["conference_dates"]["end"] == "2027-03-06"
+    assert edition["deadlines"]["presentation"]["value"] == "2027-01-08T23:59:59+09:00"
+
+
+@responses.activate
+def test_jssst_uses_announced_website_and_switches_without_guessing(project):
+    from scripts.jssst import JSSST_DIRECTORY
+
+    domestic = project / "data/domestic"
+    domestic.mkdir()
+    item = series(series_id="jssst", domestic_source="jssst", urls_by_year={}, page_candidates=[""])
+    (domestic / "watchlist.json").write_text(json.dumps(
+        dict(schema_version=4, series=[item.model_dump(mode="json")])))
+    (domestic / "overrides.json").write_text('{"schema_version":4,"editions":{}}')
+    responses.get("https://www.jssst.or.jp/robots.txt", status=404)
+
+    def directory(link=""):
+        return f"""<div class="conf_list">
+        <h3>日本ソフトウェア科学会第44回大会</h3><p class="date">2026/12/10</p>
+        <p>2027年9月7日～9月9日</p>{link}</div>
+        <div class="conf_list">
+        <h3>日本ソフトウェア科学会第43回大会</h3><p class="date">2026/03/09</p>
+        <p>大会ウェブサイト：<a href="https://annual.example/previous/">公式サイト</a></p>
+        <p>2026年9月8日～9月10日</p></div>"""
+
+    listing = responses.get(JSSST_DIRECTORY, body=directory())
+    responses.get("https://annual.example/robots.txt", status=404)
+    responses.get("https://annual.example/previous/", body="<h1>大会 2026</h1><p>会期: 2026年9月8日～9月10日</p>")
+    first = Pipeline(project, NOW, Client(), False, domestic=True)
+    assert not first.run()["errors"]
+    assert set(first.editions) == {"jssst-2026"}
+    assert {call.request.url for call in responses.calls} == {
+        "https://www.jssst.or.jp/robots.txt", JSSST_DIRECTORY,
+        "https://annual.example/robots.txt", "https://annual.example/previous/",
+    }
+
+    for slug in ("next", "official"):
+        home = f"https://annual.example/{slug}/"
+        listing.body = directory(f'<p>大会ウェブサイト：<a href="{home}">開催案内</a></p>')
+        responses.get(home, body="<h1>大会 2027</h1><p>会期: 2027年9月7日～9月9日</p>"
+                      "<p>発表申込: 2027年7月20日 17:00</p>")
+        pipeline = Pipeline(project, NOW, Client(), False, domestic=True)
+        assert not pipeline.run()["errors"]
+        edition = pipeline.editions["jssst-2027"]
+        assert edition["urls"]["home"] == home
+        assert edition["conference_dates"]["start"] == "2027-09-07"
+        assert edition["deadlines"]["presentation"]["source_url"] == home
+
+
+@responses.activate
+def test_domestic_schedule_backfills_ended_meeting_from_venue_access(project):
+    domestic = project / "data/domestic"
+    domestic.mkdir()
+    source = "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn"
+    item = series(domestic_source="ieice", ieice_schedule=source, urls_by_year={})
+    (domestic / "watchlist.json").write_text(json.dumps(
+        dict(schema_version=4, series=[item.model_dump(mode="json")])))
+    (domestic / "overrides.json").write_text('{"schema_version":4,"editions":{}}')
+    responses.get("https://ken.ieice.org/robots.txt", status=404)
+    responses.get("https://venue.example/robots.txt", status=404)
+    responses.get(source, body="""<table><tr><td>開催日</td><td>開催地</td><td>テーマ</td>
+      <td>発表申込締切</td></tr><tr><td>2026年11月20日(金)</td>
+      <td><a href="https://venue.example/">テスト会館</a> (神奈川県)</td>
+      <td>研究会</td><td>10月1日(木)</td></tr></table>""")
+    home = responses.get("https://venue.example/", status=503)
+    first = Pipeline(project, NOW, Client(), False, domestic=True)
+    assert not first.run()["errors"]
+    edition, = first.editions.values()
+    assert edition["city"] is None
+
+    home.status = 200
+    home.body = '<a href="/guide">交通アクセス</a>'
+    access = "https://venue.example/guide"
+    responses.get(access, body="<h1>交通アクセス</h1><p>〒210-0001 神奈川県川崎市川崎区本町1-2</p>")
+    second = Pipeline(project, NOW, Client(), False, domestic=True)
+    assert not second.run()["errors"]
+    updated = second.editions[edition["id"]]
+    assert (updated["city"], updated["prefecture"]) == ("川崎市", "神奈川県")
+    assert second.state["auto_values"][edition["id"]]["city"]["generic"]["value"]["source_url"] == access
+    assert updated["deadlines"] == edition["deadlines"]
+
+
+def test_venue_access_ignores_ambiguous_addresses():
+    from scripts.venue_access import geography
+
+    source = "https://venue.example/guide"
+    soup = BeautifulSoup("""<p>〒100-0001 東京都千代田区千代田1</p>
+      <p>〒210-0001 神奈川県川崎市川崎区本町1-2</p>""", "lxml")
+    assert geography(soup, source) == {}
+    assert geography(soup, source, prefecture="神奈川県")["city"]["value"] == "川崎市"

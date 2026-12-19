@@ -60,3 +60,5 @@ blockquote { margin:6px 0; padding:4px 0; overflow-wrap:anywhere }
 }
 
 pre { white-space:pre-wrap; max-height:320px; overflow:auto; font:13px/1.6 monospace }
+
+main [hidden] { display:none }

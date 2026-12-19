@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "changed_pages": 0,
+    "editions": 23,
+    "series": 9,
+    "warnings": 32
+  },
+  "errors": [],
+  "last_run": "2026-12-19T02:36:49.171037+00:00",
+  "llm": {
+    "calls": {
+      "compatible": 0,
+      "gemini": 0
+    },
+    "rate_limited": [],
+    "skipped_pages": 0
+  },
+  "review_queue": [
+    {
+      "edition_id": "ipsj-emb-2027-e5aebc10ac00a656a",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "ipsj-emb",
+      "year": 2027
+    }
+  ],
+  "run_url": null
+}

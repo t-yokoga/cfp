@@ -37,7 +37,9 @@ export async function hash(value) {
 
 export function snapshot(edition) {
   const deadlines = {};
-  for (const key of ['abstract', 'paper', 'notification']) {
+  const keys = ['abstract', 'paper', 'notification', ...['presentation', 'manuscript', 'registration']
+    .filter(key => key in edition.deadlines)];
+  for (const key of keys) {
     const item = edition.deadlines[key];
     if (!item) deadlines[key] = null;
     else if (key === 'notification') deadlines[key] = {date:item.value, precision:'date'};

@@ -1,12 +1,12 @@
 from datetime import datetime, timedelta
 
-from .config import ENUMS
+from .config import DOMESTIC_FIELDS, ENUMS
 from .parsers.generic import choose, comparable
 from .schemas import snapshot_hash
 from .timeutil import deadline
 from .validate import validate, warning
 
-LOCATION_FIELDS = ("place", "venue", "city", "country")
+LOCATION_FIELDS = ("place", "venue", "city", "prefecture", "country")
 PRIORITY = ["researchr", "generic", "llm", "catalog"]
 
 
@@ -19,7 +19,8 @@ def manual(key, value):
     if key == "deadlines.notification":
         return dict(info, value=str(value.date), precision="date")
     if key.startswith("deadlines."):
-        return dict(info, **deadline(value.date, value.time, value.tz_label))
+        return dict(info, **deadline(value.date, value.time, value.tz_label or
+                                    ("JST" if key.removeprefix("deadlines.") in DOMESTIC_FIELDS else None)))
     return dict(info, value=value)
 
 
@@ -73,7 +74,8 @@ def history(entries, name, old, new, previous_hash, now, warnings):
                         kind="extension" if before < comparable(new) else "earlier"))
 
 
-def merge(series, year, cycle, key, previous, override, auto, pages, warnings, now, monitoring):
+def merge(series, year, cycle, key, previous, override, auto, pages, warnings, now, monitoring, domestic=False):
+    deadline_fields = (*ENUMS["deadline_fields"], *DOMESTIC_FIELDS) if domestic else ENUMS["deadline_fields"]
     old_meta = previous.get("meta", {})
     versions = old_meta.get("field_versions", {}).copy()
     entries = list(previous.get("deadline_history", []))
@@ -89,7 +91,7 @@ def merge(series, year, cycle, key, previous, override, auto, pages, warnings, n
     sources = set()
     changed = False
     for field in sorted(set(auto) | set(edits) | {"conference_dates", "urls.home", "urls.cfp", *LOCATION_FIELDS}
-                        | {"deadlines." + name for name in ENUMS["deadline_fields"]}):
+                        | {"deadlines." + name for name in deadline_fields}):
         options = auto.get(field, {})
         selected = next((options[s] for s in PRIORITY if options.get(s)), None)
         item = selected and selected["value"]
@@ -111,11 +113,11 @@ def merge(series, year, cycle, key, previous, override, auto, pages, warnings, n
         if comparable(old) != comparable(item):
             versions[name] = versions.get(name, 0) + 1
             changed = True
-        if name in ("paper", "abstract"):
+        if name in ("paper", "abstract", *DOMESTIC_FIELDS):
             history(entries, name, old, item, prior_hashes.get(field), now, warnings)
         values[field] = {k:v for k,v in item.items() if not k.startswith("_")} if item else None
 
-    deadlines = {k:values["deadlines." + k] for k in ENUMS["deadline_fields"]}
+    deadlines = {k:values["deadlines." + k] for k in deadline_fields}
     urls = {k:(values["urls." + k] or {}).get("value") for k in ("home", "cfp")}
     meta = dict(status="announced" if any(deadlines.values()) else "tba",
                 monitoring=series.active, confirmed=False, sources=sorted(sources),
@@ -127,8 +129,9 @@ def merge(series, year, cycle, key, previous, override, auto, pages, warnings, n
                   acronym=series.acronym, full_name=series.full_name, deadlines=deadlines,
                   conference_dates=values["conference_dates"], deadline_history=entries,
                   urls=urls, meta=meta, place_source=(values["place"] or {}).get("source"),
-                  **{field:(values[field] or {}).get("value") for field in LOCATION_FIELDS})
+                  **{field:(values[field] or {}).get("value") for field in LOCATION_FIELDS
+                     if domestic or field != "prefecture"})
     if override and override.confirmed:
         meta["confirmed"] = snapshot_hash(result) == override.confirmed.snapshot_hash
-    validate(result, previous)
+    validate(result, previous, domestic=domestic)
     return result

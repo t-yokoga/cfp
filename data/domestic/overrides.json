@@ -1,0 +1,243 @@
+{
+  "editions": {
+    "dsw-2026": {
+      "confirmed": null,
+      "create": true,
+      "cycle": null,
+      "fields": {
+        "city": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": "千代田区"
+        },
+        "conference_dates": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": {
+            "end": "2026-12-17",
+            "start": "2026-12-16"
+          }
+        },
+        "deadlines.manuscript": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": {
+            "date": "2026-12-11",
+            "time": null,
+            "tz_label": "JST"
+          }
+        },
+        "deadlines.presentation": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": {
+            "date": "2026-11-20",
+            "time": null,
+            "tz_label": "JST"
+          }
+        },
+        "deadlines.registration": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": {
+            "date": "2026-12-11",
+            "time": null,
+            "tz_label": "JST"
+          }
+        },
+        "prefecture": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": "東京都"
+        },
+        "urls.cfp": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0"
+        },
+        "urls.home": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": "https://sites.google.com/site/jssstdsw/dsw2026?authuser=0"
+        },
+        "venue": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": "日本大学 駿河台キャンパス"
+        }
+      },
+      "note": "論文発表・既発表論文紹介の申込締切を採用。 https://sites.google.com/site/jssstdsw/dsw2026?authuser=0",
+      "series_id": "dsw",
+      "year": 2026
+    },
+    "fose-2026": {
+      "confirmed": null,
+      "create": false,
+      "cycle": null,
+      "fields": {
+        "city": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": "秋田市"
+        },
+        "conference_dates": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": {
+            "end": "2026-11-14",
+            "start": "2026-11-12"
+          }
+        },
+        "deadlines.manuscript": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": {
+            "date": "2026-07-31",
+            "time": "17:00",
+            "tz_label": "JST"
+          }
+        },
+        "deadlines.registration": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": {
+            "date": "2026-10-15",
+            "time": null,
+            "tz_label": "JST"
+          }
+        },
+        "prefecture": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": "秋田県"
+        },
+        "urls.cfp": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": "https://fose.jssst.or.jp/fose2026/cfp.html"
+        },
+        "venue": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": "秋田温泉さとみ"
+        }
+      },
+      "note": "研究・実践論文の投稿締切。https://fose.jssst.or.jp/fose2026/cfp.html 参加申込・会場所在地 https://fose.jssst.or.jp/fose2026/participation.html",
+      "series_id": "fose",
+      "year": 2026
+    },
+    "jssst-2026": {
+      "confirmed": null,
+      "create": true,
+      "cycle": null,
+      "fields": {
+        "city": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": "函館市"
+        },
+        "conference_dates": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": {
+            "end": "2026-09-10",
+            "start": "2026-09-07"
+          }
+        },
+        "deadlines.manuscript": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": {
+            "date": "2026-08-10",
+            "time": null,
+            "tz_label": "JST"
+          }
+        },
+        "deadlines.presentation": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": {
+            "date": "2026-07-24",
+            "time": null,
+            "tz_label": "JST"
+          }
+        },
+        "prefecture": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": "北海道"
+        },
+        "urls.cfp": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": "https://jssst2026.wordpress.com/cfp/"
+        },
+        "urls.home": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": "https://jssst2026.wordpress.com/"
+        },
+        "venue": {
+          "at": "2026-12-19T02:26:37.418930+00:00",
+          "by": "local",
+          "input": "公立はこだて未来大学"
+        }
+      },
+      "note": "会期は9月7日の関連イベントを含む。登壇発表の延長後の申込締切を採用。 https://jssst2026.wordpress.com/cfp/",
+      "series_id": "jssst",
+      "year": 2026
+    },
+    "ses-2026": {
+      "confirmed": null,
+      "create": false,
+      "cycle": null,
+      "fields": {
+        "city": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": "横浜市"
+        },
+        "conference_dates": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": {
+            "end": "2026-09-12",
+            "start": "2026-09-10"
+          }
+        },
+        "deadlines.manuscript": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": {
+            "date": "2026-08-14",
+            "time": null,
+            "tz_label": "JST"
+          }
+        },
+        "deadlines.presentation": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": {
+            "date": "2026-07-31",
+            "time": null,
+            "tz_label": "JST"
+          }
+        },
+        "prefecture": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": "神奈川県"
+        },
+        "venue": {
+          "at": "2026-12-19T02:22:53.634234+00:00",
+          "by": "local",
+          "input": "慶應義塾大学 日吉キャンパス"
+        }
+      },
+      "note": "一般論文トラックの発表申込・投稿締切。https://ses.sigse.jp/2026/ 会場所在地 https://www.keio.ac.jp/ja/about/campus/hiyoshi/",
+      "series_id": "ses",
+      "year": 2026
+    }
+  },
+  "schema_version": 4
+}

@@ -1,7 +1,9 @@
+import {domesticTags} from './shared/domestic-tags.js';
 import {filterEditions, localDate, original, remaining} from './shared/time.js';
 import {drawGlobe} from './art.js';
 
 const $ = selector => document.querySelector(selector);
+const domestic = document.body.hasAttribute('data-domestic');
 const dialog = $('dialog');
 const detail = $('#detail');
 let zoneName = 'JST';
@@ -11,9 +13,16 @@ const hiddenBadges = {warn: new Set(), ai: new Set()};
 function dateInZone(value, zone = zoneName) {
   return localDate(value, zones[zone]);
 }
-const labels = {abstract: '概要締切', paper: '論文締切', notification: '採否通知'};
+const labels = domestic ? {presentation:'発表申込', manuscript:'原稿提出', registration:'参加登録'}
+  : {abstract: '概要締切', paper: '論文締切', notification: '採否通知'};
+
+function deadlineText(item) {
+  if (item.precision === 'date') return item.value;
+  if (domestic && item.time_assumed) return item.value.slice(0, 10).replaceAll('-', '/') + '（時刻未記載）';
+  return dateInZone(item.value) + ' ' + zoneName;
+}
 const fieldLabels = {...labels, conference_dates: '会期', place: '開催地', venue: '会場',
-  city: '開催都市', country: '開催国'};
+  city: '開催都市', prefecture: '都道府県', country: '開催国'};
 const paths = {
   calendar: 'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M3 10h18M8 3v4m8-4v4M9 15h6m-3-3v6',
   search: 'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
@@ -65,7 +74,8 @@ function show(title) {
 }
 
 function nameOf(e) {
-  return e.acronym + ' ' + e.year + (e.cycle ? ' · Cycle ' + e.cycle : '');
+  if (domestic && e.occurrence_id && e.conference_dates) return e.acronym + ' ' + e.conference_dates.start;
+  return e.acronym + ' ' + e.year + (e.cycle ? (domestic ? ' 第' + e.cycle + '回' : ' · Cycle ' + e.cycle) : '');
 }
 
 function periodText(period) {
@@ -75,7 +85,7 @@ function periodText(period) {
 
 function venueDetails(e) {
   const location = el('div', null, 'location');
-  const region = [e.city, e.country].filter(Boolean);
+  const region = (domestic ? [e.city, e.prefecture] : [e.city, e.country]).filter(Boolean);
   if (e.venue) {
     const map = new URL('https://www.google.com/maps/search/');
     map.searchParams.set('api', '1');
@@ -88,14 +98,15 @@ function venueDetails(e) {
     anchor.append(icon('pin'), el('span', e.venue));
     location.append(anchor);
   }
-  if (region.length) location.append(el('span', region.join(', ')));
-  else if (!e.venue && e.place) location.append(el('span', e.place));
+  if (region.length) location.append(el('span', region.join(domestic ? '，' : ', ')));
+  else if (!e.venue && e.place && (!domestic || e.place !== '日本')) location.append(el('span', e.place));
   return location;
 }
 
 function showDates(e) {
   show(nameOf(e));
   detail.append(el('p', e.full_name));
+  if (e.event_title) detail.append(el('p', e.event_title));
   if (e.urls.home) detail.append(link(e.urls.home, e.urls.home));
   const event = el('section');
   event.append(el('h3', '会期・開催地'), el('strong', periodText(e.conference_dates)), venueDetails(e));
@@ -111,9 +122,8 @@ function showDates(e) {
     if (!item) {
       section.append(el('p','未定'));
     } else {
-      const dateOnly = key === 'notification';
-      section.append(el('strong', dateOnly ? item.value : dateInZone(item.value) + ' ' + zoneName));
-      if (!dateOnly) section.append(el('p', original(item)));
+      section.append(el('strong', deadlineText(item)));
+      if (!domestic && item.precision !== 'date') section.append(el('p', original(item)));
       if (item.evidence) section.append(el('blockquote', item.evidence));
       if (item.source === 'override') section.append(el('p','管理者による手動入力'));
       if (item.source_url) section.append(link(item.source_url, item.source_url));
@@ -179,19 +189,28 @@ function row({edition:e, next, closed}, now) {
   name.title = e.full_name;
   name.onclick = () => showDates(e);
   const tags = el('div', null, 'tags');
-  for (const category of e.categories) tags.append(el('span', category, 'tag'));
+  if (!domestic) {
+    for (const category of e.categories) tags.append(el('span', category, 'tag'));
+  }
   for (const [key, value] of Object.entries(e.rankings)) {
     if (value) tags.append(el('small', key.toUpperCase() + ' ' + value));
   }
-  for (const tag of e.tags || []) tags.append(el('span', tag, 'tag custom-tag'));
+  const seriesTags = domestic ? domesticTags.filter(tag => (e.tags || []).includes(tag)) : e.tags || [];
+  for (const tag of seriesTags) tags.append(el('span', tag, 'tag custom-tag'));
   identity.append(name, tags);
+  if (e.event_title) identity.append(el('small', e.event_title, 'event-title'));
   const due = el('button', null, 'due');
   due.onclick = () => showDates(e);
   due.setAttribute('aria-label', nameOf(e) + ' の締切と根拠');
   const left = el('div', null, 'remaining');
   if (next) {
-    due.append(el('span', next.key, 'type'), el('strong', dateInZone(next.at) + ' ' + zoneName));
-    const parts = remaining(next.at - now).split(' ');
+    due.append(el('span', domestic ? labels[next.key] : next.key, 'type'), el('strong', deadlineText(next.item)));
+    let parts = remaining(next.at - now).split(' ');
+    if (domestic && next.item.time_assumed && !closed) {
+      const today = dateInZone(now).slice(0, 10).replaceAll('/', '-');
+      const days = (Date.parse(next.item.value.slice(0, 10)) - Date.parse(today)) / 86400000;
+      parts = [days ? days + '日' : '当日'];
+    }
     left.append(el('strong', parts[0]), el('small', parts[1]));
     if (!closed && next.at - now < 7 * 86400000) left.classList.add('soon');
   } else {
@@ -200,12 +219,17 @@ function row({edition:e, next, closed}, now) {
   }
   const venue = el('div', null, 'venue');
   venue.append(el('strong', periodText(e.conference_dates)), venueDetails(e));
-  if (next?.key !== 'paper' && e.deadlines.paper) {
-    due.append(el('small', 'paper ' + dateInZone(e.deadlines.paper.value).slice(0, 16) + ' ' + zoneName));
+  const secondary = domestic ? ['manuscript', ...($('#registration').checked ? ['registration'] : [])] : ['paper'];
+  for (const key of secondary) {
+    const item = e.deadlines[key];
+    if (item && next?.key !== key) {
+      const date = domestic ? deadlineText(item) : dateInZone(item.value).slice(0, 16) + ' ' + zoneName;
+      due.append(el('small', (domestic ? labels[key] : key) + ' ' + date));
+    }
   }
   const cfp = link(e.urls.cfp, '');
   cfp.className = 'cfp';
-  cfp.setAttribute('aria-label', nameOf(e) + ' のCFP');
+  cfp.setAttribute('aria-label', nameOf(e) + (domestic ? ' の開催案内' : ' のCFP'));
   article.append(identity, due, left, venue, badges(e), cfp);
   return article;
 }
@@ -217,9 +241,10 @@ function render() {
   const now = Date.now();
   $('#notice').hidden = now - Date.parse(lastRun) < 3 * 86400000;
   $('#notice').textContent = 'データが更新されていない可能性があります';
+  const deadlineFields = domestic ? ['presentation', 'manuscript', ...($('#registration').checked ? ['registration'] : [])] : undefined;
   const results = filterEditions(editions, {
     query: $('#query').value, category: $('#category').value,
-    closed: $('#closed').checked, ended: $('#ended').checked, sort
+    closed: $('#closed').checked, ended: $('#ended').checked, sort, deadlineFields
   }, now);
   $('#count').textContent = results.length + '件';
   const rows = $('#rows');
@@ -255,7 +280,7 @@ $('#calendar').onclick = () => {
 };
 $('#close').onclick = () => dialog.close();
 document.querySelectorAll('[data-icon]').forEach(node => node.replaceWith(icon(node.dataset.icon)));
-drawGlobe($('canvas'));
+if ($('canvas')) drawGlobe($('canvas'));
 const sortButtons = document.querySelectorAll('[data-sort]');
 for (const button of sortButtons) {
   button.onclick = () => {
@@ -290,11 +315,13 @@ async function read(path) {
 async function load() {
   try {
     const [data, status, enums] = await Promise.all([
-      read('data/conferences.json'), read('data/status.json'), read('shared/enums.json')
+      read('data/conferences.json'), read('data/status.json'), read(new URL('./shared/enums.json', import.meta.url))
     ]);
     editions = data.editions;
     lastRun = status.last_run;
-    $('#updated').textContent = '最終更新　' + dateInZone(lastRun, 'JST').slice(0,16) + ' JST';
+    $('#updated').textContent = lastRun ? '最終更新　' + dateInZone(lastRun, 'JST').slice(0,16) + ' JST' : '';
+    const previewLabel = data.preview_label || (data.demo ? '表示確認用データ' : '');
+    if (domestic && previewLabel) $('#updated').append(el('span', ' · ' + previewLabel));
     for (const category of enums.categories) $('#category').add(new Option(category, category));
     $('.filters').addEventListener('input', render);
     render();

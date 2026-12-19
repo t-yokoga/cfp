@@ -8,9 +8,12 @@ import {main,el,box,panel,input,label,button,link,evidence,notice} from './ui.js
 const account = document.querySelector('#account');
 const tabs = [...document.querySelectorAll('nav button')];
 const host = location.hostname;
+const domestic = document.body.hasAttribute('data-domestic');
+const preview = domestic && ['localhost','127.0.0.1','[::1]'].includes(host);
+const cachePath = domestic ? 'cache/domestic/' : 'cache/';
 const defaults = host.endsWith('.github.io') ? [host.split('.')[0],location.pathname.split('/')[1]] : ['t-yokoga','cfp'];
 const storageKey = 'cfp:' + location.pathname + ':auth';
-const app = {navigate,save,state,editions:[],watch:{series:[]},overrides:{editions:{}}};
+const app = {navigate,save,state,domestic,editions:[],watch:{series:[]},overrides:{editions:{}}};
 let api, status, cache, busy = false;
 let [owner,repo] = defaults;
 const groups = {
@@ -20,7 +23,7 @@ const groups = {
 };
 
 async function state() {
-  if (!cache) cache = JSON.parse((await api.read('cache/state.json')).text);
+  if (!cache) cache = preview ? {auto_values:{}} : JSON.parse((await api.read(cachePath + 'state.json')).text);
   return cache;
 }
 
@@ -70,7 +73,7 @@ function list(editions) {
   if (!editions) {
     if (app.user) title.append(button('＋ シリーズを追加',()=>openSeries(null),'primary'));
     const workflow = 'https://github.com/' + owner + '/' + repo + '/actions/workflows/update.yml';
-    title.append(link(workflow,'収集を手動実行（GitHub Actions）'));
+    title.append(link(workflow,domestic ? '国内の収集を手動実行（GitHub Actions）' : '収集を手動実行（GitHub Actions）'));
   }
   const search = input('','search');
   search.placeholder = '略称・正式名を検索';
@@ -95,7 +98,9 @@ function list(editions) {
         }
         for (const id of [...ids].sort()) {
           const entry = app.editions.find(e=>e.id===id);
-          actions.append(button(id.slice(s.series_id.length+1)+(entry?.meta.confirmed?' ✓':''),()=>openEdition(s,id)));
+          const date = entry?.conference_dates?.start;
+          actions.append(button((entry?.occurrence_id ? (date || entry.event_title || entry.year)
+            : id.slice(s.series_id.length+1))+(entry?.meta.confirmed?' ✓':''),()=>openEdition(s,id)));
         }
         if (app.user) actions.append(button('＋ 開催回を追加',()=>openEdition(s)));
         if (!actions.children.length) actions.append(el('small','開催回なし'));
@@ -110,7 +115,7 @@ function list(editions) {
 
 async function changes(q,detail) {
   if (!/^[a-f0-9]{12}$/.test(q.key)) throw Error('差分の識別子が不正です');
-  const files = await Promise.all(['.prev.txt','.txt'].map(s=>api.read('cache/pages/'+q.key+s)));
+  const files = await Promise.all(['.prev.txt','.txt'].map(s=>api.read(cachePath + 'pages/'+q.key+s)));
   const lines = diff(files[0].text,files[1].text);
   detail.replaceChildren(...lines.map(([kind,text])=>el('div',(kind==='add'?'+ ':'− ')+text,kind)));
   if (!lines.length) detail.textContent='変更なし';
@@ -134,7 +139,7 @@ async function conflicts(q,detail) {
       const source = link(page.final_url || url,'原文を確認 ↗');
       const content = el('div');
       const show = button('日程の抜粋',async()=>{
-        const file = await api.read('cache/pages/'+page.key+'.txt');
+        const file = await api.read(cachePath + 'pages/'+page.key+'.txt');
         content.replaceChildren(el('pre',file.text));
       });
       cards.push(panel([...new Set(issues.map(issue=>issue[1]))].join(' · '),source,box(show),content));
@@ -180,6 +185,10 @@ function clearLogin() {
   sessionStorage.removeItem(storageKey);
 }
 function settings() {
+  if (preview) {
+    main.append(el('h2','設定'), el('p','ローカルプレビューは閲覧専用です。'));
+    return;
+  }
   const user = input(owner), project = input(repo), token = input('','password');
   token.autocomplete = 'off';
   const remember = input(false,'checkbox');
@@ -191,7 +200,7 @@ function settings() {
   controls.append(button('接続を確認してログイン',async()=>{
     if (!token.value.trim()) throw Error('トークンを入力してください');
     const credentials = {owner:user.value.trim(),repo:project.value.trim(),token:token.value.trim()};
-    const target = new GitHub(credentials.owner,credentials.repo,credentials.token);
+    const target = new GitHub(credentials.owner,credentials.repo,credentials.token,domestic);
     await target.verify();
     clearLogin();
     (remember.checked ? localStorage : sessionStorage).setItem(storageKey,JSON.stringify(credentials));
@@ -207,17 +216,17 @@ function settings() {
 }
 
 async function read(path) {
-  const response = await fetch('../'+path,{cache:'no-store'});
+  const response = await fetch(typeof path === 'string' ? '../'+path : path, {cache:'no-store'});
   if (!response.ok) throw Error('公開データを取得できません');
   return response.json();
 }
 async function start() {
   const stored = sessionStorage.getItem(storageKey) || localStorage.getItem(storageKey);
   let message = '';
-  if (stored) {
+  if (stored && !preview) {
     try {
       const credentials = JSON.parse(stored);
-      api = new GitHub(credentials.owner,credentials.repo,credentials.token);
+      api = new GitHub(credentials.owner,credentials.repo,credentials.token,domestic);
       app.user = await api.verify();
       owner = credentials.owner;
       repo = credentials.repo;
@@ -227,12 +236,13 @@ async function start() {
       message = 'ログインを確認できません。設定から再接続してください。';
     }
   }
-  if (!app.user) api = new GitHub(owner,repo);
-  const [published,report,enums] = await Promise.all(['data/conferences.json','data/status.json','shared/enums.json'].map(read));
+  if (!app.user) api = new GitHub(owner,repo,'',domestic);
+  const [published,report,enums] = await Promise.all([read('data/conferences.json'), read('data/status.json'), read(new URL('../shared/enums.json', import.meta.url))]);
   const files = ['data/watchlist.json','data/overrides.json'];
   let data;
   try {
-    data = await Promise.all(files.map(async path=>JSON.parse((await api.read(path)).text)));
+    data = preview ? await Promise.all(files.map(read)) : await Promise.all(files.map(async path =>
+      JSON.parse((await api.read(api.dataPath + path.split('/').at(-1))).text)));
   } catch {
     app.user = null;
     account.textContent = '閲覧のみ';
