@@ -5,8 +5,33 @@
     "series": 9,
     "warnings": 32
   },
-  "errors": [],
-  "last_run": "2026-12-19T02:36:49.171037+00:00",
+  "errors": [
+    {
+      "message": "403 Client Error: Forbidden for url: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn",
+      "series_id": "ieice-ss",
+      "stage": "schedule",
+      "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-SS&lang=jpn"
+    },
+    {
+      "message": "403 Client Error: Forbidden for url: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn",
+      "series_id": "ieice-mss",
+      "stage": "schedule",
+      "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-MSS&lang=jpn"
+    },
+    {
+      "message": "403 Client Error: Forbidden for url: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn",
+      "series_id": "ieice-dc",
+      "stage": "schedule",
+      "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-DC&lang=jpn"
+    },
+    {
+      "message": "403 Client Error: Forbidden for url: https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn",
+      "series_id": "ieice-kbse",
+      "stage": "schedule",
+      "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn"
+    }
+  ],
+  "last_run": "2026-12-19T02:50:33.694617+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
@@ -24,5 +49,5 @@
       "year": 2027
     }
   ],
-  "run_url": null
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50433832469"
 }

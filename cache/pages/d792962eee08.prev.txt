@@ -2,7 +2,6 @@ Sun 25 April - Sat 1 May 2027 Dublin, Ireland
 Venue: The Convention Centre Dublin (CCD)
 Important Dates
 When | Track | What
-Thu 17 Dec 2026 | GREENS | Notification
 Fri 18 Dec 2026 | WSESE | Notification updated
 Fri 18 Dec 2026 | Software Engineering Education and Training (SEET) | SEET Acceptance Notification
 Fri 18 Dec 2026 | HUGS | Confirmation of Workshop Dates and Duration
@@ -171,6 +170,7 @@ Sat 1 May 2027 | SWEBOK | Summit day
 Sat 1 May 2027 | SE4ALL | SE4All 2027 workshop day, Dublin
 Sat 1 May 2027 | CASE2Space | Workshop Date
 Thu 30 Sep 2027 | MSR Registered Reports | Full Paper Submission to EMSE
+Thu 17 Dec 2026 | GREENS | Notification
 Wed 16 Dec 2026 | CASE2Space | Workshop Papers Acceptance Notification
 Wed 16 Dec 2026 | ICSE 2027 Competitions | Reviewer response for solution papers and organiser reports
 Tue 15 Dec 2026 | Workshops | Workshop Papers info to ICSE Proceedings Chairs
@@ -305,7 +305,7 @@ Tue 30 Jun 2026 | Research Track | Submission
 Fri 26 Jun 2026 | ICSE 2027 Competitions | Submission of competition proposals
 Tue 23 Jun 2026 | Research Track | (Mandatory) Abstract
 Fri 12 Jun 2026 | Workshops | Workshop Proposal Submissions Deadline
-x Fri 18 Dec 05:39
+x Fri 18 Dec 22:59
 Toggle navigation
 Registration
 Visa and Travel Authorisation

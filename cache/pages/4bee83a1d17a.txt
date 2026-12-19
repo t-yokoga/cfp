@@ -14,8 +14,8 @@ Fri 18 Dec 2026 updated Designing Paper notification
 Fri 18 Dec 2026 ICPC Replications and Negative Results (RENE) Paper Submission Deadline
 Fri 18 Dec 2026 SRC - ACM Student Research Competition Acceptance Notification
 Fri 18 Dec 2026 CHASE Research Track Notification
+Fri 18 Dec 2026 MSR Industry Track Paper Deadline
 Thu 17 Dec 2026 GREENS Notification
-Wed 16 Dec 2026 CASE2Space Workshop Papers Acceptance Notification
 All important dates
 Call For Papers Mon 7 Sep 2026
 Submissions opened Mon 7 Sep 2026
@@ -388,7 +388,7 @@ Research Track | Software Engineering Education and Training (SEET) | Software E
 Show all tracks
 Important Dates up till Fri 18 Dec 2026
 Featured News
-x Fri 18 Dec 22:59
+x Sat 19 Dec 03:49
 ICSE 2027
 contact form
 Tracks
