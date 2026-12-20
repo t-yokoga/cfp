@@ -1,21 +1,35 @@
 {
   "counts": {
-    "changed_pages": 24,
+    "changed_pages": 25,
     "editions": 57,
     "series": 33,
-    "warnings": 84
+    "warnings": 85
   },
   "errors": [],
-  "last_run": "2026-12-19T21:17:22.515726+00:00",
+  "last_run": "2026-12-20T21:36:18.560953+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
-      "gemini": 10
+      "gemini": 11
     },
     "rate_limited": [],
     "skipped_pages": 0
   },
   "review_queue": [
+    {
+      "edition_id": "ase-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "ase",
+      "year": 2027
+    },
+    {
+      "edition_id": "ase-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "ase",
+      "year": 2027
+    },
     {
       "edition_id": "compsac-2028",
       "kind": "warnings",
@@ -26,21 +40,8 @@
     {
       "edition_id": "esem-2027",
       "kind": "warnings",
-      "reason": "LLM が読み取った締切が新しく入った、または変わった",
+      "reason": "以前あった値がページから消えた",
       "series_id": "esem",
-      "year": 2027
-    },
-    {
-      "edition_id": "esem-2027",
-      "kind": "unconfirmed",
-      "series_id": "esem",
-      "year": 2027
-    },
-    {
-      "edition_id": "fse-2027",
-      "kind": "warnings",
-      "reason": "LLM が読み取った締切が新しく入った、または変わった",
-      "series_id": "fse",
       "year": 2027
     },
     {
@@ -198,6 +199,13 @@
       "year": 2027
     },
     {
+      "key": "e666eeaa1162",
+      "kind": "page_changed",
+      "series_id": "compsac",
+      "url": "https://www.computer.org/conferences/cfp-ieee-compsac-2027",
+      "year": 2027
+    },
+    {
       "key": "458d312a34c2",
       "kind": "page_changed",
       "series_id": "fse",
@@ -338,5 +346,5 @@
       "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50540804129"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50683130953"
 }

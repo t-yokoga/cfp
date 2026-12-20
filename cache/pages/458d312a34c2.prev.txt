@@ -2,7 +2,6 @@ Mon 12 - Fri 16 July 2027 Shenzhen, China
 Venue: Shenzhen, China
 Important Dates
 When | Track | What
-Mon 14 - Fri 18 Dec 2026 | Research Papers | Author response period
 Fri 22 Jan 2027 | Research Papers | Initial notification
 Sat 23 Jan 2027 | Industry Papers | Submission deadline
 Tue 26 Jan 2027 | Tool Demonstrations | Submission deadline
@@ -14,13 +13,13 @@ Thu 25 Feb 2027 | Journal-First Paper | Submission deadline
 Fri 26 Feb 2027 | AIware Main Track | Submission deadline new
 Fri 5 Mar 2027 | Research Papers | Major revision submission
 Fri 12 Mar 2027 | SecDev Research Track | Author notification deadline
-Fri 12 Mar 2027 | Ideas, Visions and Reflections | Author notification
 Wed 17 Mar 2027 | Tool Demonstrations | Notification to authors
 Sat 20 Mar 2027 | Industry Papers | Author notification
 Thu 25 Mar 2027 | Journal-First Paper | Author notification
 Fri 26 Mar 2027 | SecDev Research Track | Camera-ready deadline
 Fri 26 Mar 2027 | Software Engineering Education | Author notification
 Wed 31 Mar 2027 | Research Papers | Final notification
+Wed 31 Mar 2027 | Ideas, Visions and Reflections | Author notification updated
 Fri 2 Apr 2027 | Tool Demonstrations | Camera-ready deadline
 Sat 3 Apr 2027 | Industry Papers | Camera ready
 Fri 2 - Fri 9 Apr 2027 | AIware Main Track | Author response period new
@@ -30,10 +29,11 @@ Fri 16 Apr 2027 | Software Engineering Education | Camera-ready deadline
 Fri 14 May 2027 | AIware Main Track | Camera-ready new
 Mon 12 - Fri 16 Jul 2027 | Tool Demonstrations | Conference
 Mon 12 - Fri 16 Jul 2027 | Journal-First Paper | Conference
+Mon 14 - Fri 18 Dec 2026 | Research Papers | Author response period
 Fri 13 Nov 2026 | Workshops | Deadline for notification
 Thu 15 Oct 2026 | Workshops | Deadline for workshop proposals submission
 Fri 2 Oct 2026 | Research Papers | Full paper submission
-x Sat 19 Dec 03:49
+x Sat 19 Dec 22:17
 Toggle navigation
 FSE 2027
 Doctoral Symposium

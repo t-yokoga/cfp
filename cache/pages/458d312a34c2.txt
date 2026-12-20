@@ -10,7 +10,7 @@ Fri 29 Jan 2027 | Software Engineering Education | Submission deadline
 Thu 11 Feb 2027 | Workshops | Workshop Paper Deadlines
 Fri 12 Feb 2027 | Ideas, Visions and Reflections | Submission deadline
 Thu 25 Feb 2027 | Journal-First Paper | Submission deadline
-Fri 26 Feb 2027 | AIware Main Track | Submission deadline new
+Fri 26 Feb 2027 | AIware Main Track | Submission deadline
 Fri 5 Mar 2027 | Research Papers | Major revision submission
 Fri 12 Mar 2027 | SecDev Research Track | Author notification deadline
 Wed 17 Mar 2027 | Tool Demonstrations | Notification to authors
@@ -22,18 +22,18 @@ Wed 31 Mar 2027 | Research Papers | Final notification
 Wed 31 Mar 2027 | Ideas, Visions and Reflections | Author notification updated
 Fri 2 Apr 2027 | Tool Demonstrations | Camera-ready deadline
 Sat 3 Apr 2027 | Industry Papers | Camera ready
-Fri 2 - Fri 9 Apr 2027 | AIware Main Track | Author response period new
+Fri 2 - Fri 9 Apr 2027 | AIware Main Track | Author response period
 Mon 12 Apr 2027 | Ideas, Visions and Reflections | Camera-ready deadline
-Fri 16 Apr 2027 | AIware Main Track | Author notification new
+Fri 16 Apr 2027 | AIware Main Track | Author notification
 Fri 16 Apr 2027 | Software Engineering Education | Camera-ready deadline
-Fri 14 May 2027 | AIware Main Track | Camera-ready new
+Fri 14 May 2027 | AIware Main Track | Camera-ready
 Mon 12 - Fri 16 Jul 2027 | Tool Demonstrations | Conference
 Mon 12 - Fri 16 Jul 2027 | Journal-First Paper | Conference
 Mon 14 - Fri 18 Dec 2026 | Research Papers | Author response period
 Fri 13 Nov 2026 | Workshops | Deadline for notification
 Thu 15 Oct 2026 | Workshops | Deadline for workshop proposals submission
 Fri 2 Oct 2026 | Research Papers | Full paper submission
-x Sat 19 Dec 22:17
+x Sun 20 Dec 22:36
 Toggle navigation
 FSE 2027
 Doctoral Symposium

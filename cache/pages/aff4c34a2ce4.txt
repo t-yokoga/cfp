@@ -1,10 +1,13 @@
 Sun 26 September - Fri 1 October 2027 Budapest, Hungary
 Venue: Danubius Hotel Helia
 Wed 19 - Fri 21 May 2027 Research Papers Author responses
+Mon 1 Mar 2027 new VARIABILITY Workshops Workshop proposal submission:
 Fri 12 Mar 2027 Research Papers Abstract Submission
+Mon 15 Mar 2027 new VARIABILITY Workshops Workshop proposal notification
 Fri 19 Mar 2027 Research Papers Paper Submission
 Fri 11 Jun 2027 Research Papers Author notification
-Mon 26 Jul 2027 Research Papers Camera-ready due
+Tue 29 Jun 2027 new VARIABILITY Workshops Workshop paper submission
+Wed 14 Jul 2027 new VARIABILITY Workshops Workshop paper notification
 All important dates
 | Co-sponsor
 | Co-sponsor
@@ -17,7 +20,8 @@ Co-hosted Conferences
 EDTconf
 EDTconf SoSyM Journal Track
 VARIABILITY
-VARIABILITY Call for Papers
+VARIABILITY Research Papers
+VARIABILITY Workshops
 MODELS 2027 Committees
 Organizing Committee
 Steering Committee
@@ -34,6 +38,8 @@ Program Committee
 Technical Review Committee
 Organizing Committee
 Steering Committee
+Research Papers
+Workshops
 Search
 Series
 MODELS 2027
@@ -94,9 +100,9 @@ Stay up to date with MODELS by following our LinkedIn and X accounts:
 MODELS 2027
 Research Papers
 Show co-hosted events (2)
-Important Dates up till Mon 26 Jul 2027
+Important Dates up till Wed 14 Jul 2027
 Supporters
-x Sat 19 Dec 22:18
+x Sun 20 Dec 22:37
 MODELS 2027
 contact form
 MODELS 2027

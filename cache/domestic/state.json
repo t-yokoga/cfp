@@ -2044,7 +2044,7 @@
       "conference_dates": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-19T21:19:02.799289+00:00",
+          "observed_at": "2026-12-20T21:38:07.235922+00:00",
           "value": {
             "end": "2027-03-30",
             "evidence": "3月28日(日)～3月30日(火)",
@@ -2057,7 +2057,7 @@
       "country": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-19T21:19:02.799289+00:00",
+          "observed_at": "2026-12-20T21:38:07.235922+00:00",
           "value": {
             "evidence": "〔関東〕大島町開発総合センター and オンライン",
             "source": "generic",
@@ -2069,7 +2069,7 @@
       "deadlines.presentation": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-19T21:19:02.799289+00:00",
+          "observed_at": "2026-12-20T21:38:07.235922+00:00",
           "value": {
             "evidence": "1月19日(火)",
             "precision": "datetime",
@@ -2085,7 +2085,7 @@
       "place": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-19T21:19:02.799289+00:00",
+          "observed_at": "2026-12-20T21:38:07.235922+00:00",
           "value": {
             "evidence": "大島町開発総合センター and オンライン",
             "source": "generic",
@@ -2109,7 +2109,7 @@
       "urls.cfp": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-19T21:19:02.799289+00:00",
+          "observed_at": "2026-12-20T21:38:07.235922+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html",
@@ -2120,7 +2120,7 @@
       "urls.home": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-19T21:19:02.799289+00:00",
+          "observed_at": "2026-12-20T21:38:07.235922+00:00",
           "value": {
             "source": "generic",
             "source_url": "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html",
@@ -2131,7 +2131,7 @@
       "venue": {
         "generic": {
           "content_hash": null,
-          "observed_at": "2026-12-19T21:19:02.799289+00:00",
+          "observed_at": "2026-12-20T21:38:07.235922+00:00",
           "value": {
             "evidence": "〔関東〕大島町開発総合センター and オンライン",
             "source": "generic",
@@ -2419,7 +2419,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-19T21:19:02.799289+00:00",
+      "fetched_at": "2026-12-20T21:38:07.235922+00:00",
       "final_url": null,
       "key": "ed5d42b0c3fa",
       "last_status": "not_published",
@@ -2575,7 +2575,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-19T21:19:02.799289+00:00",
+      "fetched_at": "2026-12-20T21:38:07.235922+00:00",
       "final_url": null,
       "key": "c664e1ec6d3d",
       "last_status": "not_published",
@@ -2614,7 +2614,7 @@
       "consecutive_transient": 0,
       "content_hash": null,
       "ever_succeeded": false,
-      "fetched_at": "2026-12-19T21:19:02.799289+00:00",
+      "fetched_at": "2026-12-20T21:38:07.235922+00:00",
       "final_url": null,
       "key": "282b3000bdb4",
       "last_status": "not_published",
@@ -2640,11 +2640,11 @@
       "consecutive_transient": 0,
       "content_hash": "23a3b50cf176bea99ab95de99256699737e158878a095f7a8d33ed9b78fe969f",
       "ever_succeeded": true,
-      "fetched_at": "2026-12-19T21:19:02.799289+00:00",
+      "fetched_at": "2026-12-20T21:38:07.235922+00:00",
       "final_url": "https://www.ipsj.or.jp/kenkyukai/event/arc260sldm214emb74.html",
       "key": "b3d3258a7968",
       "last_status": "ok",
-      "last_success_at": "2026-12-19T21:19:02.799289+00:00",
+      "last_success_at": "2026-12-20T21:38:07.235922+00:00",
       "prev_hash": null
     }
   },

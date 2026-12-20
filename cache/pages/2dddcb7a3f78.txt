@@ -2,19 +2,25 @@ Sun 26 September - Fri 1 October 2027 Budapest, Hungary
 Venue: Danubius Hotel Helia
 Important Dates
 When | Track | What
-Thu 7 Jan 2027 | VARIABILITY Call for Papers | Submission Deadline (first cycle)
-Mon 1 Mar 2027 | VARIABILITY Call for Papers | Notification of Acceptance/Revisions (first cycle)
+Thu 7 Jan 2027 | VARIABILITY Research Papers | Submission Deadline (first cycle)
+Mon 1 Mar 2027 | VARIABILITY Workshops | Workshop proposal submission: new
+Mon 1 Mar 2027 | VARIABILITY Research Papers | Notification of Acceptance/Revisions (first cycle)
 Fri 12 Mar 2027 | Research Papers | Abstract Submission
+Mon 15 Mar 2027 | VARIABILITY Workshops | Workshop proposal notification new
 Fri 19 Mar 2027 | Research Papers | Paper Submission
-Thu 1 Apr 2027 | VARIABILITY Call for Papers | Camera-Ready Deadline (for papers accepted in the first cycle)
-Fri 2 Apr 2027 | VARIABILITY Call for Papers | Submission Deadline (second cycle)
+Thu 1 Apr 2027 | VARIABILITY Research Papers | Camera-Ready Deadline (for papers accepted in the first cycle)
+Fri 2 Apr 2027 | VARIABILITY Research Papers | Submission Deadline (second cycle)
 Wed 19 - Fri 21 May 2027 | Research Papers | Author responses
-Tue 1 Jun 2027 | VARIABILITY Call for Papers | Notification of Acceptance (second cycle)
+Tue 1 Jun 2027 | VARIABILITY Research Papers | Notification of Acceptance (second cycle)
 Fri 11 Jun 2027 | Research Papers | Author notification
-Thu 15 Jul 2027 | VARIABILITY Call for Papers | Author Registration
-Thu 15 Jul 2027 | VARIABILITY Call for Papers | Camera-Ready Deadline (for papers accepted in the second cycle)
+Tue 29 Jun 2027 | VARIABILITY Workshops | Workshop paper submission new
+Wed 14 Jul 2027 | VARIABILITY Workshops | Workshop paper notification new
+Thu 15 Jul 2027 | VARIABILITY Research Papers | Author Registration
+Thu 15 Jul 2027 | VARIABILITY Research Papers | Camera-Ready Deadline (for papers accepted in the second cycle)
 Mon 26 Jul 2027 | Research Papers | Camera-ready due
-x Sat 19 Dec 22:18
+Fri 30 Jul 2027 | VARIABILITY Workshops | Camera-ready submission new
+Sat 2 Oct 2027 | VARIABILITY Workshops | Workshop day new
+x Sun 20 Dec 22:37
 Toggle navigation
 Travel & Transportation Guide
 MODELS 2027
@@ -23,7 +29,8 @@ Co-hosted Conferences
 EDTconf
 EDTconf SoSyM Journal Track
 VARIABILITY
-VARIABILITY Call for Papers
+VARIABILITY Research Papers
+VARIABILITY Workshops
 MODELS 2027 Committees
 Organizing Committee
 Steering Committee
@@ -40,6 +47,8 @@ Program Committee
 Technical Review Committee
 Organizing Committee
 Steering Committee
+Research Papers
+Workshops
 Search
 Series
 MODELS 2027
