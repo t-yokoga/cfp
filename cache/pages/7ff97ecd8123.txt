@@ -1,5 +1,3 @@
-Call for Papers The 53rd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2027 will be held at Graz University of Technology in Graz, Austria, from 1 to 3 September 2027. Scope The Euromicro Conference Series on Software Engineering and Advanced Applications (SEAA) is a long-standing international forum for researchers, practitioners, and students to present and discuss the latest innovations, trends, experiences, and concerns in the field of Software Engineering and Advanced Applications in information technology for software-intensive systems. |
-Accepted papers will appear in Springer’s Lecture Notes in Computer Science (LNCS) series on SpringerLink . The series is indexed in major bibliographic databases. |
 Important Dates
 Abstract submission deadline: 4 April 2027
 Full paper submission deadline: 11 April 2027
@@ -71,52 +69,69 @@ Indexing
 DSD/SEAA 2023
 SEAA 2027
 53rd Euromicro Conference on Software Engineering and Advanced Applications (SEAA) 2027
+Call for Papers
+The 53rd Euromicro Conference on Software Engineering and Advanced Applications (SEAA 2027) will take place at Graz University of Technology, Austria , from 1 to 3 September 2027 .
+Scope
+SEAA brings together researchers, practitioners, and students to examine how software-intensive systems are designed, developed, evaluated, and maintained. The conference provides a forum for theoretical and empirical research, advances in software engineering methods and tools, and studies of their application in industry.
+Call for Papers (PDF)
 Tracks and Organizers
 CPS: Cyber-Physical Systems
 S. Mubeen, V. Klös
-Aims at gathering ideas, challenges, and solutions related to the design, engineering and quality assurance of modern cyber-physical systems.
+This track addresses the design, engineering, and quality assurance of cyber-physical systems.
 DAIDE: Data and AI Driven Engineering
 H. Holmström Olsson, J. Bosch
-Invites novel contributions on engineering data- and AI-driven systems, and on using data and AI to advance software engineering, in all relevant application domains.
+This track examines the engineering of data-intensive and AI-based systems and the use of data and artificial intelligence in software engineering.
 ECT: Emerging Computing Technologies: Engineering the Next Generation of Software Systems
-C. Diniz, V. Lenarduzzi, M. Mock
-Invites researchers and practitioners to investigate the technologies, architectures, engineering methods, and empirical evidence shaping the next generation of software systems.
+P. C. Diniz, V. Lenarduzzi, M. Mock
+This track investigates how emerging computing technologies influence software architectures, engineering methods, and the evaluation of software systems.
 EXTRA: Explainable and Trustworthy Applications
 K. Tuma, G. Recupito, G. Giordano, F. Palomba
-Provides a dedicated venue for contributions addressing the foundations, design, development, and operation of trustworthy and responsible software systems.
+This track examines the principles and methods underlying the design, implementation, and operation of trustworthy and explainable software systems.
 KKIO: Practical Aspects of Software Engineering
 S. Ernst, M. R. Wróbel, M. Kucharski, M. Staron
-Continues the KKIO Software Engineering Conference organized by the Polish Information Processing Society on practical aspects of software engineering.
+Building on the KKIO conference series organized by the Polish Information Processing Society, this track examines the practical application of software engineering methods.
 MDEML: Model-Driven Engineering and Agentic Modeling
 B. Wiesmayr, K. Feichtinger, S. Plambeck
-Aims at gathering ideas, challenges, and solutions related to model-driven engineering and modeling languages and their co-evolution.
+This track addresses model-driven engineering, the design and evolution of modeling languages, and the role of software agents in modeling.
 SM: Software Management: Measurement, Peopleware, and Innovation
 O. Demirors, C. Gravino, V. Pontillo
-Welcomes researchers, practitioners and educators to propose innovative ideas, methodologies, trends, and experiences within diverse boundaries of software management.
+This track examines software management through the study of measurement, human and organizational factors, and innovation.
 SMSE: Systematic Literature Reviews and Mapping Studies in Software Engineering
 S. Swift, M. Arzoky
-Encourages researchers and practitioners to identify, analyze and interpret available evidence about interesting questions within software engineering.
+This track focuses on systematic reviews and mapping studies that synthesize research evidence and identify gaps in the software engineering literature.
 SPPI: Software Process and Product Improvement
 S. Biffl, R. Rabiser, D. Winkler
-Provides a venue to share innovations and experiences to increase both the quality of the software systems and the productivity of software development.
+This track examines methods for improving software product quality and the effectiveness of software development processes.
 STREAM: Software Analytics: Mining Software Open Datasets and Repositories
 E. M. Arvanitou, S. Bibi
-Welcomes innovative methods, tools, empirical studies, and industrial experiences within software analytics, especially on data-driven software engineering.
+This track explores software analytics through the development and evaluation of methods for mining software repositories and open datasets.
 GSS: Governance and Sovereignty in Hardware and Software Systems
 K. Borowa, M. Esposito, M. Traiola, L. Zaourar
-New! First joint DSD and SEAA track. Seeks contributions that advance the understanding, specification, implementation, assessment, and preservation of governance and sovereignty in hardware and software systems.
+The first joint DSD and SEAA track examines how governance and sovereignty requirements can be specified, implemented, assessed, and maintained across the hardware and software lifecycle.
 Submission Guidelines
-Submit your abstract by 4 April 2027 and your full paper by 11 April 2027 through EasyChair.
-https://easychair.org/my/conference?conf=seaa2027
-Springer provides LNCS instructions and templates for Word and LaTeX for authors preparing their manuscripts.
-For submission queries, email dsd-seaa@iti.tugraz.at .
+SEAA 2027 invites original, unpublished contributions to software engineering and its applications. Papers should state the research problem, explain how the work advances existing knowledge or practice, and substantiate the claims made. Reports of industrial applications are particularly welcome. Such reports should describe the setting in which the work was conducted and discuss the extent to which the findings may apply in other contexts.
+Authors may submit papers in three categories. Full research papers (12–16 pages) should present a complete study and an evaluation appropriate to the research question. Short papers (6–8 pages) should report a focused contribution that can be substantiated within the shorter format. Tool demonstration papers (6–8 pages) should explain how the tool advances current practice and illustrate its application to a representative software engineering problem. All page limits include references.
+All manuscripts must conform to the single-column format prescribed by Springer for proceedings in the Lecture Notes in Computer Science (LNCS) series. Authors should consult Springer’s Information for Authors and Editors for the requirements governing manuscript structure, mandatory sections, and the preparation of figures, tables, and references.
+Instructions for Authors (PDF)
+LaTeX2e Proceedings Template (ZIP)
+Microsoft Word Proceedings Template (ZIP)
+Springer Nature LNCS Template on Overleaf
+Authors must submit their abstracts by 4 April 2027 and their complete manuscripts in PDF format by 11 April 2027 .
+Submissions to all SEAA 2027 tracks must be made electronically through EasyChair for SEAA 2027 .
+Manuscripts submitted to SEAA 2027 must not be under consideration by another conference, workshop, or journal. This restriction applies throughout the review process. All authors must comply with the Springer Nature Code of Conduct for Book Authors .
+Peer Review and Selection Criteria
+SEAA 2027 follows a single-blind peer review process. Manuscripts must therefore include the names and affiliations of all authors. The identities of the reviewers remain confidential.
+Each paper that meets the submission requirements and falls within the scope of the conference will be reviewed independently by at least three members of the Program Committee . The principal evaluation criteria are originality, significance, technical soundness, clarity of presentation, and the quality of the comparison with prior work. Reviewers will also assess whether the methods are appropriate to the stated objectives and whether the evidence supports the conclusions.
+Enquiries concerning the submission and review process may be addressed to dsd-seaa@iti.tugraz.at .
 Conference Publication
+Springer will publish the papers accepted for SEAA 2027 in the Lecture Notes in Computer Science (LNCS) series on SpringerLink. In accordance with Springer’s editorial guidelines, full research papers will account for at least two thirds of the papers published in the proceedings.
 Journal Publication
 We plan to invite authors of selected papers to submit extended versions of their work to the ISI-indexed Euromicro/Elsevier Journal of Systems and Software (JSS).
 Impact Factor 3.8, CiteScore 10.1.
-Venue information
+Venue Information
 Graz University of Technology (TU Graz), Campus Inffeldgasse
-Inffeldgasse 25, 8010 Graz, Austria. Venue and travel information
+Inffeldgasse 25, 8010 Graz, Austria.
+Venue and travel information
 Organizers
 General Chairs
 Marcel Baunach (Graz University of Technology, Austria)
@@ -125,7 +140,7 @@ Program Chairs
 Andrea Janes (Free University of Bozen/Bolzano, Italy)
 Romina Spalazzese (Malmö University, Sweden)
 More Information
-For further information, contact dsd-seaa@iti.tugraz.at .
+For general enquiries, please contact dsd-seaa@iti.tugraz.at .
 https://dsd-seaa.com/seaa2027/
 Search for:
 Stay Tuned

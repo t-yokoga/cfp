@@ -56,9 +56,9 @@ Thu 18 Mar 2027 | IWCT | Camera ready
 Thu 18 Mar 2027 | New Ideas and Emerging Results | Camera Ready Submission
 Thu 18 Mar 2027 | Industry | Camera Ready Deadline
 Thu 18 Mar 2027 | Testing Tools and Data Showcase | Camera Ready
-Thu 18 Mar 2027 | Research Papers | Camera Ready Submission
 Thu 18 Mar 2027 | Education | Camera Ready Submission
 Thu 18 Mar 2027 | GAMETEST | Camera ready
+Thu 18 Mar 2027 | Research Papers | Camera Ready Submission
 Thu 18 Mar 2027 | ITEQS | Camera Ready
 Thu 18 Mar 2027 | Registered Reports | Camera Ready Submission Deadline
 Thu 18 Mar 2027 | Mutation | Camera Ready new
@@ -80,7 +80,7 @@ Fri 30 Oct 2026 | Workshops | Workshop Proposal Submission Deadline (New Worksho
 Tue 20 Oct 2026 | Challenge Competition Track | Proposal Notification
 Thu 15 Oct 2026 | Future of Software Testing | Preliminary call for position papers
 Fri 2 Oct 2026 | Challenge Competition Track | Competition Proposal Submission
-x Tue 22 Dec 01:35
+x Wed 23 Dec 00:06
 Toggle navigation
 Exhibition Center: San Sebastian
 Diversity and Inclusion Plan

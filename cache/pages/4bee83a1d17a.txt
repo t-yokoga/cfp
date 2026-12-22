@@ -1,7 +1,5 @@
 Sun 25 April - Sat 1 May 2027 Dublin, Ireland
 Venue: The Convention Centre Dublin (CCD)
-Mon 21 Dec 2026 IWSiB Author notification
-Mon 21 Dec 2026 AGENT Acceptance Notification
 Wed 23 Dec 2026 MSR Mining Challenge Paper Deadline
 Wed 23 Dec 2026 MSR Registered Reports Authors Receive PC Member's Reviews
 Mon 4 Jan 2027 FORGE Data and Benchmarking Track Author Notification
@@ -9,6 +7,8 @@ Mon 4 Jan 2027 FORGE Research Papers Author Notification
 Mon 4 Jan 2027 SWEBOK Talk summary submission due
 Tue 5 Jan 2027 SE in the Global South (SEiGS) Submission Deadline
 Tue 5 Jan 2027 MSR Data and Tool Showcase Track Acceptance Notification
+Mon 21 Dec 2026 IWSiB Author notification
+Mon 21 Dec 2026 AGENT Acceptance Notification
 All important dates
 Call For Papers Mon 7 Sep 2026
 Submissions opened Mon 7 Sep 2026
@@ -381,7 +381,7 @@ Research Track | Software Engineering Education and Training (SEET) | Software E
 Show all tracks
 Important Dates up till Tue 5 Jan 2027
 Featured News
-x Tue 22 Dec 01:35
+x Wed 23 Dec 00:07
 ICSE 2027
 contact form
 Tracks

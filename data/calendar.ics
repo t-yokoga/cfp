@@ -1272,7 +1272,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SEAA 2027] Abstract deadline (AoE) (unconfirmed)
 DTSTART:20270405T115959Z
-DTSTAMP:20261217T070620Z
+DTSTAMP:20261222T230610Z
 UID:seaa-2027-abstract@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-04-04T23:59:59-12:00\nAoE\nAbstract submission deadline: 
@@ -1283,19 +1283,19 @@ BEGIN:VEVENT
 SUMMARY:[SEAA 2027] Conference (unconfirmed)
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270904
-DTSTAMP:20261217T070620Z
+DTSTAMP:20261222T230610Z
 UID:seaa-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2027-09-01 – 2027-09-03\nCall for Papers The 53rd Euromicro 
- Conference on Software Engineering and Advanced Applications (SEAA) 2027 w
- ill be held at Graz University of Technology in Graz\, Austria\, from 1 to
-  3 September 2027. \nhttps://dsd-seaa.com/seaa2027/
+DESCRIPTION:2027-09-01 – 2027-09-03\nThe 53rd Euromicro Conference on So
+ ftware Engineering and Advanced Applications (SEAA 2027) will take place a
+ t Graz University of Technology\, Austria \, from 1 to 3 September 2027 .
+ \nhttps://dsd-seaa.com/seaa2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SEAA 2027] Notification (unconfirmed)
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-DTSTAMP:20261217T070620Z
+DTSTAMP:20261222T230610Z
 UID:seaa-2027-notification@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-05-23\nNotification of acceptance: 23 May 2027\nhttps://d
@@ -1304,7 +1304,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SEAA 2027] Paper deadline (AoE) (unconfirmed)
 DTSTART:20270412T115959Z
-DTSTAMP:20261217T070620Z
+DTSTAMP:20261222T230610Z
 UID:seaa-2027-paper@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-04-11T23:59:59-12:00\nAoE\nFull paper submission deadline

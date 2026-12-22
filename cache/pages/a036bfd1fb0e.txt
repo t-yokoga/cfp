@@ -122,7 +122,7 @@ ICST 2027 Tracks
 Artifact Evaluation | Challenge Competition Track | Doctoral Symposium | Education | Future of Software Testing | Industry | Journal-First Papers | Keynotes | MIP Award | New Ideas and Emerging Results | Posters | Registered Reports | Research Papers | Testing Tools and Data Showcase | Tutorials | Workshops
 Show all tracks
 Important Dates up till Mon 1 Feb 2027
-x Tue 22 Dec 01:35
+x Wed 23 Dec 00:06
 ICST 2027
 contact form
 Tracks
