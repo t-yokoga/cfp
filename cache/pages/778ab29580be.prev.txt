@@ -8,7 +8,7 @@ Tue 20 Apr 2027 | Research Papers | Initial Notification (Including Early Reject
 Thu 20 May 2027 | Research Papers | Major Revision Submission
 Thu 17 Jun 2027 | Research Papers | Final Notification
 Thu 22 Jul 2027 | Research Papers | Camera Ready
-x Sat 19 Dec 22:17
+x Sun 20 Dec 22:36
 Toggle navigation
 Sponsorship
 ISSTA 2027

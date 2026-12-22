@@ -1045,9 +1045,8 @@ DTEND;VALUE=DATE:20270117
 DTSTAMP:20261217T070620Z
 UID:popl-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2027-01-10 – 2027-01-16\nThe 2027 conference and associated 
- workshops will take place in Mexico City at the Hilton Mexico City Reforma
-  from January 10 to January 16.\nhttps://conf.researchr.org/home/POPL-2027
+DESCRIPTION:2027-01-10 – 2027-01-16\nSun 10 - Sat 16 January 2027 Mexico
+  City\, Mexico\nhttps://conf.researchr.org/dates/POPL-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[POPL 2027] Notification (unconfirmed)

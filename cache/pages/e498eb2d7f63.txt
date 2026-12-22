@@ -3,12 +3,15 @@ Toggle navigation
 Conference Centre: Eugenides Foundation
 About Athens
 Visa Information
-Track/Call
+FM 2027
+Research Track
+Tutorials
 FM 2027 Committees
 FME Board
 Organizing Committee
 Track Committees
-Program Committee Chairs
+Research Track
+Tutorials
 Contributors
 People Index
 Search
@@ -28,8 +31,8 @@ FM 2027 is the 28th international symposium on Formal Methods in a series organi
 The FM symposia have been successful in bringing together researchers and industrial users around a programme of original papers on research and industrial experience, workshops, tutorials, reports on tools, projects, and ongoing doctoral research. FM 2027 will provide an opportunity for researchers and practitioners from diverse backgrounds to exchange ideas, share experiences, and discuss recent advances in formal methods.
 FM 2027 will take place in Athens, Greece, and will be co-located with the International Conference on Formal Methods for Industrial Critical Systems (FMICS 2027). The symposium will also feature a special track associated with the TAP conference series (Tests and Proofs) as well as a number of workshops, tutorials, and a dedicated Industry Day.
 FM 2027 Tracks
-Research Track
-x Sun 20 Dec 22:36
+Research Track | Tutorials
+x Tue 22 Dec 01:36
 FM 2027
 contact form
 Tracks

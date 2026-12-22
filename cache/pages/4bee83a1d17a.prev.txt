@@ -4,11 +4,11 @@ Fri 18 Dec 2026 updated WSESE Notification
 Fri 18 Dec 2026 HUGS Confirmation of Workshop Dates and Duration
 Fri 18 Dec 2026 Q-SE Papers Acceptance Notification
 Fri 18 Dec 2026 updated EnCyCriS Paper Acceptance Notification
-Fri 18 Dec 2026 updated SE4ALL Author notification
 Fri 18 Dec 2026 New Ideas and Emerging Results (NIER) Acceptance Notification
 Fri 18 Dec 2026 MSR Mining Challenge Abstract Deadline
 Fri 18 Dec 2026 ReCode Acceptance Notifications
-Fri 18 Dec 2026 updated DTwiSE Acceptance notification
+Fri 18 Dec 2026 updated SE4ALL Author notification
+Fri 18 Dec 2026 DTwiSE Acceptance notification
 Fri 18 Dec 2026 updated SWEBOK Paper acceptance notification (extended)
 Fri 18 Dec 2026 updated Designing Paper notification
 Fri 18 Dec 2026 ICPC Replications and Negative Results (RENE) Paper Submission Deadline
@@ -388,7 +388,7 @@ Research Track | Software Engineering Education and Training (SEET) | Software E
 Show all tracks
 Important Dates up till Fri 18 Dec 2026
 Featured News
-x Sat 19 Dec 22:18
+x Sun 20 Dec 22:37
 ICSE 2027
 contact form
 Tracks

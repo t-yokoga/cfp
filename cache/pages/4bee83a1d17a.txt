@@ -1,21 +1,14 @@
 Sun 25 April - Sat 1 May 2027 Dublin, Ireland
 Venue: The Convention Centre Dublin (CCD)
-Fri 18 Dec 2026 updated WSESE Notification
-Fri 18 Dec 2026 HUGS Confirmation of Workshop Dates and Duration
-Fri 18 Dec 2026 Q-SE Papers Acceptance Notification
-Fri 18 Dec 2026 updated EnCyCriS Paper Acceptance Notification
-Fri 18 Dec 2026 New Ideas and Emerging Results (NIER) Acceptance Notification
-Fri 18 Dec 2026 MSR Mining Challenge Abstract Deadline
-Fri 18 Dec 2026 ReCode Acceptance Notifications
-Fri 18 Dec 2026 updated SE4ALL Author notification
-Fri 18 Dec 2026 DTwiSE Acceptance notification
-Fri 18 Dec 2026 updated SWEBOK Paper acceptance notification (extended)
-Fri 18 Dec 2026 updated Designing Paper notification
-Fri 18 Dec 2026 ICPC Replications and Negative Results (RENE) Paper Submission Deadline
-Fri 18 Dec 2026 SRC - ACM Student Research Competition Acceptance Notification
-Fri 18 Dec 2026 CHASE Research Track Notification
-Fri 18 Dec 2026 MSR Industry Track Paper Deadline
-Thu 17 Dec 2026 GREENS Notification
+Mon 21 Dec 2026 IWSiB Author notification
+Mon 21 Dec 2026 AGENT Acceptance Notification
+Wed 23 Dec 2026 MSR Mining Challenge Paper Deadline
+Wed 23 Dec 2026 MSR Registered Reports Authors Receive PC Member's Reviews
+Mon 4 Jan 2027 FORGE Data and Benchmarking Track Author Notification
+Mon 4 Jan 2027 FORGE Research Papers Author Notification
+Mon 4 Jan 2027 SWEBOK Talk summary submission due
+Tue 5 Jan 2027 SE in the Global South (SEiGS) Submission Deadline
+Tue 5 Jan 2027 MSR Data and Tool Showcase Track Acceptance Notification
 All important dates
 Call For Papers Mon 7 Sep 2026
 Submissions opened Mon 7 Sep 2026
@@ -386,9 +379,9 @@ names, for both industry and academic affiliations.
 ICSE 2027 Tracks
 Research Track | Software Engineering Education and Training (SEET) | Software Engineering in Practice (SEIP) | Software Engineering in Society (SEIS) | New Ideas and Emerging Results (NIER) | Journal-first Papers | Tool Demonstration and Data Showcase | Artifact Evaluation | ICSE 2027 Competitions | Posters | Industry Challenge | Doctoral Symposium | Shadow Research Track Program Committee | Workshops | Tutorials and Technical Briefings | New Faculty Symposium | SRC - ACM Student Research Competition | Student Mentoring Workshop (SMeW) | ICSE 2027 Open Science Policies | Student Volunteers | SE in the Global South (SEiGS)
 Show all tracks
-Important Dates up till Fri 18 Dec 2026
+Important Dates up till Tue 5 Jan 2027
 Featured News
-x Sun 20 Dec 22:37
+x Tue 22 Dec 01:35
 ICSE 2027
 contact form
 Tracks

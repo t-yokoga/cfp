@@ -33,6 +33,7 @@ Venue: Hilton Mexico City Reforma
 | 09:00 60m Keynote | | Correctness of Compaction in Apache Iceberg VMCAI 2027 Cezara Drăgoi AWS / ENS
 | 10:00 - 10:30 | Coffee Break POPL Catering at Common Area
 | | |
+| 10:00 30m Coffee break | | Break POPL Catering
 | 10:30 - 12:10 | Invited Talk & Automata Learning VMCAI 2027 at Diego 2
 | | |
 | 10:30 60m Talk | | TBA VMCAI 2027 Umang Mathur National University of Singapore
@@ -145,10 +146,10 @@ VMCAI is welcoming diamond, silver and bronze sponsors.
 Invited Speakers
 Correctness of Compaction in Apache Iceberg
 Cezara Drăgoi
-From Ideal Properties to Computable Guarantees: Abstract Interpretation for Modeling and Verifying Program Properties
-Isabella Mastroeni
 TBA
 Umang Mathur
+From Ideal Properties to Computable Guarantees: Abstract Interpretation for Modeling and Verifying Program Properties
+Isabella Mastroeni
 Dates
 Plenary
 This program is tentative and subject to change.
@@ -226,4 +227,4 @@ Authors of tool papers are strongly encouraged to make their tools publicly avai
 Additional Information
 References do not count toward the page limit.
 Authors may include a clearly marked appendix after the references. Appendices are not subject to the page limit , but reviewers are not required to read them .
-Simultaneous submissions to other conferences with proceedings, o
+Simultaneous sub

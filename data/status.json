@@ -1,35 +1,52 @@
 {
   "counts": {
-    "changed_pages": 25,
+    "changed_pages": 27,
     "editions": 57,
     "series": 33,
-    "warnings": 85
+    "warnings": 83
   },
-  "errors": [],
-  "last_run": "2026-12-20T21:36:18.560953+00:00",
+  "errors": [
+    {
+      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "series_id": "seaa",
+      "stage": "fetch",
+      "url": "https://dsd-seaa.com/seaa2027/"
+    },
+    {
+      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "series_id": "seaa",
+      "stage": "fetch",
+      "url": "https://dsd-seaa.com/seaa2027/cfp/"
+    },
+    {
+      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "series_id": "seaa",
+      "stage": "fetch",
+      "url": "https://dsd-seaa.com/seaa2027/call-for-papers/"
+    },
+    {
+      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "series_id": "seaa",
+      "stage": "fetch",
+      "url": "https://dsd-seaa.com/seaa2027/important-dates/"
+    },
+    {
+      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "series_id": "seaa",
+      "stage": "fetch",
+      "url": "https://dsd-seaa.com/seaa2027/dates/"
+    }
+  ],
+  "last_run": "2026-12-22T00:34:55.024814+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
-      "gemini": 11
+      "gemini": 12
     },
     "rate_limited": [],
     "skipped_pages": 0
   },
   "review_queue": [
-    {
-      "edition_id": "ase-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "ase",
-      "year": 2027
-    },
-    {
-      "edition_id": "ase-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "ase",
-      "year": 2027
-    },
     {
       "edition_id": "compsac-2028",
       "kind": "warnings",
@@ -344,7 +361,21 @@
       "series_id": "saner",
       "url": "https://conf.researchr.org/home/saner-2027",
       "year": 2027
+    },
+    {
+      "key": "22bde4f9ba39",
+      "kind": "page_changed",
+      "series_id": "sat",
+      "url": "https://satisfiability.org/SAT27/",
+      "year": 2027
+    },
+    {
+      "key": "692abce9aff0",
+      "kind": "page_changed",
+      "series_id": "vmcai",
+      "url": "https://conf.researchr.org/home/VMCAI-2027",
+      "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50683130953"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/50936351132"
 }

@@ -13,8 +13,8 @@ Tue 12 Jan 2027 | PLanQC | Workshop
 Tue 12 Jan 2027 | FPBT | Workshop
 Sat 16 Jan 2027 | WAW | Workshop Day
 Sat 16 Jan 2027 | RocqPL | RocqPL Workshop
-Mon 7 Dec 2026 | Student Research Competition | Final Acceptance Decisions
 Mon 7 Dec 2026 | PLMW @ POPL | Final Acceptance Decisions
+Mon 7 Dec 2026 | Student Research Competition | Final Acceptance Decisions
 Fri 4 Dec 2026 | PEPM | Camera-ready deadline
 Thu 3 Dec 2026 | PriSC | Acceptance Notification
 Thu 3 Dec 2026 | Student Research Competition | Revisions due
@@ -32,8 +32,8 @@ Thu 12 Nov 2026 | WAW | Acceptance Notification
 Tue 10 Nov 2026 | Artifact Evaluation | Final Artifact Review Deadline
 Mon 9 Nov 2026 | POPL | Final acceptance notification
 Fri 6 Nov 2026 | WAW | Submission Deadline
-Fri 6 Nov 2026 | PAgE | Submission Deadline
 Fri 6 Nov 2026 | FRIDA | Submission Deadline
+Fri 6 Nov 2026 | PAgE | Submission Deadline
 Fri 6 Nov 2026 | VMCAI | Notification
 Mon 2 Nov 2026 | LAFI | Submission Deadline
 Fri 30 Oct 2026 | PLanQC | Submission Deadline
@@ -64,7 +64,7 @@ Mon 7 Sep 2026 | Artifact Evaluation | Artifiact Committee Deadline for Nominati
 Tue 4 Aug 2026 | Workshops and Co-located Events | Notification of Acceptance
 Fri 24 Jul 2026 | Workshops and Co-located Events | Submission Deadline
 Thu 9 Jul 2026 | POPL | Paper submission deadline
-x Sun 20 Dec 22:37
+x Tue 22 Dec 01:43
 Toggle navigation
 Supporting POPL
 Code of Conduct
