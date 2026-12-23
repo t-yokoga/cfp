@@ -8,8 +8,8 @@ Mon 4 Jan 2027 | FORGE Data and Benchmarking Track | Author Notification
 Mon 4 Jan 2027 | FORGE Research Papers | Author Notification
 Mon 4 Jan 2027 | SWEBOK | Talk summary submission due
 Tue 5 Jan 2027 | SE in the Global South (SEiGS) | Submission Deadline
-Tue 5 Jan 2027 | MSR Data and Tool Showcase Track | Acceptance Notification
 Tue 5 Jan 2027 | SEAMS Research Track | Submissions of Revisions
+Tue 5 Jan 2027 | MSR Data and Tool Showcase Track | Acceptance Notification
 Wed 6 Jan 2027 | ICSE 2027 Competitions | Revisions due for solution papers and organiser reports
 Fri 8 Jan 2027 | MSR Technical Papers | Author Notification
 Fri 8 Jan 2027 | AST | Notification
@@ -32,8 +32,8 @@ Thu 14 Jan 2027 | ICPC Replications and Negative Results (RENE) | Notification D
 Fri 15 Jan 2027 | SEAMS Community Debate | Proposal Submission
 Fri 15 Jan 2027 | TechDebt Journal First | Paper submission deadline
 Fri 15 Jan 2027 | SEAMS Journal First Track | Submission Deadline
-Fri 15 Jan 2027 | SEAMS Artifact Track | Notification of decisions
 Fri 15 Jan 2027 | SEAMS Research Track | Decision on Revisions
+Fri 15 Jan 2027 | SEAMS Artifact Track | Notification of decisions
 Fri 15 Jan 2027 | FormaliSE Research Track | Artifact Notification
 Fri 15 Jan 2027 | FormaliSE Artifact Track | Artifact Notification
 Fri 15 Jan 2027 | MSR Registered Reports | Response letter + Revised Report Submission
@@ -71,10 +71,10 @@ Thu 28 Jan 2027 | CHASE Doctoral and Early Career Symposium (DECS) | Deadline fo
 Thu 28 Jan 2027 | ICPC Tool Demonstration | Camera-Ready Deadline
 Thu 28 Jan 2027 | ICPC Early Research Achievements (ERA) | Camera ready
 Fri 29 Jan 2027 | WSESE | Camera-ready
+Fri 29 Jan 2027 | CASE2Space | Workshop Papers Camera Ready
 Fri 29 Jan 2027 | EnCyCriS | Camera-ready papers
 Fri 29 Jan 2027 | SEAMS Community Debate | Camera-ready Submission
 Fri 29 Jan 2027 | ICPC Vaclav Rajlich Early Career Achievement Award | Submission Deadline
-Fri 29 Jan 2027 | CASE2Space | Workshop Papers Camera Ready
 Fri 29 Jan 2027 | AGENTVERIFY | Camera-ready deadline
 Fri 29 Jan 2027 | AST | Final version
 Fri 29 Jan 2027 | MO2RE | Papers camera ready
@@ -85,6 +85,7 @@ Fri 29 Jan 2027 | Designing | Camera ready
 Fri 29 Jan 2027 | SERP4IoT | Camera ready
 Fri 29 Jan 2027 | Q-SE | Camera Ready Deadline
 Fri 29 Jan 2027 | AIPerf | Paper Camera Ready
+Fri 29 Jan 2027 | SE4ALL | Camera ready deadline
 Fri 29 Jan 2027 | Artifact Evaluation | Artifact submission deadline
 Fri 29 Jan 2027 | SEAMS Artifact Track | Camera-ready deadline
 Fri 29 Jan 2027 | TechDebt Technical Papers | Camera Ready Deadline
@@ -93,7 +94,6 @@ Fri 29 Jan 2027 | Workshops | Workshop Papers Camera Ready
 Fri 29 Jan 2027 | CAIN Research Track | Camera ready deadline
 Fri 29 Jan 2027 | Industry Challenge | Camera-ready deadlines
 Fri 29 Jan 2027 | CHASE Research Track | Camera-ready Submission
-Fri 29 Jan 2027 | SE4ALL | Camera ready deadline
 Fri 29 Jan 2027 | SERS | Camera Ready Papers Due
 Fri 29 Jan 2027 | Student Volunteers | Notification of Results
 Fri 29 Jan 2027 | ReCode | Camera-Ready Submission
@@ -102,17 +102,17 @@ Fri 29 Jan 2027 | FormaliSE Research Track | Camera-ready Submission
 Fri 29 Jan 2027 | DTwiSE | Camera-ready version due
 Fri 29 Jan 2027 | GREENS | Camera-Ready
 Fri 29 Jan 2027 | RAISE | Camera Ready
-Fri 29 Jan 2027 | AGENT | Camera Ready Deadline
 Fri 29 Jan 2027 | SWEBOK | Paper camera ready
+Fri 29 Jan 2027 | IWSiB | Camera-ready deadline
 Fri 29 Jan 2027 | FormaliSE Artifact Track | Camera-ready Submission
 Fri 29 Jan 2027 | SRC - ACM Student Research Competition | Camera Ready
 Fri 29 Jan 2027 | CAIN Posters and Demos | Camera-ready deadline
 Fri 29 Jan 2027 | CAIN Doctoral Symposium | Camera-ready deadline
+Fri 29 Jan 2027 | SEAMS Research Track | Camera-ready due
 Fri 29 Jan 2027 | ICPC Replications and Negative Results (RENE) | Camera-ready Submission Deadline
 Fri 29 Jan 2027 | MOBILESoft Research Track | Camera-ready deadline
 Fri 29 Jan 2027 | CAIN Industry Track | Camera-ready deadline
-Fri 29 Jan 2027 | IWSiB | Camera-ready deadline
-Fri 29 Jan 2027 | SEAMS Research Track | Camera-ready due
+Fri 29 Jan 2027 | AGENT | Camera Ready Deadline
 Sun 31 Jan 2027 | TechDebt Tool Track | Submission deadline
 Thu 4 Feb 2027 | CHASE Doctoral and Early Career Symposium (DECS) | Notification of acceptance
 Thu 4 Feb 2027 | MSR Registered Reports | Stage 1 Notification
@@ -135,6 +135,7 @@ Sun 25 Apr 2027 | RAISE | Tentative Workshop Date
 Sun 25 Apr 2027 | IWSiB | Workshop date
 Mon 26 Apr 2027 | WSESE | Workshop
 Mon 26 Apr 2027 | Designing | Workshop date
+Mon 26 Apr 2027 | AGENT | Workshop Date new
 Mon 26 - Tue 27 Apr 2027 | AST | AST Conference
 Mon 26 - Tue 27 Apr 2027 | CHASE Doctoral and Early Career Symposium (DECS) | Participate in CHASE Conference
 Tue 27 Apr 2027 | SERS | Workshop
@@ -155,14 +156,14 @@ Fri 18 Dec 2026 | WSESE | Notification
 Fri 18 Dec 2026 | Software Engineering Education and Training (SEET) | SEET Acceptance Notification
 Fri 18 Dec 2026 | HUGS | Confirmation of Workshop Dates and Duration
 Fri 18 Dec 2026 | Q-SE | Papers Acceptance Notification
+Fri 18 Dec 2026 | SE4ALL | Author notification
+Fri 18 Dec 2026 | ReCode | Acceptance Notifications
 Fri 18 Dec 2026 | EnCyCriS | Paper Acceptance Notification
 Fri 18 Dec 2026 | Industry Challenge | Notification of Accepted Solution papers
 Fri 18 Dec 2026 | New Ideas and Emerging Results (NIER) | Acceptance Notification
 Fri 18 Dec 2026 | MSR Mining Challenge | Abstract Deadline
 Fri 18 Dec 2026 | Research Track | Final decision (of major revision papers)
 Fri 18 Dec 2026 | SE in Society (SEIS) | Acceptance notification
-Fri 18 Dec 2026 | SE4ALL | Author notification
-Fri 18 Dec 2026 | ReCode | Acceptance Notifications
 Fri 18 Dec 2026 | DTwiSE | Acceptance notification
 Fri 18 Dec 2026 | UISE | Notification
 Fri 18 Dec 2026 | SWEBOK | Paper acceptance notification (extended)
@@ -184,11 +185,11 @@ Fri 11 Dec 2026 | ResponsibleSE | Acceptance/Rejection Notification
 Fri 11 Dec 2026 | NLBSE | Author notification
 Fri 11 Dec 2026 | SERP4IoT | Acceptance notification
 Fri 11 Dec 2026 | AIPerf | Paper Acceptance Notification
+Fri 11 Dec 2026 | AMPLIFY | Curation notification
 Fri 11 Dec 2026 | Journal-first Papers | Journal First Acceptance Notification
 Fri 11 Dec 2026 | Tool Demonstration and Data Showcase | Acceptance Notification
 Fri 11 Dec 2026 | SE in Practice (SEIP) | Acceptance notification
 Fri 11 Dec 2026 | Workshops | Workshop Papers Acceptance Notification
-Fri 11 Dec 2026 | AMPLIFY | Curation notification
 Fri 11 Dec 2026 | SERS | Acceptance Notification
 Fri 11 Dec 2026 | RAISE | Paper Notification
 Fri 11 Dec 2026 | MOBILESoft Research Track | Paper submission deadline (full and short papers) - extended
@@ -219,9 +220,9 @@ Fri 20 Nov 2026 | SE4ALL | SE4ALL Paper Submission Deadline
 Fri 20 Nov 2026 | DTwiSE | Paper submission deadline
 Fri 20 Nov 2026 | GREENS | Submission Deadline
 Fri 20 Nov 2026 | RAISE | Paper Submission
-Fri 20 Nov 2026 | AGENT | Paper Submission Deadline
 Fri 20 Nov 2026 | Designing | Submission deadline
 Fri 20 Nov 2026 | MSR Registered Reports | Initial Report Submission
+Fri 20 Nov 2026 | AGENT | Paper Submission Deadline
 Thu 19 Nov 2026 | SERS | Submission Deadline
 Thu 19 Nov 2026 | ICPC Early Research Achievements (ERA) | (Optional) Abstract registration
 Wed 18 Nov 2026 | UISE | Submission Due
@@ -235,10 +236,10 @@ Fri 13 Nov 2026 | AIPerf | Paper Submission Deadline
 Fri 13 Nov 2026 | CASE2Space | Workshop Papers Submission Deadline
 Fri 13 Nov 2026 | Workshops | Workshop Papers Submission Deadline for all Workshops
 Fri 13 Nov 2026 | Q-SE | Papers Submission Deadline
-Fri 13 Nov 2026 | Industry Challenge | Submission of Solution Papers
-Fri 13 Nov 2026 | Tutorials and Technical Briefings | Acceptance Notification
 Fri 13 Nov 2026 | AMPLIFY | Idea seed submission deadline
 Fri 13 Nov 2026 | ReCode | Submission Deadline
+Fri 13 Nov 2026 | Industry Challenge | Submission of Solution Papers
+Fri 13 Nov 2026 | Tutorials and Technical Briefings | Acceptance Notification
 Fri 13 Nov 2026 | SRC - ACM Student Research Competition | Submissions Deadline
 Fri 13 Nov 2026 | MSR Registered Reports | Initial Report Abstract
 Thu 12 Nov 2026 | FormaliSE Research Track | Paper Updates (Grace Period)
@@ -306,7 +307,7 @@ Tue 30 Jun 2026 | Research Track | Submission
 Fri 26 Jun 2026 | ICSE 2027 Competitions | Submission of competition proposals
 Tue 23 Jun 2026 | Research Track | (Mandatory) Abstract
 Fri 12 Jun 2026 | Workshops | Workshop Proposal Submissions Deadline
-x Wed 23 Dec 00:07
+x Wed 23 Dec 23:56
 Toggle navigation
 Registration
 Visa and Travel Authorisation
@@ -322,6 +323,4 @@ Keynotes
 ICSE 2027
 Research Track
 Software Engineering Education and Training (SEET)
-SE in Practice (SEIP)
-SE in Society (SEIS)
-New Ideas and Emergi
+SE in Practice (SEI

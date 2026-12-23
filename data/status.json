@@ -3,10 +3,10 @@
     "changed_pages": 28,
     "editions": 57,
     "series": 33,
-    "warnings": 114
+    "warnings": 84
   },
   "errors": [],
-  "last_run": "2026-12-22T23:06:10.358357+00:00",
+  "last_run": "2026-12-23T22:55:42.199535+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
@@ -31,10 +31,10 @@
       "year": 2027
     },
     {
-      "edition_id": "icse-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "icse",
+      "edition_id": "fse-2027",
+      "kind": "warnings",
+      "reason": "LLM が読み取った締切が新しく入った、または変わった",
+      "series_id": "fse",
       "year": 2027
     },
     {
@@ -122,220 +122,10 @@
       "year": 2027
     },
     {
-      "edition_id": "popl-2027",
+      "edition_id": "icse-2027",
       "kind": "conflicts",
       "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
-      "year": 2027
-    },
-    {
-      "edition_id": "popl-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "popl",
+      "series_id": "icse",
       "year": 2027
     },
     {
@@ -388,6 +178,13 @@
       "year": 2027
     },
     {
+      "key": "51791708a358",
+      "kind": "page_changed",
+      "series_id": "dsa",
+      "url": "https://dsa27.techconf.org/",
+      "year": 2027
+    },
+    {
       "key": "778ab29580be",
       "kind": "page_changed",
       "series_id": "issta",
@@ -437,6 +234,13 @@
       "year": 2027
     },
     {
+      "key": "3ae54742ca6d",
+      "kind": "page_changed",
+      "series_id": "isssr",
+      "url": "https://isssr27.techconf.org/",
+      "year": 2027
+    },
+    {
       "key": "d792962eee08",
       "kind": "page_changed",
       "series_id": "icse",
@@ -462,13 +266,6 @@
       "kind": "page_changed",
       "series_id": "fm",
       "url": "https://conf.researchr.org/home/fm-2027",
-      "year": 2027
-    },
-    {
-      "key": "c96db90d1fea",
-      "kind": "page_changed",
-      "series_id": "cav",
-      "url": "https://conferences.i-cav.org/2027/",
       "year": 2027
     },
     {
@@ -511,13 +308,6 @@
       "kind": "page_changed",
       "series_id": "ease",
       "url": "https://conf.researchr.org/home/ease-2027",
-      "year": 2027
-    },
-    {
-      "key": "7ff97ecd8123",
-      "kind": "page_changed",
-      "series_id": "seaa",
-      "url": "https://dsd-seaa.com/seaa2027/",
       "year": 2027
     },
     {
@@ -570,5 +360,5 @@
       "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/51193639884"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/51458088726"
 }

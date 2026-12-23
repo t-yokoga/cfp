@@ -8,16 +8,6 @@ Tutorial Fest | PLMW | GillesFest
 PriSC | FPBT
 PAgE | PLanQC
 | TPSA
-Fri 1 Jan 2027 PLanQC Travel Support Application Deadline
-Sun 10 Jan 2027 WAVE Workshop
-Mon 11 Jan 2027 PriSC Workshop
-Mon 11 Jan 2027 PAgE Workshop Date
-Tue 12 Jan 2027 PLMW @ POPL Workshop
-Tue 12 Jan 2027 TPSA Workshop
-Tue 12 Jan 2027 PEPM Workshop
-Tue 12 Jan 2027 PLanQC Workshop
-Tue 12 Jan 2027 FPBT Workshop
-All important dates
 Online Q&A and Livestreaming Mon 21 Dec 2026
 | Open Access sponsor
 | Platinum
@@ -29,6 +19,16 @@ Online Q&A and Livestreaming Mon 21 Dec 2026
 | Gold (non-profit)
 | Women@POPL sponsor
 | Silver
+Fri 1 Jan 2027 PLanQC Travel Support Application Deadline
+Sun 10 Jan 2027 WAVE Workshop
+Mon 11 Jan 2027 PriSC Workshop
+Mon 11 Jan 2027 PAgE Workshop Date
+Tue 12 Jan 2027 PLMW @ POPL Workshop
+Tue 12 Jan 2027 TPSA Workshop
+Tue 12 Jan 2027 PEPM Workshop
+Tue 12 Jan 2027 PLanQC Workshop
+Tue 12 Jan 2027 FPBT Workshop
+All important dates
 Toggle navigation
 Supporting POPL
 Code of Conduct
@@ -148,19 +148,19 @@ Online Q&A and Livestreaming
 We will be livestreaming many of the talks through the ACM SIGPLAN YouTube channel , and we will be using the POPL 2027 discord to support live Q&A. See here for more info .
 Schedule Overview
 Highlights
+Keynote: Alexandra Silva
+Alexandra Silva
 Organising Knowledge and the Future of (PL) Research
 Rupak Majumdar
 Verifying Everything with AI
 Swarat Chaudhuri
-Keynote: Alexandra Silva
-Alexandra Silva
+Featured News
+Supporters
+Important Dates up till Tue 12 Jan 2027
 POPL 2027 Tracks
 Artifact Evaluation | POPL Research Papers | Student Research Competition | Student Volunteers | Tutorials | Workshops and Co-located Events
 Show all tracks
-Important Dates up till Tue 12 Jan 2027
-Featured News
-Supporters
-x Tue 22 Dec 01:43
+x Wed 23 Dec 00:07
 POPL 2027
 contact form
 Tracks
