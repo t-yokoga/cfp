@@ -1,21 +1,49 @@
 {
   "counts": {
-    "changed_pages": 28,
+    "changed_pages": 30,
     "editions": 57,
     "series": 33,
-    "warnings": 84
+    "warnings": 93
   },
   "errors": [],
-  "last_run": "2026-12-23T22:55:42.199535+00:00",
+  "last_run": "2026-12-24T22:53:42.983249+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
-      "gemini": 11
+      "gemini": 15
     },
     "rate_limited": [],
     "skipped_pages": 0
   },
   "review_queue": [
+    {
+      "edition_id": "compsac-2028",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "compsac",
+      "year": 2028
+    },
+    {
+      "edition_id": "compsac-2028",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "compsac",
+      "year": 2028
+    },
+    {
+      "edition_id": "compsac-2028",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "compsac",
+      "year": 2028
+    },
+    {
+      "edition_id": "compsac-2028",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "compsac",
+      "year": 2028
+    },
     {
       "edition_id": "compsac-2028",
       "kind": "warnings",
@@ -164,6 +192,41 @@
       "year": 2027
     },
     {
+      "edition_id": "prdc-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2028
+    },
+    {
+      "edition_id": "prdc-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2028
+    },
+    {
+      "edition_id": "prdc-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2028
+    },
+    {
+      "edition_id": "prdc-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2028
+    },
+    {
+      "edition_id": "prdc-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2028
+    },
+    {
       "key": "91839e96c3d2",
       "kind": "page_changed",
       "series_id": "issre",
@@ -253,6 +316,13 @@
       "series_id": "icse",
       "url": "https://conf.researchr.org/home/icse-2027",
       "year": 2027
+    },
+    {
+      "key": "a4fac4ba8e5b",
+      "kind": "page_changed",
+      "series_id": "icse",
+      "url": "https://conf.researchr.org/dates/icse-2028",
+      "year": 2028
     },
     {
       "key": "dc7ae5d4e6a4",
@@ -360,5 +430,5 @@
       "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/51458088726"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/51681753614"
 }

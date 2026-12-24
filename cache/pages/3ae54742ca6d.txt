@@ -22,6 +22,7 @@ Workshops
 Conference Proceedings
 Best Paper
 Sponsor Opportunity
+Conference Venue
 Hotel Reservation
 About Kunming
 Organizing Committee
@@ -60,6 +61,10 @@ safe, and reliable systems. It also promotes academia-industry collaboration by 
 advances with real-world needs and challenges.
 ISSSR 2027 will be held on May 15-16, 2027, in Kunming, China.
 News & Announcements
+2026-12-24
+Technical sponsorship from Reliability Committee of the Operations Research Society of China (ORSC)
+2026-10-19
+Technical sponsorship from IEEE Reliability Society
 2026-09-15
 Conference website launched
 Keynote Speakers
@@ -89,6 +94,7 @@ Data-Driven Techniques
 Benchmark and Tools
 Industrial Applications and Empirical Studies
 Technical Sponsor
+Organizer
 Conference Patrons
 Contact Us
 ISSSR Secretariat
@@ -105,11 +111,15 @@ Industry Track
 Fast Abstracts
 Conference Proceedings
 Attending
+Sponsor Opportunity
+Conference Venue
 Hotel Reservation
+About Kunming
 Committees
 Organizing Committee
 Program Committee
 Steering Committee
 Technical Sponsor
+Organizer
 Conference Patrons
 Copyright © ISSSR Conference 2027 All rights reserved.

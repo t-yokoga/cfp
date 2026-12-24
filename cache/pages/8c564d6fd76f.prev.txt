@@ -10,7 +10,7 @@ Thu 10 Jun 2027 | Research Papers | Initial notification
 Thu 8 Jul 2027 | Research Papers | Major revision submission
 Tue 27 Jul 2027 | Research Papers | Major revision final notification
 Wed 11 Aug 2027 | Research Papers | Camera Ready
-x Wed 23 Dec 00:07
+x Wed 23 Dec 23:56
 Toggle navigation
 Track/Call
 ASE 2027 Committees
@@ -34,6 +34,7 @@ Past Editions
 Sign in
 Sign up
 ASE 2027
+contact form
 Tracks
 Attending
 Sign Up

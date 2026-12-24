@@ -41,7 +41,7 @@ Western Hills Forest Park
 Welcome to ISSSR 2027
 Guandu Ancient Town
 International Symposium on System Security, Safety, and Reliability
-Welcome
+About ISSSR
 Security, safety, and reliability are fundamental attributes
 of dependable systems, particularly for mission- and safety-critical applications where
 failures, vulnerabilities, or unsafe behavior can have serious consequences. While security

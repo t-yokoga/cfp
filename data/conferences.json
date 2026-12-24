@@ -244,7 +244,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -456,7 +456,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -605,7 +605,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -659,18 +659,42 @@
       "meta": {
         "confirmed": false,
         "field_versions": {
-          "cfp": 1,
+          "cfp": 2,
           "home": 1,
           "paper": 1
         },
-        "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_changed": "2026-12-24T22:53:42.983249+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic"
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
           {
             "code": "OUT_OF_RANGE",
             "field": "deadlines.paper",
@@ -694,7 +718,7 @@
       "series_id": "compsac",
       "tags": [],
       "urls": {
-        "cfp": "https://ieeecompsac.computer.org/important-dates/",
+        "cfp": "https://ieeecompsac.computer.org/call-for-papers/",
         "home": "https://ieeecompsac.computer.org/2028/"
       },
       "venue": null,
@@ -809,7 +833,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -876,7 +900,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1059,7 +1083,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1176,7 +1200,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T13:12:45.802379+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1377,7 +1401,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-19T21:17:22.515726+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1541,7 +1565,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1599,7 +1623,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1806,7 +1830,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T04:18:09.137432+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1969,11 +1993,11 @@
       "deadlines": {
         "abstract": null,
         "notification": {
-          "evidence": "Wed 31 Mar 2027 | Research Papers | Final notification",
+          "evidence": "Fri 22 Jan 2027 | Research Papers | Initial notification",
           "precision": "date",
           "source": "llm",
           "source_url": "https://conf.researchr.org/dates/fse-2027",
-          "value": "2027-03-31"
+          "value": "2027-01-22"
         },
         "paper": {
           "evidence": "Fri 2 Oct 2026 | Research Papers | Full paper submission",
@@ -1996,12 +2020,12 @@
           "conference_dates": 1,
           "country": 1,
           "home": 2,
-          "notification": 13,
+          "notification": 14,
           "paper": 1,
           "place": 1
         },
-        "last_changed": "2026-12-23T22:55:42.199535+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_changed": "2026-12-24T22:53:42.983249+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2250,7 +2274,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2361,9 +2385,9 @@
       "city": "Waikoloa",
       "conference_dates": {
         "end": "2028-05-07",
-        "evidence": "Sat 29 April - Sun 7 May 2028 Waikoloa, Hawaii, United States",
+        "evidence": "ICSE, the IEEE/ACM International Conference on Software Engineering, is the premier conference in software engineering. The 50th edition of ICSE will be held in Hawaii, USA, at the beautiful Hilton Wa",
         "source": "generic",
-        "source_url": "https://conf.researchr.org/dates/icse-2028",
+        "source_url": "https://conf.researchr.org/home/icse-2028",
         "start": "2028-04-29"
       },
       "country": "United States",
@@ -2388,7 +2412,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -2545,7 +2569,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2640,7 +2664,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2790,7 +2814,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2965,7 +2989,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3165,7 +3189,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3360,7 +3384,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3490,7 +3514,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3568,13 +3592,44 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-17T04:43:26.464116+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic"
         ],
         "status": "tba",
-        "validation_warnings": []
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
       },
       "place": null,
       "place_source": null,
@@ -3715,7 +3770,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3913,7 +3968,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -4010,7 +4065,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4164,7 +4219,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-22T23:06:10.358357+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4474,7 +4529,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-18T04:38:46.674646+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4633,7 +4688,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4715,7 +4770,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:14:33.648501+00:00",
-        "last_checked": "2026-12-23T22:55:42.199535+00:00",
+        "last_checked": "2026-12-24T22:53:42.983249+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4746,6 +4801,6 @@
       "year": 2027
     }
   ],
-  "generated_at": "2026-12-23T22:55:42.199535+00:00",
+  "generated_at": "2026-12-24T22:53:42.983249+00:00",
   "schema_version": 4
 }

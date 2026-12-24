@@ -32,7 +32,7 @@ The FM symposia have been successful in bringing together researchers and indust
 FM 2027 will take place in Athens, Greece, and will be co-located with the International Conference on Formal Methods for Industrial Critical Systems (FMICS 2027). The symposium will also feature a special track associated with the TAP conference series (Tests and Proofs) as well as a number of workshops, tutorials, and a dedicated Industry Day.
 FM 2027 Tracks
 Research Track | Tutorials
-x Wed 23 Dec 23:56
+x Thu 24 Dec 23:55
 FM 2027
 contact form
 Tracks

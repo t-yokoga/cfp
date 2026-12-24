@@ -216,7 +216,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[COMPSAC 2028] Paper deadline (AoE) (unconfirmed)
 DTSTART:20220408T115959Z
-DTSTAMP:20261217T044326Z
+DTSTAMP:20261224T225342Z
 UID:compsac-2028-paper@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2022-04-07T23:59:59-12:00\nAoE\nPaper submission: April 7\, 20
@@ -615,7 +615,7 @@ BEGIN:VEVENT
 SUMMARY:[FSE 2027] Conference (unconfirmed)
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270717
-DTSTAMP:20261223T225542Z
+DTSTAMP:20261224T225342Z
 UID:fse-2027-conference_dates@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2027-07-12 – 2027-07-16\nMon 12 - Fri 16 July 2027 Shenzhen
@@ -623,18 +623,18 @@ DESCRIPTION:2027-07-12 – 2027-07-16\nMon 12 - Fri 16 July 2027 Shenzhen
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[FSE 2027] Notification (unconfirmed)
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-DTSTAMP:20261223T225542Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DTSTAMP:20261224T225342Z
 UID:fse-2027-notification@t-yokoga.github.io
-SEQUENCE:13
-DESCRIPTION:2027-03-31\nWed 31 Mar 2027 | Research Papers | Final notifica
- tion\nhttps://conf.researchr.org/dates/fse-2027
+SEQUENCE:14
+DESCRIPTION:2027-01-22\nFri 22 Jan 2027 | Research Papers | Initial notifi
+ cation\nhttps://conf.researchr.org/dates/fse-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[FSE 2027] Paper deadline (AoE) (unconfirmed)
 DTSTART:20261003T115959Z
-DTSTAMP:20261223T225542Z
+DTSTAMP:20261224T225342Z
 UID:fse-2027-paper@t-yokoga.github.io
 SEQUENCE:1
 DESCRIPTION:2026-10-02T23:59:59-12:00\nAoE\nFri 2 Oct 2026 | Research Pape
@@ -701,8 +701,10 @@ DTEND;VALUE=DATE:20280508
 DTSTAMP:20261217T070620Z
 UID:icse-2028-conference_dates@t-yokoga.github.io
 SEQUENCE:1
-DESCRIPTION:2028-04-29 – 2028-05-07\nSat 29 April - Sun 7 May 2028 Waiko
- loa\, Hawaii\, United States\nhttps://conf.researchr.org/dates/icse-2028
+DESCRIPTION:2028-04-29 – 2028-05-07\nICSE\, the IEEE/ACM International C
+ onference on Software Engineering\, is the premier conference in software 
+ engineering. The 50th edition of ICSE will be held in Hawaii\, USA\, at th
+ e beautiful Hilton Wa\nhttps://conf.researchr.org/home/icse-2028
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ICST 2026] Conference (unconfirmed)

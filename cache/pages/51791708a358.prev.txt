@@ -47,7 +47,7 @@ Welcome to DSA 2027
 Topkapi Palace
 Welcome to DSA 2027
 Basilica Cistern
-Welcome
+About DSA
 In 2017, the International Conference on Trustworthy Systems and Their Applications (TSA) and the International Symposium on Dependable Computing and Internet of Things (DCIT) were merged to form a larger and more comprehensive event, the International Conference on Dependable Systems and Their Applications (DSA).
 DSA 2027 marks the eleventh edition of the conference since this successful merger, reflecting a decade of continued growth and collaboration within the scientific community.
 Both TSA and DCIT were technically sponsored by IEEE, and DSA 2027 continues this tradition.

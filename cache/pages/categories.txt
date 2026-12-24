@@ -144,12 +144,12 @@ VMCAI provides a forum for researchers from the communities of Verification, Mod
 Sponsorship
 VMCAI is welcoming diamond, silver and bronze sponsors.
 Invited Speakers
-TBA
-Umang Mathur
-Correctness of Compaction in Apache Iceberg
-Cezara Drăgoi
 From Ideal Properties to Computable Guarantees: Abstract Interpretation for Modeling and Verifying Program Properties
 Isabella Mastroeni
+Correctness of Compaction in Apache Iceberg
+Cezara Drăgoi
+TBA
+Umang Mathur
 Dates
 Plenary
 This program is tentative and subject to change.
