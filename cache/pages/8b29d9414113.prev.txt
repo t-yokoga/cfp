@@ -64,7 +64,7 @@ Mon 7 Sep 2026 | Artifact Evaluation | Artifiact Committee Deadline for Nominati
 Tue 4 Aug 2026 | Workshops and Co-located Events | Notification of Acceptance
 Fri 24 Jul 2026 | Workshops and Co-located Events | Submission Deadline
 Thu 9 Jul 2026 | POPL | Paper submission deadline
-x Wed 23 Dec 23:57
+x Thu 24 Dec 23:56
 Toggle navigation
 Supporting POPL
 Code of Conduct

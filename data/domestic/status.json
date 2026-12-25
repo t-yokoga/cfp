@@ -31,7 +31,7 @@
       "url": "https://ken.ieice.org/ken/program/index.php?tgid=IEICE-KBSE&lang=jpn"
     }
   ],
-  "last_run": "2026-12-24T22:57:09.094243+00:00",
+  "last_run": "2026-12-25T22:55:41.968371+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
@@ -42,6 +42,18 @@
   },
   "review_queue": [
     {
+      "edition_id": "ieice-mss-2027-e5eca99033df8bfac",
+      "kind": "unconfirmed",
+      "series_id": "ieice-mss",
+      "year": 2027
+    },
+    {
+      "edition_id": "ieice-ss-2027-eef44a82b6eefe959",
+      "kind": "unconfirmed",
+      "series_id": "ieice-ss",
+      "year": 2027
+    },
+    {
       "edition_id": "ipsj-emb-2027-e5aebc10ac00a656a",
       "kind": "conflicts",
       "reason": "トラックやサイクルを絞り込めなかった",
@@ -49,5 +61,5 @@
       "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/51681753614"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/51860356952"
 }

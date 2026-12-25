@@ -2,8 +2,6 @@ Sun 25 April - Sat 1 May 2027 Dublin, Ireland
 Venue: The Convention Centre Dublin (CCD)
 Important Dates
 When | Track | What
-Wed 23 Dec 2026 | MSR Mining Challenge | Paper Deadline
-Wed 23 Dec 2026 | MSR Registered Reports | Authors Receive PC Member's Reviews
 Mon 4 Jan 2027 | FORGE Data and Benchmarking Track | Author Notification
 Mon 4 Jan 2027 | FORGE Research Papers | Author Notification
 Mon 4 Jan 2027 | SWEBOK | Talk summary submission due
@@ -150,6 +148,8 @@ Sat 1 May 2027 | SWEBOK | Summit day
 Sat 1 May 2027 | CASE2Space | Workshop Date
 Sat 1 May 2027 | SE4ALL | SE4All 2027 workshop day, Dublin
 Thu 30 Sep 2027 | MSR Registered Reports | Full Paper Submission to EMSE
+Wed 23 Dec 2026 | MSR Mining Challenge | Paper Deadline
+Wed 23 Dec 2026 | MSR Registered Reports | Authors Receive PC Member's Reviews
 Mon 21 Dec 2026 | IWSiB | Author notification
 Mon 21 Dec 2026 | AGENT | Acceptance Notification
 Fri 18 Dec 2026 | WSESE | Notification
@@ -307,7 +307,7 @@ Tue 30 Jun 2026 | Research Track | Submission
 Fri 26 Jun 2026 | ICSE 2027 Competitions | Submission of competition proposals
 Tue 23 Jun 2026 | Research Track | (Mandatory) Abstract
 Fri 12 Jun 2026 | Workshops | Workshop Proposal Submissions Deadline
-x Wed 23 Dec 23:56
+x Thu 24 Dec 23:55
 Toggle navigation
 Registration
 Visa and Travel Authorisation
