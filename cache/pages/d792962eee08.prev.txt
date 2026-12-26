@@ -83,7 +83,6 @@ Fri 29 Jan 2027 | Designing | Camera ready
 Fri 29 Jan 2027 | SERP4IoT | Camera ready
 Fri 29 Jan 2027 | Q-SE | Camera Ready Deadline
 Fri 29 Jan 2027 | AIPerf | Paper Camera Ready
-Fri 29 Jan 2027 | SE4ALL | Camera ready deadline
 Fri 29 Jan 2027 | Artifact Evaluation | Artifact submission deadline
 Fri 29 Jan 2027 | SEAMS Artifact Track | Camera-ready deadline
 Fri 29 Jan 2027 | TechDebt Technical Papers | Camera Ready Deadline
@@ -92,6 +91,7 @@ Fri 29 Jan 2027 | Workshops | Workshop Papers Camera Ready
 Fri 29 Jan 2027 | CAIN Research Track | Camera ready deadline
 Fri 29 Jan 2027 | Industry Challenge | Camera-ready deadlines
 Fri 29 Jan 2027 | CHASE Research Track | Camera-ready Submission
+Fri 29 Jan 2027 | SE4ALL | Camera ready deadline
 Fri 29 Jan 2027 | SERS | Camera Ready Papers Due
 Fri 29 Jan 2027 | Student Volunteers | Notification of Results
 Fri 29 Jan 2027 | ReCode | Camera-Ready Submission
@@ -156,7 +156,6 @@ Fri 18 Dec 2026 | WSESE | Notification
 Fri 18 Dec 2026 | Software Engineering Education and Training (SEET) | SEET Acceptance Notification
 Fri 18 Dec 2026 | HUGS | Confirmation of Workshop Dates and Duration
 Fri 18 Dec 2026 | Q-SE | Papers Acceptance Notification
-Fri 18 Dec 2026 | SE4ALL | Author notification
 Fri 18 Dec 2026 | ReCode | Acceptance Notifications
 Fri 18 Dec 2026 | EnCyCriS | Paper Acceptance Notification
 Fri 18 Dec 2026 | Industry Challenge | Notification of Accepted Solution papers
@@ -164,6 +163,7 @@ Fri 18 Dec 2026 | New Ideas and Emerging Results (NIER) | Acceptance Notificatio
 Fri 18 Dec 2026 | MSR Mining Challenge | Abstract Deadline
 Fri 18 Dec 2026 | Research Track | Final decision (of major revision papers)
 Fri 18 Dec 2026 | SE in Society (SEIS) | Acceptance notification
+Fri 18 Dec 2026 | SE4ALL | Author notification
 Fri 18 Dec 2026 | DTwiSE | Acceptance notification
 Fri 18 Dec 2026 | UISE | Notification
 Fri 18 Dec 2026 | SWEBOK | Paper acceptance notification (extended)
@@ -307,7 +307,7 @@ Tue 30 Jun 2026 | Research Track | Submission
 Fri 26 Jun 2026 | ICSE 2027 Competitions | Submission of competition proposals
 Tue 23 Jun 2026 | Research Track | (Mandatory) Abstract
 Fri 12 Jun 2026 | Workshops | Workshop Proposal Submissions Deadline
-x Thu 24 Dec 23:55
+x Fri 25 Dec 23:54
 Toggle navigation
 Registration
 Visa and Travel Authorisation

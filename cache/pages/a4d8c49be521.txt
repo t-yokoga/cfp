@@ -8,6 +8,7 @@ Fri 29 Jan 2027 Software Engineering Education Submission deadline
 Fri 29 Jan 2027 new Tutorials Submission Deadline
 Thu 11 Feb 2027 Workshops Workshop Paper Deadlines
 Fri 12 Feb 2027 Ideas, Visions and Reflections Submission deadline
+Fri 12 Feb 2027 new Student Research Competition Submission Deadline
 All important dates
 Toggle navigation
 FSE 2027
@@ -99,7 +100,7 @@ Important Dates up till Fri 12 Feb 2027
 Posts
 Facebook
 Posts
-x Fri 25 Dec 23:54
+x Sat 26 Dec 22:49
 FSE 2027
 contact form
 Tracks

@@ -1,7 +1,6 @@
 Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States
 Venue: Virginia Commonwealth University
 Notice on Paper Submissions Thu 10 Sep 2026
-Thu 24 Dec 2026 Registered Report (RR) Track Final notification of Stage 1
 Tue 5 Jan 2027 Workshops & Tutorials (W&T) Tutorials: Camera-ready version
 Fri 8 Jan 2027 Workshops & Tutorials (W&T) Workshops & Tutorials: Author registration deadline
 Fri 8 Jan 2027 Workshops & Tutorials (W&T) Workshops: Camera-ready version
@@ -15,8 +14,9 @@ Fri 8 Jan 2027 Industrial Track Author registration deadline
 Fri 8 Jan 2027 Reproducibility Studies and Negative Results (RENE) Track Camera Ready
 Fri 8 Jan 2027 Reproducibility Studies and Negative Results (RENE) Track Author registration deadline
 Fri 8 Jan 2027 Research Track Camera Ready
-Tue 22 Dec 2026 Workshops & Tutorials (W&T) Tutorials: Author notifications
-Tue 22 Dec 2026 Journal First Track Notifications
+Fri 8 Jan 2027 Research Track Author registration
+Fri 8 Jan 2027 Short Papers and Posters (SP&P) Track Camera Ready
+Thu 24 Dec 2026 Registered Report (RR) Track Final notification of Stage 1
 All important dates
 | Professional Society Lead
 | Platinum
@@ -96,7 +96,7 @@ Agentic AI4SE Track | Doctoral Symposium Track | Early Research Achievement (ERA
 Featured News
 Important Dates up till Fri 8 Jan 2027
 Supporters
-x Thu 24 Dec 23:57
+x Fri 25 Dec 23:55
 SANER 2027
 contact form
 Tracks

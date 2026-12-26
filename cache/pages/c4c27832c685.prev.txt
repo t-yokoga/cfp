@@ -148,19 +148,19 @@ Online Q&A and Livestreaming
 We will be livestreaming many of the talks through the ACM SIGPLAN YouTube channel , and we will be using the POPL 2027 discord to support live Q&A. See here for more info .
 Schedule Overview
 Highlights
-Organising Knowledge and the Future of (PL) Research
-Rupak Majumdar
-Verifying Everything with AI
-Swarat Chaudhuri
 Keynote: Alexandra Silva
 Alexandra Silva
+Verifying Everything with AI
+Swarat Chaudhuri
+Organising Knowledge and the Future of (PL) Research
+Rupak Majumdar
 Featured News
 Supporters
 Important Dates up till Tue 12 Jan 2027
 POPL 2027 Tracks
 Artifact Evaluation | POPL Research Papers | Student Research Competition | Student Volunteers | Tutorials | Workshops and Co-located Events
 Show all tracks
-x Thu 24 Dec 23:56
+x Fri 25 Dec 23:55
 POPL 2027
 contact form
 Tracks

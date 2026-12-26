@@ -65,7 +65,7 @@ FSE-AIware Joint Competition
 Benchmark & Dataset Track
 ArXiv Track
 Industry Demo Track
-N/A - check homepage
+Organizing Committee
 Co-located Conference
 Organizing committee
 Steering committee
@@ -99,7 +99,7 @@ Important Dates up till Fri 12 Feb 2027
 Posts
 Facebook
 Posts
-x Thu 24 Dec 23:54
+x Fri 25 Dec 23:54
 FSE 2027
 contact form
 Tracks
