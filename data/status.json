@@ -6,7 +6,7 @@
     "warnings": 84
   },
   "errors": [],
-  "last_run": "2026-12-27T22:15:56.948771+00:00",
+  "last_run": "2026-12-29T01:53:28.857622+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
@@ -352,5 +352,5 @@
       "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/52179747721"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/52428660482"
 }

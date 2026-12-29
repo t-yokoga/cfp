@@ -111,6 +111,7 @@ Fri 29 Jan 2027 | ICPC Replications and Negative Results (RENE) | Camera-ready S
 Fri 29 Jan 2027 | MOBILESoft Research Track | Camera-ready deadline
 Fri 29 Jan 2027 | CAIN Industry Track | Camera-ready deadline
 Fri 29 Jan 2027 | AGENT | Camera Ready Deadline
+Sat 30 Jan 2027 | ICPC Journal First | Journal First Acceptance Notification
 Sun 31 Jan 2027 | TechDebt Tool Track | Submission deadline
 Thu 4 Feb 2027 | CHASE Doctoral and Early Career Symposium (DECS) | Notification of acceptance
 Thu 4 Feb 2027 | MSR Registered Reports | Stage 1 Notification
@@ -221,8 +222,8 @@ Fri 20 Nov 2026 | DTwiSE | Paper submission deadline
 Fri 20 Nov 2026 | GREENS | Submission Deadline
 Fri 20 Nov 2026 | RAISE | Paper Submission
 Fri 20 Nov 2026 | Designing | Submission deadline
-Fri 20 Nov 2026 | MSR Registered Reports | Initial Report Submission
 Fri 20 Nov 2026 | AGENT | Paper Submission Deadline
+Fri 20 Nov 2026 | MSR Registered Reports | Initial Report Submission
 Thu 19 Nov 2026 | SERS | Submission Deadline
 Thu 19 Nov 2026 | ICPC Early Research Achievements (ERA) | (Optional) Abstract registration
 Wed 18 Nov 2026 | UISE | Submission Due
@@ -307,7 +308,7 @@ Tue 30 Jun 2026 | Research Track | Submission
 Fri 26 Jun 2026 | ICSE 2027 Competitions | Submission of competition proposals
 Tue 23 Jun 2026 | Research Track | (Mandatory) Abstract
 Fri 12 Jun 2026 | Workshops | Workshop Proposal Submissions Deadline
-x Sun 27 Dec 23:16
+x Tue 29 Dec 02:54
 Toggle navigation
 Registration
 Visa and Travel Authorisation
@@ -321,6 +322,4 @@ ICSE 2027 Sponsors
 Sponsorship Opportunities
 Keynotes
 ICSE 2027
-Research Track
-Software Engineering Education and Training (SEET)
-SE in Practice (SEI
+Research
