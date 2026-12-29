@@ -31,9 +31,9 @@ Fri 20 Nov 2026 | FRIDA | Extended submission deadline
 Thu 12 Nov 2026 | WAW | Acceptance Notification
 Tue 10 Nov 2026 | Artifact Evaluation | Final Artifact Review Deadline
 Mon 9 Nov 2026 | POPL | Final acceptance notification
-Fri 6 Nov 2026 | WAW | Submission Deadline
 Fri 6 Nov 2026 | FRIDA | Submission Deadline
 Fri 6 Nov 2026 | PAgE | Submission Deadline
+Fri 6 Nov 2026 | WAW | Submission Deadline
 Fri 6 Nov 2026 | VMCAI | Notification
 Mon 2 Nov 2026 | LAFI | Submission Deadline
 Fri 30 Oct 2026 | PLanQC | Submission Deadline
@@ -64,7 +64,7 @@ Mon 7 Sep 2026 | Artifact Evaluation | Artifiact Committee Deadline for Nominati
 Tue 4 Aug 2026 | Workshops and Co-located Events | Notification of Acceptance
 Fri 24 Jul 2026 | Workshops and Co-located Events | Submission Deadline
 Thu 9 Jul 2026 | POPL | Paper submission deadline
-x Sun 27 Dec 23:17
+x Tue 29 Dec 02:55
 Toggle navigation
 Supporting POPL
 Code of Conduct
