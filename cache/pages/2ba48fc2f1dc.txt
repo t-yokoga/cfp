@@ -5,10 +5,8 @@ Tue 5 Jan 2027 Workshops & Tutorials (W&T) Tutorials: Camera-ready version
 Fri 8 Jan 2027 Reproducibility Studies and Negative Results (RENE) Track Author registration deadline
 Fri 8 Jan 2027 Short Papers and Posters (SP&P) Track Camera Ready
 Fri 8 Jan 2027 Agentic AI4SE Track Camera Ready
-Fri 8 Jan 2027 Workshops & Tutorials (W&T) Workshops & Tutorials: Author registration deadline
 Fri 8 Jan 2027 Early Research Achievement (ERA) Track Camera Ready
 Fri 8 Jan 2027 Short Papers and Posters (SP&P) Track Author registration deadline
-Fri 8 Jan 2027 Workshops & Tutorials (W&T) Workshops: Camera-ready version
 Fri 8 Jan 2027 Tool Demo Track Author registration deadline
 Fri 8 Jan 2027 Early Research Achievement (ERA) Track Author registration deadline
 Fri 8 Jan 2027 Reproducibility Studies and Negative Results (RENE) Track Camera Ready
@@ -17,6 +15,8 @@ Fri 8 Jan 2027 Journal First Track Author registration deadline
 Fri 8 Jan 2027 Tool Demo Track Camera Ready
 Fri 8 Jan 2027 Industrial Track Camera Ready
 Fri 8 Jan 2027 Research Track Camera Ready
+Fri 8 Jan 2027 Industrial Track Author registration deadline
+Fri 8 Jan 2027 Agentic AI4SE Track Author registration deadline
 All important dates
 | Professional Society Lead
 | Platinum
@@ -97,7 +97,7 @@ Agentic AI4SE Track | Doctoral Symposium Track | Early Research Achievement (ERA
 Featured News
 Important Dates up till Fri 8 Jan 2027
 Supporters
-x Wed 30 Dec 00:39
+x Thu 31 Dec 00:59
 SANER 2027
 contact form
 Tracks

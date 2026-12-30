@@ -139,7 +139,7 @@ Mon 26 - Tue 27 Apr 2027 | AST | AST Conference
 Mon 26 - Tue 27 Apr 2027 | CHASE Doctoral and Early Career Symposium (DECS) | Participate in CHASE Conference
 Tue 27 Apr 2027 | SERS | Workshop
 Tue 27 Apr 2027 | HUGS | Workshop Day
-Tue 27 Apr 2027 | AMPLIFY | Workshop day (tentative) new
+Tue 27 Apr 2027 | AMPLIFY | Workshop day (tentative)
 Tue 27 Apr 2027 | ReCode | Workshop Day
 Tue 27 Apr 2027 | GREENS | Workshop Date
 Sun 25 Apr 09:00 - Sat 1 May 17:00 2027 | ICSE 2027 Competitions | In-person sessions at ICSE 2027
@@ -308,7 +308,7 @@ Tue 30 Jun 2026 | Research Track | Submission
 Fri 26 Jun 2026 | ICSE 2027 Competitions | Submission of competition proposals
 Tue 23 Jun 2026 | Research Track | (Mandatory) Abstract
 Fri 12 Jun 2026 | Workshops | Workshop Proposal Submissions Deadline
-x Tue 29 Dec 02:54
+x Wed 30 Dec 00:38
 Toggle navigation
 Registration
 Visa and Travel Authorisation
@@ -322,4 +322,4 @@ ICSE 2027 Sponsors
 Sponsorship Opportunities
 Keynotes
 ICSE 2027
-Research
+Research Tra

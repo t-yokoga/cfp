@@ -2,21 +2,21 @@ Tue 9 - Fri 12 March 2027 Richmond, Virginia, United States
 Venue: Virginia Commonwealth University
 Notice on Paper Submissions Thu 10 Sep 2026
 Tue 5 Jan 2027 Workshops & Tutorials (W&T) Tutorials: Camera-ready version
-Fri 8 Jan 2027 Agentic AI4SE Track Author registration deadline
-Fri 8 Jan 2027 Agentic AI4SE Track Camera Ready
-Fri 8 Jan 2027 Early Research Achievement (ERA) Track Author registration deadline
-Fri 8 Jan 2027 Early Research Achievement (ERA) Track Camera Ready
-Fri 8 Jan 2027 Industrial Track Camera Ready
-Fri 8 Jan 2027 Industrial Track Author registration deadline
-Fri 8 Jan 2027 Reproducibility Studies and Negative Results (RENE) Track Camera Ready
 Fri 8 Jan 2027 Reproducibility Studies and Negative Results (RENE) Track Author registration deadline
-Fri 8 Jan 2027 Research Track Camera Ready
-Fri 8 Jan 2027 Research Track Author registration
 Fri 8 Jan 2027 Short Papers and Posters (SP&P) Track Camera Ready
+Fri 8 Jan 2027 Agentic AI4SE Track Camera Ready
+Fri 8 Jan 2027 Workshops & Tutorials (W&T) Workshops & Tutorials: Author registration deadline
+Fri 8 Jan 2027 Early Research Achievement (ERA) Track Camera Ready
 Fri 8 Jan 2027 Short Papers and Posters (SP&P) Track Author registration deadline
-Fri 8 Jan 2027 Tool Demo Track Camera Ready
+Fri 8 Jan 2027 Workshops & Tutorials (W&T) Workshops: Camera-ready version
 Fri 8 Jan 2027 Tool Demo Track Author registration deadline
+Fri 8 Jan 2027 Early Research Achievement (ERA) Track Author registration deadline
+Fri 8 Jan 2027 Reproducibility Studies and Negative Results (RENE) Track Camera Ready
+Fri 8 Jan 2027 Research Track Author registration
 Fri 8 Jan 2027 Journal First Track Author registration deadline
+Fri 8 Jan 2027 Tool Demo Track Camera Ready
+Fri 8 Jan 2027 Industrial Track Camera Ready
+Fri 8 Jan 2027 Research Track Camera Ready
 All important dates
 | Professional Society Lead
 | Platinum
@@ -25,11 +25,12 @@ All important dates
 Toggle navigation
 Sponsors
 Keynotes
-Guidelines for Artificial Intelligence (AI)-Generated Text
-Travel Information
 Registration
 Local information
+Guidelines for AI-Generated Text
 In-Person Conference
+Travel Information
+Domestic Student Travel Grant
 VISA Requirements
 SANER 2027
 Agentic AI4SE Track
@@ -96,7 +97,7 @@ Agentic AI4SE Track | Doctoral Symposium Track | Early Research Achievement (ERA
 Featured News
 Important Dates up till Fri 8 Jan 2027
 Supporters
-x Tue 29 Dec 02:55
+x Wed 30 Dec 00:39
 SANER 2027
 contact form
 Tracks
