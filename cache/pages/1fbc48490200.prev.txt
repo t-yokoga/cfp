@@ -1,0 +1,121 @@
+Sat 29 April - Sun 7 May 2028 Waikoloa, Hawaii, United States
+Venue: Hilton Waikoloa Village
+Toggle navigation
+Track/Call
+ICSE 2028 Committees
+Organizing Committee
+Track Committees
+Research Track
+Contributors
+People Index
+Search
+Series
+ICSE 2028
+ICSE 2027
+ICSE 2026
+ICSE 2025
+ICSE 2024
+ICSE 2023
+ICSE 2022
+ICSE 2021
+ICSE 2020
+ICSE 2019
+* ICSE 2018 *
+Sign in
+Sign up
+50th International Conference on Software Engineering (ICSE 2028)
+ICSE, the IEEE/ACM International Conference on Software Engineering, is the premier conference in software engineering. The 50th edition of ICSE will be held in Hawaii, USA, at the beautiful Hilton Waikoloa Village resort. Conference events will run from April 29 to May 7, 2028, with the main conference on May 3-5, 2028.
+Since 1975, ICSE has provided a forum where researchers, practitioners, and educators gather together to present and discuss the most recent innovations, trends, experiences, and issues in the field of software engineering.
+After 17 years, ICSE returns to Hawaii for the second time. The first edition held there was ICSE 2011 in Honolulu.
+A Special Invitation to ICSE 2028 - Video
+We invite you to join us at the 50th edition of the
+International Conference on Software Engineering .
+We have prepared a dedicated invitation to introduce you to ICSE 2028.
+Please click on the image below to watch the video and learn more.
+&lt;br&gt;Powered by &lt;a href="https://youtubeembedcode.com"&gt;youtube embed code generator&lt;/a&gt; and &lt;a href="https://utaninkomst.se/"&gt;låna pengar snabbt utan krav&lt;/a&gt;
+Submitting to ICSE 2028: Q&A
+Please note: The processes described on this page are not used by all ICSE tracks. Always consult the specific Call for Papers of the track you are submitting to in order to verify:
+whether sharing data is expected, and how;
+whether double-anonymous review is used.
+Empirical Studies and Sharing of Data
+We absolutely welcome research with industry, as it often conveys important lessons about
+software engineering in practice. We also fully understand that industry data may be subject
+to confidentiality constraints or legal requirements.
+If you cannot share data, please state the reason in both the submission form and the paper.
+A typical wording would be: “The raw data obtained in this study cannot be shared because of
+confidentiality agreements.”
+Whenever possible, sharing a subset of the data (for example, the data used for figures and
+tables, anonymized data, or data aggregated over the entire dataset), as well as analysis
+procedures or scripts, is strongly encouraged.
+We absolutely welcome user studies. At the same time, we recognize that sharing raw data may
+be constrained by privacy concerns.
+If you cannot share data, please state the reason in both the submission form and the paper.
+A typical wording would be: “The raw data obtained in this study cannot be shared because of
+privacy issues.”
+Whenever possible, sharing a subset of the data (for example, anonymized or aggregated data,
+or the data used for figures and tables), as well as analysis procedures or scripts, is
+encouraged.
+Best practices for qualitative research emphasize providing detailed arguments and rationale
+for qualitative approaches, procedures, and analyses in order to support reliability and
+credibility.
+Authors are advised to provide as much transparency as possible, including clear explanations
+of:
+the context of the study;
+the participant selection process and its theoretical basis;
+data collection procedures;
+data analysis methods, including theoretical justification and relation to the research questions.
+Authors should explain how themes and concepts were identified from the data and provide
+sufficient evidence (for example, numbered quotations and labeled sources) to bridge the gap
+between interpretation and collected evidence.
+Similar to replicability in quantitative research, transparency allows methods to be
+inspected and interpreted. However, replicability is not the goal of qualitative research,
+as such methods are inherently interpretive and context-dependent.
+When qualitative data is quantified and used in quantitative analyses, authors should report
+techniques used to assess rigor (such as inter-rater reliability or triangulation), or
+justify how rigor was achieved if such techniques were not used.
+Please see the corresponding question under Double-Anonymous Submissions below.
+Double-Anonymous Submissions
+Many ICSE tracks employ double-anonymous review to improve fairness and reduce potential
+biases, following strong community support.
+For further background and evidence, see Claire Le Goues’s blog post advocating
+double-anonymous review for software engineering conferences, as well as empirical studies
+by Moritz Beller and Alberto Bacchelli.
+Authors must make every reasonable effort to preserve anonymity, but they are not required
+to make their identity undiscoverable. The goal is not an adversarial identity-discovery
+process.
+The guiding principle is to maximize the number of people who could plausibly be the authors,
+without changing any technical content. Reviewers should be able to evaluate the paper
+without knowing who the authors are.
+Omit all authors’ names from the title page.
+Refer to your own work in the third person. Do not rename tools, systems,
+or approaches, as this would compromise the technical content.
+Do not rely on non-anonymous supplementary material (e.g., personal
+websites, GitHub repositories, YouTube channels, or technical reports) during review or
+rebuttal.
+Additional guidance on anonymization is available from ACM.
+If the earlier version was published in a non-peer-reviewed venue (e.g., arXiv or a
+departmental technical report), it does not need to be cited.
+If the earlier version was published in a peer-reviewed venue, it should be cited in the
+third person so as not to reveal shared authorship.
+It is acceptable to publish work arising from a thesis or dissertation. During
+double-anonymous review, the dissertation does not need to be cited, as it does not
+compromise novelty.
+In the camera-ready version, the dissertation should be cited to acknowledge its
+contribution.
+If the unpublished work is an earlier version of the same paper and is under review
+elsewhere, it must not be cited, as this would constitute double submission.
+Otherwise, unpublished work may be cited in the third person and made available online,
+provided anonymity is preserved.
+Yes. You may discuss the work, give talks, or publish it publicly (e.g., on arXiv), but you
+must not state that the work is under submission to ICSE.
+Please make a reasonable effort to anonymize the data set or tool. If anonymization is not
+possible, include a clear warning that accessing the resource may reveal author identity.
+Yes. To reduce institutional status bias, authors should anonymize company and institution
+names, for both industry and academic affiliations.
+ICSE 2028 Tracks
+Research Papers
+x Thu 24 Dec 23:55
+ICSE 2028
+Tracks
+Attending
+Sign Up

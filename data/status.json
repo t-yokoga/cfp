@@ -1,52 +1,56 @@
 {
   "counts": {
-    "changed_pages": 26,
+    "changed_pages": 27,
     "editions": 57,
     "series": 33,
-    "warnings": 90
+    "warnings": 96
   },
-  "errors": [
-    {
-      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "series_id": "seaa",
-      "stage": "fetch",
-      "url": "https://dsd-seaa.com/seaa2027/"
-    },
-    {
-      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "series_id": "seaa",
-      "stage": "fetch",
-      "url": "https://dsd-seaa.com/seaa2027/cfp/"
-    },
-    {
-      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "series_id": "seaa",
-      "stage": "fetch",
-      "url": "https://dsd-seaa.com/seaa2027/call-for-papers/"
-    },
-    {
-      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "series_id": "seaa",
-      "stage": "fetch",
-      "url": "https://dsd-seaa.com/seaa2027/important-dates/"
-    },
-    {
-      "message": "HTTPSConnectionPool(host='dsd-seaa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='dsd-seaa.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "series_id": "seaa",
-      "stage": "fetch",
-      "url": "https://dsd-seaa.com/seaa2027/dates/"
-    }
-  ],
-  "last_run": "2026-12-30T23:50:41.597911+00:00",
+  "errors": [],
+  "last_run": "2026-12-31T23:36:52.240529+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
-      "gemini": 11
+      "gemini": 15
     },
     "rate_limited": [],
     "skipped_pages": 0
   },
   "review_queue": [
+    {
+      "edition_id": "compsac-2028",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "compsac",
+      "year": 2028
+    },
+    {
+      "edition_id": "compsac-2028",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "compsac",
+      "year": 2028
+    },
+    {
+      "edition_id": "compsac-2028",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "compsac",
+      "year": 2028
+    },
+    {
+      "edition_id": "compsac-2028",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "compsac",
+      "year": 2028
+    },
+    {
+      "edition_id": "compsac-2028",
+      "kind": "warnings",
+      "reason": "採用している値を14日以上確認できていない",
+      "series_id": "compsac",
+      "year": 2028
+    },
     {
       "edition_id": "compsac-2028",
       "kind": "warnings",
@@ -69,39 +73,11 @@
       "year": 2027
     },
     {
-      "edition_id": "fse-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
+      "edition_id": "fse-2028",
+      "kind": "warnings",
+      "reason": "採用している値を14日以上確認できていない",
       "series_id": "fse",
-      "year": 2027
-    },
-    {
-      "edition_id": "fse-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "fse",
-      "year": 2027
-    },
-    {
-      "edition_id": "fse-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "fse",
-      "year": 2027
-    },
-    {
-      "edition_id": "fse-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "fse",
-      "year": 2027
-    },
-    {
-      "edition_id": "fse-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "fse",
-      "year": 2027
+      "year": 2028
     },
     {
       "edition_id": "icse-2027",
@@ -195,10 +171,10 @@
       "year": 2027
     },
     {
-      "edition_id": "issta-2027",
-      "kind": "conflicts",
-      "reason": "トラックやサイクルを絞り込めなかった",
-      "series_id": "issta",
+      "edition_id": "icse-2027",
+      "kind": "warnings",
+      "reason": "採用している値を14日以上確認できていない",
+      "series_id": "icse",
       "year": 2027
     },
     {
@@ -241,6 +217,41 @@
       "reason": "JavaScript で描画されている可能性がある",
       "series_id": "prdc",
       "year": 2027
+    },
+    {
+      "edition_id": "prdc-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2028
+    },
+    {
+      "edition_id": "prdc-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2028
+    },
+    {
+      "edition_id": "prdc-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2028
+    },
+    {
+      "edition_id": "prdc-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2028
+    },
+    {
+      "edition_id": "prdc-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2028
     },
     {
       "key": "91839e96c3d2",
@@ -318,6 +329,20 @@
       "series_id": "icse",
       "url": "https://conf.researchr.org/home/icse-2027",
       "year": 2027
+    },
+    {
+      "key": "a4fac4ba8e5b",
+      "kind": "page_changed",
+      "series_id": "icse",
+      "url": "https://conf.researchr.org/dates/icse-2028",
+      "year": 2028
+    },
+    {
+      "key": "1fbc48490200",
+      "kind": "page_changed",
+      "series_id": "icse",
+      "url": "https://conf.researchr.org/home/icse-2028",
+      "year": 2028
     },
     {
       "key": "dc7ae5d4e6a4",
@@ -416,14 +441,7 @@
       "series_id": "saner",
       "url": "https://conf.researchr.org/home/saner-2027",
       "year": 2027
-    },
-    {
-      "key": "692abce9aff0",
-      "kind": "page_changed",
-      "series_id": "vmcai",
-      "url": "https://conf.researchr.org/home/VMCAI-2027",
-      "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/52863512290"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/53056428025"
 }
