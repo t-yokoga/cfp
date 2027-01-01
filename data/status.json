@@ -1,19 +1,19 @@
 {
   "counts": {
-    "changed_pages": 27,
-    "editions": 57,
+    "changed_pages": 50,
+    "editions": 67,
     "series": 33,
-    "warnings": 96
+    "warnings": 135
   },
   "errors": [],
-  "last_run": "2026-12-31T23:36:52.240529+00:00",
+  "last_run": "2027-01-01T23:36:41.754718+00:00",
   "llm": {
     "calls": {
       "compatible": 0,
-      "gemini": 15
+      "gemini": 20
     },
     "rate_limited": [],
-    "skipped_pages": 0
+    "skipped_pages": 5
   },
   "review_queue": [
     {
@@ -59,6 +59,55 @@
       "year": 2028
     },
     {
+      "edition_id": "dsa-2027",
+      "kind": "warnings",
+      "reason": "採用している値を14日以上確認できていない",
+      "series_id": "dsa",
+      "year": 2027
+    },
+    {
+      "edition_id": "ease-2027",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "ease",
+      "year": 2027
+    },
+    {
+      "edition_id": "ease-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "ease",
+      "year": 2027
+    },
+    {
+      "edition_id": "ease-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "ease",
+      "year": 2027
+    },
+    {
+      "edition_id": "ease-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "ease",
+      "year": 2027
+    },
+    {
+      "edition_id": "ease-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "ease",
+      "year": 2028
+    },
+    {
+      "edition_id": "ease-2029",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "ease",
+      "year": 2029
+    },
+    {
       "edition_id": "esem-2027",
       "kind": "warnings",
       "reason": "以前あった値がページから消えた",
@@ -70,6 +119,41 @@
       "kind": "warnings",
       "reason": "以前あった値がページから消えた",
       "series_id": "fm",
+      "year": 2027
+    },
+    {
+      "edition_id": "fse-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "fse",
+      "year": 2027
+    },
+    {
+      "edition_id": "fse-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "fse",
+      "year": 2027
+    },
+    {
+      "edition_id": "fse-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "fse",
+      "year": 2027
+    },
+    {
+      "edition_id": "fse-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "fse",
+      "year": 2027
+    },
+    {
+      "edition_id": "fse-2027",
+      "kind": "conflicts",
+      "reason": "トラックやサイクルを絞り込めなかった",
+      "series_id": "fse",
       "year": 2027
     },
     {
@@ -178,12 +262,96 @@
       "year": 2027
     },
     {
+      "edition_id": "isssr-2027",
+      "kind": "warnings",
+      "reason": "採用している値を14日以上確認できていない",
+      "series_id": "isssr",
+      "year": 2027
+    },
+    {
       "edition_id": "issta-2027",
       "kind": "unconfirmed",
       "series_id": "issta",
       "year": 2027
     },
     {
+      "edition_id": "models-2027",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "models",
+      "year": 2027
+    },
+    {
+      "edition_id": "models-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "models",
+      "year": 2027
+    },
+    {
+      "edition_id": "models-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "models",
+      "year": 2027
+    },
+    {
+      "edition_id": "models-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "models",
+      "year": 2027
+    },
+    {
+      "edition_id": "models-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "models",
+      "year": 2028
+    },
+    {
+      "edition_id": "models-2029",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "models",
+      "year": 2029
+    },
+    {
+      "edition_id": "popl-2027",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "popl",
+      "year": 2027
+    },
+    {
+      "edition_id": "popl-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "popl",
+      "year": 2027
+    },
+    {
+      "edition_id": "popl-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "popl",
+      "year": 2027
+    },
+    {
+      "edition_id": "popl-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "popl",
+      "year": 2028
+    },
+    {
+      "edition_id": "popl-2029",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "popl",
+      "year": 2029
+    },
+    {
       "edition_id": "prdc-2027",
       "kind": "warnings",
       "reason": "JavaScript で描画されている可能性がある",
@@ -252,6 +420,111 @@
       "reason": "JavaScript で描画されている可能性がある",
       "series_id": "prdc",
       "year": 2028
+    },
+    {
+      "edition_id": "prdc-2029",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2029
+    },
+    {
+      "edition_id": "prdc-2029",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2029
+    },
+    {
+      "edition_id": "prdc-2029",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2029
+    },
+    {
+      "edition_id": "prdc-2029",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2029
+    },
+    {
+      "edition_id": "prdc-2029",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "prdc",
+      "year": 2029
+    },
+    {
+      "edition_id": "qrs-2027",
+      "kind": "warnings",
+      "reason": "採用している値を14日以上確認できていない",
+      "series_id": "qrs",
+      "year": 2027
+    },
+    {
+      "edition_id": "saner-2027",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "saner",
+      "year": 2027
+    },
+    {
+      "edition_id": "saner-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "saner",
+      "year": 2027
+    },
+    {
+      "edition_id": "saner-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "saner",
+      "year": 2027
+    },
+    {
+      "edition_id": "saner-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "saner",
+      "year": 2027
+    },
+    {
+      "edition_id": "saner-2028",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "saner",
+      "year": 2028
+    },
+    {
+      "edition_id": "saner-2029",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "saner",
+      "year": 2029
+    },
+    {
+      "edition_id": "vmcai-2027",
+      "kind": "warnings",
+      "reason": "JavaScript で描画されている可能性がある",
+      "series_id": "vmcai",
+      "year": 2027
+    },
+    {
+      "edition_id": "vmcai-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "vmcai",
+      "year": 2027
+    },
+    {
+      "edition_id": "vmcai-2027",
+      "kind": "warnings",
+      "reason": "以前あった値がページから消えた",
+      "series_id": "vmcai",
+      "year": 2027
     },
     {
       "key": "91839e96c3d2",
@@ -289,6 +562,12 @@
       "year": 2027
     },
     {
+      "kind": "url_needed",
+      "reason": "URLパターンまたは年別URLを確認してください",
+      "series_id": "compsac",
+      "year": 2029
+    },
+    {
       "key": "458d312a34c2",
       "kind": "page_changed",
       "series_id": "fse",
@@ -301,6 +580,13 @@
       "series_id": "fse",
       "url": "https://conf.researchr.org/home/fse-2027",
       "year": 2027
+    },
+    {
+      "key": "23467f442f99",
+      "kind": "fetch_failing",
+      "series_id": "fse",
+      "url": "https://conf.researchr.org/dates/fse-2028",
+      "year": 2028
     },
     {
       "key": "3d16e102f05c",
@@ -441,7 +727,14 @@
       "series_id": "saner",
       "url": "https://conf.researchr.org/home/saner-2027",
       "year": 2027
+    },
+    {
+      "key": "692abce9aff0",
+      "kind": "page_changed",
+      "series_id": "vmcai",
+      "url": "https://conf.researchr.org/home/VMCAI-2027",
+      "year": 2027
     }
   ],
-  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/53056428025"
+  "run_url": "https://github.com/t-yokoga/cfp/actions/runs/53217265751"
 }

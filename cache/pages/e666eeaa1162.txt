@@ -1,7 +1,7 @@
 IEEE.org
 IEEE CS Standards
 Career Center
-About
+About Us
 Subscribe to Newsletter
 0
 Sign In
@@ -16,7 +16,7 @@ Join Us
 IEEE-CS_LogoTM-orange
 0
 Sign up for our newsletter
-About Board of Governors Newsletters Press Room IEEE Support Center Contact
+About Us Board of Governors Newsletters Press Room IEEE Support Center Contact Us
 Career Center Courses & Certifications Webinars Podcasts Tech News Membership
 Corporate Partnerships Conference Sponsorships & Exhibits Advertising Recruiting Digital Library Institutional Subscriptions
 Magazines Journals Conference Proceedings Video Library Librarian Resources
@@ -58,14 +58,14 @@ Human-agent collaboration & social interaction
 Robustness & scalability in real-world environments
 Submit your content
 LATEST NEWS
-Read Next
-AI Without Exposing Sensitive Records: A Metadata-First Architecture for Federal Systems
-Students Become Teachers of Programming History
-IEEE Urucon: Bringing IEEE CS Juniors into the Conference Experience
-2026 Global Student Challenge Names Winners from More Than 400 Teams
-IEEE Computer Society’s International Test Conference (ITC): A Bellwether for the Industry
-The AIP Zoo
-African Computer Vision Summer School Nearly Doubles Applications
-How Do Critical Technologies Emerge?
 Get the latest news and technology trends for computing professionals with ComputingEdge
 Sign up for our newsletter
+Read Next
+Smart Mirror IoT Technology as a Tool for Healthy Aging and Chronic Disease Self-Management
+Why High-Demand Facilities Need a New Energy Strategy Now
+Runtime Integrity Controls for Autonomous AI: Production Patterns From High-Throughput Financial Systems
+The False-Heal: Why Quality AI Repairs Need Human Judgment
+Coming Soon: Ground Truth Podcast
+Conference on Computer Vision and Pattern Recognition Earns Highest Ranking Among Global Computer Science Conferences
+Advancing Computer Science and Engineering in Sri Lanka: A Chapter Leadership Story
+Six-Day AI Program in Ecuador Draws Nearly 1,800 Registrations

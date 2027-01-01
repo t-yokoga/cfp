@@ -62,7 +62,7 @@ The ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)
 ISSTA 2027 Tracks
 Research Papers | Workshops | Journal-First
 Important Dates up till Thu 17 Jun 2027
-x Thu 31 Dec 00:51
+x Fri 1 Jan 00:37
 ISSTA 2027
 contact form
 Tracks

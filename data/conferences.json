@@ -244,7 +244,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -456,7 +456,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -605,7 +605,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -664,7 +664,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-24T22:53:42.983249+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -839,7 +839,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -847,6 +847,12 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "STALE_SOURCE",
+            "field": "place",
+            "level": "warn",
+            "message": "採用している値を14日以上確認できていない"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
@@ -906,7 +912,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1089,7 +1095,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1097,6 +1103,30 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.abstract",
@@ -1125,6 +1155,114 @@
       },
       "venue": null,
       "year": 2027
+    },
+    {
+      "acronym": "EASE",
+      "categories": [
+        "SE"
+      ],
+      "city": null,
+      "conference_dates": null,
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "International Conference on Evaluation and Assessment in Software Engineering",
+      "id": "ease-2028",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2027-01-01T23:36:41.754718+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ease",
+      "tags": [],
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/ease-2028",
+        "home": "https://conf.researchr.org/home/ease-2028"
+      },
+      "venue": null,
+      "year": 2028
+    },
+    {
+      "acronym": "EASE",
+      "categories": [
+        "SE"
+      ],
+      "city": null,
+      "conference_dates": null,
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "International Conference on Evaluation and Assessment in Software Engineering",
+      "id": "ease-2029",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2027-01-01T23:36:41.754718+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "ease",
+      "tags": [],
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/ease-2029",
+        "home": "https://conf.researchr.org/home/ease-2029"
+      },
+      "venue": null,
+      "year": 2029
     },
     {
       "acronym": "EDCC",
@@ -1206,7 +1344,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T13:12:45.802379+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1407,7 +1545,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-19T21:17:22.515726+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1437,6 +1575,53 @@
       },
       "venue": "NH Collection Torino Santo Stefano",
       "year": 2027
+    },
+    {
+      "acronym": "ESEM",
+      "categories": [
+        "SE"
+      ],
+      "city": null,
+      "conference_dates": null,
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM/IEEE International Symposium on Empirical Software Engineering and Measurement",
+      "id": "esem-2029",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2027-01-01T23:36:41.754718+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": []
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "esem",
+      "tags": [],
+      "urls": {
+        "cfp": "https://conf.researchr.org/home/eseiw-2029",
+        "home": "https://conf.researchr.org/home/eseiw-2029"
+      },
+      "venue": null,
+      "year": 2029
     },
     {
       "acronym": "FM",
@@ -1581,7 +1766,7 @@
           "place": 1
         },
         "last_changed": "2026-12-25T22:53:58.464789+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1646,7 +1831,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -1853,7 +2038,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T04:18:09.137432+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2048,7 +2233,7 @@
           "place": 1
         },
         "last_changed": "2026-12-25T22:53:58.464789+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2056,6 +2241,36 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
+          {
+            "code": "AMBIGUOUS_TRACK",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "トラックやサイクルを絞り込めなかった"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
@@ -2298,7 +2513,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2442,7 +2657,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -2599,7 +2814,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2694,7 +2909,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2844,7 +3059,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -2852,6 +3067,12 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "STALE_SOURCE",
+            "field": "place",
+            "level": "warn",
+            "message": "採用している値を14日以上確認できていない"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
@@ -3019,7 +3240,7 @@
           "place": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3219,7 +3440,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3227,6 +3448,30 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.abstract",
@@ -3255,6 +3500,114 @@
       },
       "venue": "Danubius Hotel Helia",
       "year": 2027
+    },
+    {
+      "acronym": "MODELS",
+      "categories": [
+        "SE"
+      ],
+      "city": null,
+      "conference_dates": null,
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems",
+      "id": "models-2028",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2027-01-01T23:36:41.754718+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "models",
+      "tags": [],
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/models-2028",
+        "home": "https://conf.researchr.org/home/models-2028"
+      },
+      "venue": null,
+      "year": 2028
+    },
+    {
+      "acronym": "MODELS",
+      "categories": [
+        "SE"
+      ],
+      "city": null,
+      "conference_dates": null,
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems",
+      "id": "models-2029",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2027-01-01T23:36:41.754718+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "models",
+      "tags": [],
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/models-2029",
+        "home": "https://conf.researchr.org/home/models-2029"
+      },
+      "venue": null,
+      "year": 2029
     },
     {
       "acronym": "POPL",
@@ -3414,7 +3767,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3422,6 +3775,24 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
@@ -3444,6 +3815,114 @@
       },
       "venue": "Hilton Mexico City Reforma",
       "year": 2027
+    },
+    {
+      "acronym": "POPL",
+      "categories": [
+        "PL"
+      ],
+      "city": null,
+      "conference_dates": null,
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "id": "popl-2028",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2027-01-01T23:36:41.754718+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "popl",
+      "tags": [],
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/POPL-2028",
+        "home": "https://conf.researchr.org/home/POPL-2028"
+      },
+      "venue": null,
+      "year": 2028
+    },
+    {
+      "acronym": "POPL",
+      "categories": [
+        "PL"
+      ],
+      "city": null,
+      "conference_dates": null,
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "id": "popl-2029",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2027-01-01T23:36:41.754718+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "popl",
+      "tags": [],
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/POPL-2029",
+        "home": "https://conf.researchr.org/home/POPL-2029"
+      },
+      "venue": null,
+      "year": 2029
     },
     {
       "acronym": "PRDC",
@@ -3544,7 +4023,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3622,7 +4101,7 @@
           "home": 1
         },
         "last_changed": "2026-12-17T04:43:26.464116+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -3675,6 +4154,84 @@
       },
       "venue": null,
       "year": 2028
+    },
+    {
+      "acronym": "PRDC",
+      "categories": [
+        "DEP"
+      ],
+      "city": null,
+      "conference_dates": null,
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE Pacific Rim International Symposium on Dependable Computing",
+      "id": "prdc-2029",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2027-01-01T23:36:41.754718+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "prdc",
+      "tags": [],
+      "urls": {
+        "cfp": "https://prdc-symposium.org/2029/",
+        "home": "https://prdc-symposium.org/2029/"
+      },
+      "venue": null,
+      "year": 2029
     },
     {
       "acronym": "QRS",
@@ -3800,7 +4357,7 @@
           "place": 1
         },
         "last_changed": "2026-12-18T02:55:55.350159+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -3808,6 +4365,12 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "STALE_SOURCE",
+            "field": "place",
+            "level": "warn",
+            "message": "採用している値を14日以上確認できていない"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.abstract",
@@ -3998,7 +4561,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic",
@@ -4006,6 +4569,30 @@
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.abstract",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.abstract",
@@ -4034,6 +4621,114 @@
       },
       "venue": "Virginia Commonwealth University",
       "year": 2027
+    },
+    {
+      "acronym": "SANER",
+      "categories": [
+        "SE"
+      ],
+      "city": null,
+      "conference_dates": null,
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
+      "id": "saner-2028",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2027-01-01T23:36:41.754718+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "saner",
+      "tags": [],
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/saner-2028",
+        "home": "https://conf.researchr.org/home/saner-2028"
+      },
+      "venue": null,
+      "year": 2028
+    },
+    {
+      "acronym": "SANER",
+      "categories": [
+        "SE"
+      ],
+      "city": null,
+      "conference_dates": null,
+      "country": null,
+      "cycle": null,
+      "deadline_history": [],
+      "deadlines": {
+        "abstract": null,
+        "notification": null,
+        "paper": null
+      },
+      "full_name": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
+      "id": "saner-2029",
+      "meta": {
+        "confirmed": false,
+        "field_versions": {
+          "cfp": 1,
+          "home": 1
+        },
+        "last_changed": "2027-01-01T23:36:41.754718+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
+        "monitoring": true,
+        "sources": [
+          "generic"
+        ],
+        "status": "tba",
+        "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          }
+        ]
+      },
+      "place": null,
+      "place_source": null,
+      "rankings": {
+        "ccf": null,
+        "icore": null
+      },
+      "series_id": "saner",
+      "tags": [],
+      "urls": {
+        "cfp": "https://conf.researchr.org/dates/saner-2029",
+        "home": "https://conf.researchr.org/home/saner-2029"
+      },
+      "venue": null,
+      "year": 2029
     },
     {
       "acronym": "SAT",
@@ -4095,7 +4790,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-18T03:24:42.227960+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4249,7 +4944,7 @@
           "venue": 1
         },
         "last_changed": "2026-12-22T23:06:10.358357+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4559,7 +5254,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-18T04:38:46.674646+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4718,7 +5413,7 @@
           "paper": 1
         },
         "last_changed": "2026-12-17T07:06:20.687491+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic"
@@ -4800,13 +5495,31 @@
           "venue": 1
         },
         "last_changed": "2026-12-18T03:14:33.648501+00:00",
-        "last_checked": "2026-12-31T23:36:52.240529+00:00",
+        "last_checked": "2027-01-01T23:36:41.754718+00:00",
         "monitoring": true,
         "sources": [
           "generic"
         ],
         "status": "announced",
         "validation_warnings": [
+          {
+            "code": "JS_RENDERED",
+            "field": null,
+            "level": "warn",
+            "message": "JavaScript で描画されている可能性がある"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.notification",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
+          {
+            "code": "VALUE_DISAPPEARED",
+            "field": "deadlines.paper",
+            "level": "warn",
+            "message": "以前あった値がページから消えた"
+          },
           {
             "code": "TIME_ASSUMED",
             "field": "deadlines.paper",
@@ -4831,6 +5544,6 @@
       "year": 2027
     }
   ],
-  "generated_at": "2026-12-31T23:36:52.240529+00:00",
+  "generated_at": "2027-01-01T23:36:41.754718+00:00",
   "schema_version": 4
 }
